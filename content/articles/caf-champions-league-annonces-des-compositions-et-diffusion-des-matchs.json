@@ -1,0 +1,39 @@
+{
+  "slug": "caf-champions-league-annonces-des-compositions-et-diffusion-des-matchs",
+  "titre": "CAF Champions League : annonces des compositions et diffusion des matchs",
+  "chapeau": "Les équipes engagées dans les confrontations de la Ligue des champions de la CAF ont vu leurs effectifs officiels publiés. Les informations de diffusion pour le duel Young Africans – MC Alger ont également été communiquées.",
+  "corps": "## Compositions officielles publiées\nLes clubs Pyramids FC et MAS Fès, ainsi que Young Africans et MC Alger, ont vu leurs listes de joueurs confirmées par la Confédération africaine de football. Ces publications, diffusées le 28 novembre 2026, constituent la référence officielle pour les deux rencontres de la phase en cours de la compétition. Les supporters peuvent ainsi vérifier la présence ou l'absence de leurs joueurs favoris avant le coup d’envoi.\n\n## Diffusion télévisée du match Young Africans – MC Alger\nParallèlement aux annonces d’effectifs, les modalités de suivi télévisé du duel entre Young Africans et MC Alger ont été précisées. Les informations indiquent les chaînes qui assureront la retransmission ainsi que les créneaux horaires prévus. Les téléspectateurs intéressés sont invités à consulter le programme détaillé sur les sites institutionnels ou les guides TV afin de ne pas manquer la diffusion.\n\n## Implications pour les supporters et les clubs\nLa publication simultanée des listes de joueurs et des horaires de diffusion participe à la transparence du tournoi et facilite l’organisation des supporters, notamment ceux qui souhaitent se déplacer ou suivre le match à distance. Les clubs, de leur côté, disposent d’un cadre officiel pour préparer leurs stratégies de jeu en fonction des choix d’effectifs annoncés.\n\n## Où vérifier les informations à jour\nPour s’assurer de la conformité des effectifs et des horaires de diffusion, il convient de se référer aux canaux officiels de la CAF, aux sites des fédérations nationales concernées, ainsi qu’aux plateformes de suivi des programmes télévisés. Ces sources offrent les mises à jour éventuelles en cas de modifications de dernière minute.",
+  "mots_cles": [
+    "CAF Champions League",
+    "football",
+    "match",
+    "diffusion",
+    "effectifs"
+  ],
+  "rubrique": "aides-social",
+  "publie_le": "2026-11-28T19:08:11+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Esp%C3%A9rance_Sportive_de_Tunis_wins_CAF_Champions_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Tasnim photographer",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esp%C3%A9rance_Sportive_de_Tunis_wins_CAF_Champions_League.jpg",
+    "legende": "لاعبو الترجي يحتفلون بفوزهم بدوري أبطال أفريقيا.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Espérance Sportive de Tunis wins CAF Champions League.jpg"
+  },
+  "sources": [
+    {
+      "media": "شبكة تواصل الإخبارية",
+      "titre": "LDC CAF : Pyramids FC - MAS Fès, les compositions officielles",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyTnpRWW54U0hhMU15SEVJLVBVaDJrdFZVVVZObTA4SF9UWk1YbXRHQW5lLXk4UTdqeGFqMDVLVUZyX1plWU5OcFVqZTAwaXhKc2p3?oc=5"
+    },
+    {
+      "media": "Foot-Africa.com",
+      "titre": "LDC CAF : Pyramids FC - MAS Fès, les compositions officielles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnU0RVpPWGI0c0pyMW5vaEtLSkpWVzhmNjBTSm9aa2NkLVZKbDlEeG40UDdNU3Y5VXBSVkY1YkFSLVNxbzA4S0dzQTRfSmF0Z1RXZld6WDNQVmM3MmY0VXRXYkliZWZuMGpqMUNKN3ZhTUpveGxzNmFfc1EzYWZaMGRjd2N2UGJVZmFrMGFFMG5JX3dfWDUxeTZLeXZPQVJ5N0E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
