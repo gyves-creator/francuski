@@ -1,0 +1,39 @@
+{
+  "slug": "ventes-de-logements-neufs-en-forte-baisse-au-troisieme-trimestre-2026",
+  "titre": "Ventes de logements neufs en forte baisse au troisième trimestre 2026",
+  "chapeau": "Les ventes de biens immobiliers neufs ont reculé de 24,4 % au troisième trimestre 2026, tandis que la hausse des taux de crédit a entraîné une diminution de 7 % des ventes globales. Les analystes anticipent une poursuite de la contraction du marché en 2027.",
+  "corps": "## Une chute marquée du secteur du neuf\nLe dernier trimestre de l'année a enregistré une baisse de 24,4 % des ventes de logements neufs par rapport à la même période de l'année précédente. Cette évolution reflète le ralentissement de la demande dans un contexte où les ménages rencontrent davantage de difficultés à obtenir un financement. Les promoteurs constatent une diminution des réservations et un allongement des délais de commercialisation.\n\n## L’impact de la hausse des taux de crédit\nParallèlement, le marché immobilier global a vu ses ventes diminuer de 7 % en raison de la progression des taux d’intérêt appliqués aux prêts immobiliers. Cette hausse du coût du crédit réduit le pouvoir d’achat des acquéreurs potentiels, qui doivent réviser à la baisse le montant des mensualités qu’ils peuvent supporter. Les banques, en resserrant leurs critères d’octroi, contribuent également à ce recul de l’activité.\n\n## Perspectives pour 2027\nLes prévisions pour l'année prochaine indiquent une poursuite de la tendance à la baisse, bien que les estimations précises ne soient pas encore publiées. Les observateurs du secteur soulignent que la dynamique dépendra de l’évolution des taux de crédit, de la capacité des ménages à absorber une hausse du coût du financement et de l’éventuelle mise en place de mesures de soutien à l’achat immobilier. Les acheteurs souhaitant se lancer dans un projet de construction ou d’acquisition de logement neuf sont invités à surveiller les annonces des établissements financiers et à vérifier leur éligibilité auprès des services publics compétents, tels que le site officiel du ministère de l’Économie ou les plateformes d’information sur le crédit immobilier.\n\n## Conseils pratiques pour les ménages\nFace à cette conjoncture, il est recommandé aux futurs acquéreurs de comparer les offres de prêt, d’évaluer leur capacité d’endettement et de prendre en compte les éventuels frais annexes liés à la transaction. Les simulateurs disponibles sur les sites gouvernementaux permettent d’estimer l’impact d’un taux d’intérêt plus élevé sur le montant total à rembourser. Enfin, les personnes intéressées par un logement neuf peuvent se renseigner auprès des programmes d’aide à l’accession, notamment les dispositifs de défiscalisation ou les subventions locales, afin d’alléger le coût d’acquisition.",
+  "mots_cles": [
+    "immobilier",
+    "ventes",
+    "taux de crédit",
+    "prévisions 2027",
+    "logement neuf"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-11-29T11:02:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Quartier_La_Defence.JPG/1280px-Quartier_La_Defence.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alf van Beem",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Quartier_La_Defence.JPG",
+    "legende": "Futuristická čtvrť La Défense v Paříži]]",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Quartier La Defence.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Revenu",
+      "titre": "Immobilier neuf : ventes en chute de 24,4 % au T3 2026",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGJTUTRCTFVCN25tMHU5SkZDNzlVZy1nSWx2N1Z3SGNRWmlDbUdVVy1mbW5TWkRhOXlRdUM0dWJ5ZGw3MW1YR1FPXzZNRE9TVERJMGRxUzJCNXp0NllUVjBmc2pfMlhra1E3WG5JaWNQMWRrQ1FnUTltVEpndWc4WnE2djRlNDdoTGFGemhYQ0liTURHYlFsR2xZdU1jVURrQTNYaExRVW85RGpMZTNvSm83RUtRclB5SmtJVERsZzQtWElmaVdYdzYxNA?oc=5"
+    },
+    {
+      "media": "lejdd.fr",
+      "titre": "Immobilier : hausse des taux de crédit, baisse de 7 % des ventes… Les prévisions pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXluZmpiQ3VOT1RQSGRuLTVOcGtIZllPZXJuT1NNcGJYUHJZVzlzM3pmMmZ5MkQzU25wa1p2Rk9LTTA5aVVaTjlBZWFzSldBenJHSUtUYVhuUG1nUk80TXlWWi1jdDZudmdzdGRobjdLZkdhUWFZT2NodURReS01dC1TMFA5R1NIRTFKMmpXVEoyQWMzcS1zZWx2V05ZdjNmZEY0RlVjZWh3SHVjbUJmLTRoLTFWQ3dTV1loS2VR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
