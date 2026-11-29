@@ -1,0 +1,34 @@
+{
+  "slug": "ouistreham-lance-10-projets-pour-900-nouveaux-logements",
+  "titre": "Ouistreham lance 10 projets pour 900 nouveaux logements",
+  "chapeau": "La municipalité d'Ouistreham a présenté dix programmes immobiliers destinés à créer 900 logements. Ces constructions visent à répondre aux besoins en habitat de la population locale et à soutenir le dynamisme du territoire.",
+  "corps": "## Un plan ambitieux pour le parc immobilier local\nLe conseil municipal d'Ouistreham a dévoilé un ensemble de dix projets immobiliers qui, une fois réalisés, porteront le nombre total de nouvelles unités à 900. L’initiative s’inscrit dans la continuité des actions de la collectivité pour augmenter l’offre de logements, tant pour les ménages souhaitant acquérir un bien que pour ceux qui recherchent une location. Aucun détail supplémentaire n’a été communiqué sur la typologie exacte des logements (social, intermédiaire ou libre), ni sur les dates de mise en œuvre.\n\n## Qui peut être concerné par ces nouveaux logements ?\nLes futurs habitants pourront être des primo‑accédants, des familles en quête d’un espace plus grand ou des locataires à la recherche d’un logement dans la zone côtière. Les personnes souhaitant bénéficier d’aides au logement, comme les allocations familiales ou le dispositif APL, devront vérifier leur éligibilité auprès des services publics compétents (CAF, service‑public.fr). De même, les acquéreurs potentiels peuvent se renseigner sur les conditions de vente ou de location auprès de la mairie ou du service d’urbanisme de la ville.\n\n## Comment suivre l’avancement des projets ?\nLes dossiers de chaque programme seront soumis aux procédures d’instruction habituelles, incluant les autorisations d’urbanisme et les consultations publiques. Les résidents intéressés peuvent consulter le site officiel de la commune ou se rendre à la mairie pour obtenir les dossiers d’information, les plans d’aménagement et les échéanciers. Les informations seront également diffusées via les panneaux d’affichage municipaux et les bulletins d’information locale.\n\n## Impact attendu sur le marché local\nL’ajout de 900 logements devrait contribuer à diversifier l’offre résidentielle et à atténuer la pression sur les prix de l’immobilier dans la région. Une plus grande disponibilité de logements peut faciliter l’accès à la propriété pour les ménages modestes et soutenir la demande locative, notamment dans un secteur où la proximité de la mer attire de nombreux habitants et visiteurs. Les effets concrets sur les loyers ou les prix de vente resteront à observer une fois les projets achevés.",
+  "mots_cles": [
+    "Ouistreham",
+    "logement",
+    "immobilier",
+    "projets",
+    "habitat"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-11-29T17:01:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ouistreham-Capitainerie-du-port.JPG/1280px-Ouistreham-Capitainerie-du-port.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rundvald",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Ouistreham-Capitainerie-du-port.JPG",
+    "legende": "La capitainerie du port de Ouistreham dans le Calvados.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ouistreham-Capitainerie-du-port.JPG"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Immobilier à Ouistreham : voici 10 projets pour créer 900 logements",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0ZJUUljcjdDcTFmblNzbGlYeUJJQWJaMG9lU01WNjNjTmdQVExZb0tCQlJPUzZSdWdXdkdTSGswUTJIRG03bTYyOWVvY0psQmpuaUFFWVUybG9RMUlSOURsRGdhMlNhY0VqRDZlamxrZEdRUXVFbXlMS2RNS2wxU1ZLUVJTV015ei1hOFVKRmp1Uld5cVRuaVU5RTVYREJhTVFOUHNjWFBhaWpPMWZtVDBMN2g5QUFqaTRVSWJZcw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
