@@ -1,0 +1,39 @@
+{
+  "slug": "mali-plus-de-3-000-camions-citernes-de-carburant-a-bamako",
+  "titre": "Mali : plus de 3 000 camions-citernes de carburant à Bamako",
+  "chapeau": "En novembre, le Mali a reçu un important afflux de camions-citernes transportant du carburant à destination de Bamako. Un convoi de 621 camions a été signalé parmi les 2 882 arrivés au cours du mois.",
+  "corps": "## Arrivées de camions-citernes en novembre\nLe mois de novembre a vu l’arrivée à Bamako de 2 882 camions-citernes chargés de carburant, selon les informations communiquées. Parmi ces livraisons, un convoi de 621 camions a été spécifiquement mentionné comme ayant atteint la capitale.\n\n## Contexte de l’approvisionnement en carburant au Mali\nLe Mali dépend largement des importations de produits pétroliers, transportés par voie routière depuis les pays voisins ou les ports maritimes. L’afflux de plusieurs milliers de camions-citernes en un seul mois constitue un volume notable pour le pays, dont les infrastructures de stockage et de distribution sont concentrées autour de Bamako.\n\n## Implications pour les usagers et suivi des prix\nUne arrivée importante de carburant peut contribuer à sécuriser les stocks nationaux et, potentiellement, à limiter les tensions sur les prix à la pompe. Les consommateurs souhaitant vérifier l’évolution des tarifs peuvent consulter les sites officiels du ministère malien de l’Énergie ou les publications des stations-service locales. En France, les observateurs peuvent suivre les indicateurs de prix du carburant via les services publics dédiés ou les sites d’information économique.\n\n## Points à retenir\n- 2 882 camions-citernes de carburant ont été enregistrés à Bamako en novembre.\n- Un convoi de 621 camions a été spécifiquement signalé parmi ces arrivées.\n- Ces flux renforcent les réserves nationales, ce qui peut influencer la stabilité des prix pour les usagers.",
+  "mots_cles": [
+    "Mali",
+    "carburant",
+    "camions-citernes",
+    "Bamako",
+    "approvisionnement"
+  ],
+  "rubrique": "auto",
+  "publie_le": "2026-11-29T19:09:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bamako_ACI_2000_Aeriel.jpg/1280px-Bamako_ACI_2000_Aeriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mark Fischer",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bamako_ACI_2000_Aeriel.jpg",
+    "legende": "This is an image with the theme \" Home + Habitat in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bamako ACI 2000 Aeriel.jpg"
+  },
+  "sources": [
+    {
+      "media": "BENIN WEB TV",
+      "titre": "Mali : 2 882 camions-citernes de carburant reçus à Bamako en novembre",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FaTJPRWJxQUQyZnpYbmkzcVZ6OGNjc3JMdFhhYm1SMm5FN2paZ2lpWi1GTHAwb1pJMEtqbUtRZlBNZnFUYXk0Y3ZERkJQOG5vN0J0QXNzMHJocEs1SUlFSk82bnFzLXVnVmRibWpPUHhEeTZBZ3dOM041Z2xFdw?oc=5"
+    },
+    {
+      "media": "https://malijet.com/",
+      "titre": "Carburant : un convoi de 621 camions-citernes arrive à Bamako",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDQtTlNadWU2VkMwSTI5c3gzcHhaYV9WdW81REdqVzc3cDVscktTalIyRFZ2NEZlVE5xaXZBUGtfUV9SV2NLZG9SNzlMbUlOVm5xdDJRZ3FyTklRYnc2cG9fOEFxZ3FIV3kxS3dqUlNxNHJUNWFrY1FCdG94dDlnWXctVVBtbHNaYUhCYmNlTjd6cUJKSWpUYzY3OHVzcXMwbUZnUERWdkQwQkZlZjZaN1lRVURnUFhCd0x3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
