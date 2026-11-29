@@ -1,0 +1,39 @@
+{
+  "slug": "vooruit-suspend-sa-participation-en-attente-d-eclaircissements-fiscaux",
+  "titre": "Vooruit suspend sa participation, en attente d'éclaircissements fiscaux",
+  "chapeau": "Le parti belge Vooruit a annoncé qu’il ne prendra pas part à la réunion prévue lundi, faute de réponses sur l’indexation et la taxe envisagée pour les millionnaires. Cette décision souligne les incertitudes qui entourent le projet de fiscalité ciblée sur les hauts revenus.",
+  "corps": "## Contexte du débat fiscal\nLe gouvernement belge envisage, dans le cadre de sa réforme budgétaire, d’introduire une taxe spécifiquement destinée aux personnes dont le patrimoine dépasse le million d’euros. Parallèlement, la question de l’indexation de certains revenus ou prestations reste en suspens. Aucun texte officiel n’a encore été publié, et les modalités d’application restent à définir.\n\n## Position de Vooruit\nLe parti socialiste Vooruit, représenté notamment par son leader Conner Rousseau, a déclaré qu’il ne se rendrait pas à la réunion prévue lundi tant que les autorités ne fourniront pas d’éclaircissements sur ces deux points. Cette posture a été annoncée sans préciser de date de révision du projet.\n\n## Implications pour les contribuables\nL’absence de décision définitive signifie que les ménages, y compris les détenteurs de patrimoines élevés, ne savent pas encore si une nouvelle imposition sera mise en place ni comment l’indexation pourrait affecter leurs revenus. Les contribuables souhaitant suivre l’évolution de ces mesures peuvent consulter régulièrement les sites officiels tels que service-public.fr ou le portail du ministère des Finances pour obtenir les textes législatifs dès leur publication.\n\n## Suivi du dossier\nLe débat reste ouvert au sein du parlement, avec des positions divergentes entre les différents partis. Le gouvernement argue que la taxe viserait à renforcer la progressivité du système, tandis que l’opposition met en avant les risques de désincitation à l’investissement. Les discussions se poursuivront jusqu’à l’adoption éventuelle d’un texte, qui préciserait les taux, les seuils et les modalités d’application.",
+  "mots_cles": [
+    "taxe millionnaires",
+    "indexation",
+    "Vooruit",
+    "débat fiscal",
+    "budget"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-11-29T15:58:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Conner_Rousseau_-_2023_%28cropped%29.jpg/1280px-Conner_Rousseau_-_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lukasz Kobus",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Conner_Rousseau_-_2023_(cropped).jpg",
+    "legende": "Conner Rousseau, Leader of the Belgian political party Vooruit.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Conner Rousseau - 2023 (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Vif",
+      "titre": "Sans réponse sur l'indexation et la taxe des millionnaires, Conner Rousseau (Vooruit) ne viendra pas lundi",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYkd1MXNTS3JmZFk5SGxDanpUVGZBaU0xNEhnSlFpcEFvMExfZnJaSEFFd3d0NG40d25saDM3UjctLUZKRkMzU0pMVDI2Sy1jZHFhY1NJWDU1QVg1eWNrTXhzdEFtcWsyNkk3UzdJQjh6NEhDelhvZERjTGs5cXZWYmFTdVVDdkNlWTNzQmNpTWFCZ3ZjcHhiQk95SUFUdTRHVTdnQXU5SGk1ODBWTS1rQVZMOU4tNU91clgwTkgzUzNBX0N1WEJjcXByaHhyX3Q0aWVrUEdpUkw2TEdNUnlSTEpBQlNEX01MM0E1S1R1WGJ0cnNiaF91X3NpRXJlWWRy?oc=5"
+    },
+    {
+      "media": "RTBF",
+      "titre": "Crise dans l'Arizona : sans clarté sur l'indexation et la taxe des millionnaires, Vooruit ne viendra pas lundi",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWUNqRGJSTTFUSXFaeTRjQUNIVEhOU3FPb1F3MnJkY3BDNjdPS2lQZ0NPSHRHSjZmb1cyZXJMYmFDa09kYlFXRk9YUHFZVkNlZ0JIS3NyaEphcjdmNGpVR1ZWVkZYNml4VDRXYm1OWXpYNi1hajN1eXBxejgzV2hXQnowTlFMbWMzQXZMZVNDdkFkTGFPMFZZWlJHNE5HMFNxOUV5MXdIdWNyWS14VkxNLUlBMmN3SlVmREVVdjBFejF5Zi12Qm83YnAwcXRibFBrNDZsNm9pZzZXdmk2?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
