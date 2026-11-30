@@ -1,0 +1,39 @@
+{
+  "slug": "le-parlement-libanais-adopte-plusieurs-lois-sur-les-loyers-anciens-et-les-conges",
+  "titre": "Le Parlement libanais adopte plusieurs lois sur les loyers anciens et les congés parentaux",
+  "chapeau": "Une série de textes législatifs a été votée au Parlement du Liban, portant sur les anciens loyers, les congés de maternité et de paternité, ainsi que sur les nominations à l'UL. Les mesures entreront en vigueur suivant les procédures de publication officielle.",
+  "corps": "## Des dispositions sur les anciens loyers\nLe Parlement libanais a adopté un texte qui vise les loyers dits « anciens ». Bien que les modalités précises ne soient pas détaillées dans les informations disponibles, il s’agit d’une modification du cadre juridique qui régit les locations en cours. Les propriétaires et les locataires devront se référer aux futures publications du ministère concerné pour connaître les éventuels plafonds, obligations ou procédures de révision de loyer.\n\n## Congés de maternité et de paternité révisés\nParallèlement, une loi concernant les congés de maternité et de paternité a été adoptée. Cette mesure s’inscrit dans le prolongement des réformes sociales en cours, avec pour objectif d’harmoniser les droits des salariés pendant les périodes de naissance. Les entreprises et les salariés sont invités à consulter le texte officiel dès sa diffusion afin de vérifier les durées, les conditions d’éligibilité et les éventuelles démarches administratives à accomplir.\n\n## Nominations à l'UL\nLe même paquet législatif comprend également des dispositions relatives aux nominations à l'UL. Sans précision supplémentaire, il apparaît que le texte fixe les règles de désignation au sein de cette instance. Les personnes concernées, ainsi que les organisations concernées, devront suivre les instructions publiées par les autorités compétentes.\n\n## Suivi et mise en application\nToutes ces lois, une fois votées, seront publiées au Journal officiel du Liban avant d’entrer en vigueur. Les intéressés peuvent vérifier le contenu exact et les dates d’application sur les sites officiels du gouvernement libanais ou en consultant le service public dédié. En cas de doute, il est recommandé de se rapprocher d’un conseiller juridique ou d’un représentant syndical pour obtenir des éclaircissements adaptés à leur situation.\n\nCes changements législatifs, bien que présentés de manière succincte, peuvent avoir un impact significatif sur la gestion quotidienne des loyers, la planification des congés parentaux et la gouvernance de l’UL. Une veille attentive des publications officielles permettra aux particuliers et aux entreprises de s’adapter dans les meilleures conditions.",
+  "mots_cles": [
+    "loyers",
+    "congés parentaux",
+    "Parlement libanais",
+    "nominations UL",
+    "législation"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-11-30T17:18:08+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/BeirutParliament.jpg/1280px-BeirutParliament.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Heretiq",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:BeirutParliament.jpg",
+    "legende": "Beirut , Lebanon - Lebanese parliament building at the Place d'Étoile",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:BeirutParliament.jpg"
+  },
+  "sources": [
+    {
+      "media": "Libnanews",
+      "titre": "Anciens loyers : que change le vote au Liban ?",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0N2haX3NoT1BFWjJOTkh4b1VzVjVmazl6UmNQQ09CQ2RRVEhnQi15cWxXVWhvRnRPZ3hTSlJzdVk3QTM4dG96ZDdVSnhJZGNOOXpxN2ZETHhSMzFKS1dBdXVWdGliTDdhY2djTTJpSllEYXc?oc=5"
+    },
+    {
+      "media": "L'Orient-Le Jour",
+      "titre": "Anciens loyers, congés de maternité et paternité au Liban, nominations à l'UL : une série de lois adoptée au Parlement",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONXRpN3NIdm5DTzUydUNCMmU4OWJYQWRLWDNKcWcwRDFKUXRua3owV1h4c08wUGlGdlR5MHMwaGJTQjVjR2x4N09IMmZhd0EtRE5HTU5sc3VpV2U4TDZ4Mlg5RmcxaTg1VFh5dmdXbWlUeFRVMXlTaXRKQ0ZrazA1ZWtLdFB6N3BiNVQ5RU9yaU4wQkNCWV9TWTkzeHlUV0dOOWRmdDY4OWZ0VWFNM3FaLUNQX3loZ1BuY1JfV3VhYU8tN0FoY1JKSGl2QmlBUC1CWXZRRzFvS05JWU5JenJwWGJZTU9HYTUxYzc5MjRIUkViX0plYWJv?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
