@@ -1,0 +1,43 @@
+{
+  "slug": "le-cac-40-progresse-grace-aux-valeurs-technologiques",
+  "titre": "Le CAC 40 progresse grâce aux valeurs technologiques",
+  "chapeau": "La Bourse de Paris a enregistré une hausse, portée en partie par les actions du secteur technologique. Cette évolution intervient alors que les investisseurs surveillent les mouvements de taux après la performance du S&P.",
+  "corps": "## Un rebond porté par la technologie\nLe principal indice français, le CAC 40, a clôturé en progression, les valeurs du secteur technologique jouant un rôle déterminant. Les entreprises spécialisées dans les services numériques, le cloud et les logiciels ont bénéficié d’une dynamique favorable, soutenant l’ensemble de l’indice. Cette tendance reflète l’appétit des investisseurs pour les titres liés à l’innovation, qui ont souvent affiché une résilience face aux incertitudes macro‑économiques. Pour les épargnants, le suivi de la performance du CAC 40 et de ses composantes technologiques se fait notamment via les sites officiels d’Euronext ou les plateformes d’information financière.\n\n## Le suivi des taux après la performance du S&P\nParallèlement à la hausse parisienne, les marchés mondiaux restent attentifs aux évolutions des taux d’intérêt, notamment après les récentes variations observées aux États‑Unis. Les décisions de la Réserve fédérale américaine influencent les anticipations de taux en Europe, ce qui peut impacter les valorisations des actions, y compris celles du CAC 40. Les analystes soulignent que les mouvements de taux peuvent modifier le coût du financement pour les entreprises technologiques, affectant ainsi leurs perspectives de croissance. Les investisseurs souhaitant vérifier l’impact potentiel sur leurs placements peuvent consulter les publications du ministère de l’Économie ou les bulletins de la Banque de France, accessibles en ligne.\n\nEn résumé, la progression du CAC 40, soutenue par les valeurs technologiques, s’inscrit dans un contexte où les acteurs du marché surveillent de près les indicateurs de taux internationaux. Les épargnants peuvent rester informés en suivant les mises à jour officielles des institutions financières et en consultant régulièrement les cotations de l’indice sur les sites d’Euronext.",
+  "mots_cles": [
+    "CAC 40",
+    "bourse",
+    "technologie",
+    "marchés financiers"
+  ],
+  "rubrique": "placements",
+  "publie_le": "2026-11-30T11:22:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Si%C3%A8ge_social_d%27Interparfums.jpg/1280px-Si%C3%A8ge_social_d%27Interparfums.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "McSyl",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_social_d%27Interparfums.jpg",
+    "legende": "Interparfums headquarters",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Siège social d'Interparfums.jpg"
+  },
+  "sources": [
+    {
+      "media": "Zonebourse",
+      "titre": "CAC 40 : La Bourse de Paris progresse, soutenue par les valeurs technologiques",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaFhlVnNLNU56eVdja3dyelJyT2plcERJT3VFODVIbHhLS20tTFRkWWVxa0x4SGhUbGVKcVJySEZQMkFTVGxLYmlRaVNocU1fY0w2bzFVMkc1SGxVOEZNVHp0WFctb3FZRGgxZHZVTlFOUmNKbkRza0QyNDM3UWFfbEY3aG56VlgxWUFBemlfY1JlTEJPRzQxN2FfSzF2OEpBNlY4RmNXWUNWbUl1R29qaDJwTGV5SVhNd2s4Ukk1Z1BaWnFfem1hV182NzZBcFFnOEE?oc=5"
+    },
+    {
+      "media": "ABC Bourse",
+      "titre": "CAC 40: La Bourse de Paris progresse, soutenue par les valeurs technologiques",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSUR6aTlLbjgxTVhRVTFsaTVHVmdBdjNZUHF1OE9qNXZrWVpibkJBdmQ0ZHNEa0tkeFQxSzl0TzRrYlY1cEFNOTE5WmRhcm5IdXh4RTY4R3I1anplaGpoczNYbUJUM1RpbmUyQ3lTMmd0TEUxbkpnbDZna3BaaDRuelh5MkZKZ0lRYmZVZ04zRlZ2VzJZZUI1TGQxNUlsUU5Odk1td2xHZ214Uk5GTTFjdzRKTUktQTg?oc=5"
+    },
+    {
+      "media": "Zonebourse Suisse",
+      "titre": "CAC 40 : La Bourse de Paris attendue en hausse, les taux surveillés après S&P",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWljdXZTMm1uSXVGd3FUTlZSZVNSa3V2VFAxaFZxLWxiak1Qc1ZIUThYaVlENVZLYkVYdHhMWE5BZmVVQlVPX0t4YVU4Xzg3N1J4RllmUFJRQkk5SUdNZXFSa2MtOVZzdlFDaUxKWDYwZ2JrYnpMa0lfUlZwMlpFbENUcVZyN2NLaTRNQllESmp4QUJJWWktU2hKWFFDeXpoZXVEbzZ6T3daSTFycE1zblRzSEFMY3Zmenl6RFFRNTdwcU10cTVUbDRLT184N2s?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}

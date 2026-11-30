@@ -88,5 +88,17 @@
       "Ces prix du carburant au plus bas : enfin une bonne nouvelle pour votre pouvoir d'achat ! /",
       "Pourquoi les prix du carburant diminuent ?"
     ]
+  },
+  {
+    "titre": "Baisse de plusieurs actions du CAC 40, Pernod Ricard -1,5%",
+    "texte": "Pernod Ricard a perdu 1,5 % tandis que Kering a reculé de 2 % après l’analyse d’Oddo BHF, reflétant une tendance à la baisse sur le CAC 40. La chute touche le secteur du luxe et des boissons.",
+    "rubrique": "placements",
+    "publie_le": "2026-11-30T11:22:36+00:00",
+    "titres_sources": [
+      "L'action Legrand rebondit de 1,5 %, parmi les plus fortes hausses du CAC 40",
+      "L'action Pernod Ricard, parmi les plus fortes baisses du CAC 40, cède 1,5 %",
+      "L'action Kering, parmi les plus fortes baisses du CAC 40, cède 2 % après Oddo BHF",
+      "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris"
+    ]
   }
 ]
