@@ -57,5 +57,26 @@
     "titres_sources": [
       "«La propriété privée, un rêve français qui se fissure» : ces 10 villes où acheter un logement est rentable en moins de 11 ans"
     ]
+  },
+  {
+    "titre": "Le CAC 40 progresse, porté par les valeurs technologiques",
+    "texte": "La Bourse de Paris a connu une hausse, les titres technologiques étant le principal moteur. Les investisseurs surveillent également les évolutions des taux après les mouvements du S&P.",
+    "rubrique": "placements",
+    "publie_le": "2026-11-30T09:41:00+00:00",
+    "titres_sources": [
+      "CAC 40 : La Bourse de Paris progresse, soutenue par les valeurs technologiques",
+      "CAC 40: La Bourse de Paris progresse, soutenue par les valeurs technologiques",
+      "CAC 40 : La Bourse de Paris attendue en hausse, les taux surveillés après S&P"
+    ]
+  },
+  {
+    "titre": "Nouvelles règles du cumul emploi-retraite, seuil 7 000 € en 2027",
+    "texte": "Les règles du cumul emploi-retraite seront appliquées dès 2026, avec un plafond de 7 000 € à partir de 2027. Le secteur du transport routier bénéficie de dérogations spécifiques.",
+    "rubrique": "retraite",
+    "publie_le": "2026-11-30T09:41:00+00:00",
+    "titres_sources": [
+      "Cumul emploi-retraite : règles 2026 et seuil de 7 000 € en 2027",
+      "Cumul emploi-retraite : le transport routier obtient des dérogations"
+    ]
   }
 ]
