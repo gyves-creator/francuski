@@ -175,5 +175,25 @@
       "Les Maraîchers d’Armor réunissent plus de 300 producteurs et salariés à Guingamp",
       "Les Maraîchers d’Armor réunissent plus de 300 producteurs et salariés à Guingamp"
     ]
+  },
+  {
+    "titre": "CAF annonce les dates de versement 2027 du RSA et des aides",
+    "texte": "La Caisse d'allocations familiales a annoncé que les versements du RSA, de l'APL et des allocations familiales seront effectués avant le 5 du mois en 2027. Certains paiements seront ainsi perçus plus tôt que d'habitude.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-11-30T21:39:14+00:00",
+    "titres_sources": [
+      "CAF 2027 : RSA, APL, allocations familiales, ces versements arrivent avant le 5 du mois",
+      "RSA, APL, allocations familiales, la CAF publie ses dates de versement 2027, certains paiements arrivent plus tôt"
+    ]
+  },
+  {
+    "titre": "CGT appelle à manifester pour salaires et retraites ce mardi",
+    "texte": "La Confédération générale du travail a lancé un appel à manifester pour les salaires et les retraites ce mardi. La mobilisation prévue vise à faire pression sur le gouvernement sur ces deux dossiers.",
+    "rubrique": "retraite",
+    "publie_le": "2026-11-30T21:39:14+00:00",
+    "titres_sources": [
+      "Loiret : la CGT appelle à manifester pour les salaires et les retraites ce mardi",
+      "Salaires et retraites : la CGT appelle à manifester ce mardi 1er décembre à Lyon"
+    ]
   }
 ]
