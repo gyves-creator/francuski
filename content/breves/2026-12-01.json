@@ -155,5 +155,28 @@
       "Commentez sur l'article \"L'Orne Combattante - L'Urssaf de l'Orne met en garde les entreprises : des mails plus vrais que nature réclament de l'argent\"",
       "L'Urssaf de l'Orne met en garde les entreprises : des mails plus vrais que nature réclament de l'argent"
     ]
+  },
+  {
+    "titre": "Taxe foncière : hausse annoncée dans plusieurs communes françaises",
+    "texte": "Le taux de la taxe foncière devrait augmenter de plus de 3 % en 2027, après une hausse de 20 % annoncée à Lille et des augmentations constatées en 2026 dans 64 communes de l’Aveyron. En 2025, 40 grandes villes présentaient déjà des taux comparés.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-01T20:21:01+00:00",
+    "titres_sources": [
+      "Taux de taxe foncière 2025 : 40 grandes villes comparées",
+      "Taxe foncière 2026 : les taux ont augmenté dans 64 communes en Aveyron",
+      "20 % sur le taux de la taxe foncière : cette annonce de la mairie de Lille qui fait bondir les habitants",
+      "Fiscalité locale : la taxe foncière progressera de plus de 3% en 2027"
+    ]
+  },
+  {
+    "titre": "Voitures électriques en tête des ventes neuves en France",
+    "texte": "Les ventes de voitures neuves ont été dominées en novembre par les modèles électriques, marquant une première historique en France. Cette performance place la mobilité électrique en tête du marché automobile national.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-01T20:21:01+00:00",
+    "titres_sources": [
+      "Ventes de voitures neuves : une première historique pour la voiture électrique en novembre !",
+      "La voiture électrique a dominé le marché de l'automobile en France pour la première fois",
+      "Les voitures électriques en tête des ventes pour la première fois en France"
+    ]
   }
 ]

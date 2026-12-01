@@ -1,0 +1,39 @@
+{
+  "slug": "aspim-prone-un-immobilier-collectif-tandis-que-des-riverains-manifestent-leur-op",
+  "titre": "ASPIM prône un immobilier collectif tandis que des riverains manifestent leur opposition",
+  "chapeau": "L’Association des Sociétés de Promotion Immobilière et de Management (ASPIM) appelle à transformer les projets immobiliers en initiatives collectives. Dans le même temps, des habitants expriment leur mécontentement face à un projet local, révélant des tensions entre promoteurs et riverains.",
+  "corps": "## Un appel à la mutualisation des projets immobiliers\nL’ASPIM a récemment déclaré que l’immobilier devait devenir « un projet collectif ». Cette position, annoncée dans le cadre de la campagne présidentielle de 2027, vise à encourager une coopération plus étroite entre les acteurs du secteur, les collectivités locales et les futurs occupants. L’objectif déclaré est de favoriser des logements plus accessibles et mieux intégrés dans le tissu urbain. Pour vérifier la portée de cette proposition, les intéressés peuvent consulter les communiqués de l’ASPIM sur son site officiel ou se référer aux publications du ministère du Logement.\n\n## Des riverains en colère contre un projet local\nParallèlement, une mobilisation de riverains a été signalée, avec le slogan « Votre projet, on n’en veut pas ! ». Les habitants protestent contre un projet immobilier dont les détails ne sont pas précisés dans les dépêches. Cette opposition reflète souvent des préoccupations liées à l’impact sur le cadre de vie, la densité, les services publics ou la préservation du patrimoine local. Les riverains sont invités à se rapprocher de la mairie ou du service d’urbanisme de leur commune pour obtenir le dossier complet du projet, assister aux réunions publiques et déposer leurs observations via les procédures prévues par le code de l’urbanisme.\n\n## Comment suivre l’évolution de la situation\nLes deux sujets, bien que distincts, s’inscrivent dans un débat plus large sur la manière de concilier développement immobilier et attentes des populations. Les citoyens souhaitant s’informer peuvent consulter les sites officiels tels que service-public.fr pour connaître les étapes d’instruction d’un permis de construire, ou le portail du ministère de la Cohésion des territoires pour les orientations nationales. Les associations de défense du logement et les conseils de quartier organisent souvent des séances d’information où il est possible de poser des questions aux représentants des promoteurs et aux élus locaux.\n\n## Perspectives pour les futurs projets\nSi l’idée d’un immobilier collectif se concrétise, elle pourrait entraîner de nouvelles formes de financement participatif, de co‑habitation ou de logements sociaux intégrés. En revanche, la réaction des riverains montre que chaque projet doit être présenté de façon transparente, avec une concertation précoce pour anticiper les oppositions. Les parties prenantes sont donc incitées à dialoguer dès les phases d’esquisse afin d’ajuster les plans aux besoins locaux tout en respectant les objectifs nationaux de logement.",
+  "mots_cles": [
+    "immobilier collectif",
+    "opposition riverains",
+    "ASPIM",
+    "urbanisme",
+    "logement"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-01T20:20:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/I_am_a_beautifull_donkey_in_a_beautifull_island_%28MCPA_of_La_Galite_Archipelago%29.jpg/1280px-I_am_a_beautifull_donkey_in_a_beautifull_island_%28MCPA_of_La_Galite_Archipelago%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anis Zarrouk",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:I_am_a_beautifull_donkey_in_a_beautifull_island_(MCPA_of_La_Galite_Archipelago).jpg",
+    "legende": "L'âne du Phare du Galiton (ASPIM de l'archipel de La Galite)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:I am a beautifull donkey in a beautifull island (MCPA of La Galite Archipelago).jpg"
+  },
+  "sources": [
+    {
+      "media": "Pierrepapier.fr",
+      "titre": "Présidentielle 2027 : l’ASPIM veut faire de l’immobilier « un projet collectif »…",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHB4YjBkNGpqMkJiSmFTcjJkS2x0Y2tIQVV1bFVxQkY0Sk1JOVBOV0lfWWcyWTFRWkRLU0lRbUJHdVFNSV81STZJbTc5cE5TeTdUcGFPc051ZC1ZclZ1VXkyeWR4dXFCcExab1NwUXgtaHdUV0F3THNwMDFFeTYwbzA4SDNlMk1JdENkc0RFTHp4RWdnY3VoQ0FRTll2dDd1SnREVG5Tb1lId1p6N1ppNWZiSHdxQjls?oc=5"
+    },
+    {
+      "media": "Le Bien Public",
+      "titre": "« Votre projet, on n’en veut pas ! » : la colère des riverains face à un projet immobilier",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOUZOcmZvdFJXeGljTW9mRzNBUmdiVnZYc3hzbk9JaFVOSWZOOTI0NnJRcmdES1JESXBxWHZBWTl6Z1lRM09pV0JId29aZDdDazVOSVh6d19nblpFRl9JMXZWdE9Ia1F3RkxpQ2FQVWQybnNTY2l2OHRiV091VzZaMUhNdEFIZDN5dWp5QVBHQWhsNjM0X0lkbHduLWZMbTVqZEVsTFZSbzcwZjBVMkNXMVhuckRObXBESHBmS0lMeHNiRDBHREVDeVJoeENNbk1YeU1CY2F5R2ZEN1c4U0lMOXd2THM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
