@@ -1,0 +1,39 @@
+{
+  "slug": "taxe-de-sejour-fonctionnement-et-ou-verifier-le-tarif-applique",
+  "titre": "Taxe de séjour : fonctionnement et où vérifier le tarif appliqué",
+  "chapeau": "La taxe de séjour reste un prélèvement local appliqué aux nuitées dans les hébergements touristiques. Des dessins humoristiques récents relèvent son impact quotidien sur les vacanciers.",
+  "corps": "## Principe de la taxe de séjour\nLa taxe de séjour est un impôt local perçu chaque nuit passée dans un hébergement touristique (hôtel, location meublée, camping, chambre d’hôte, etc.). Son objectif principal est de financer les services et infrastructures destinés aux touristes, comme la signalétique, la propreté des espaces publics ou les animations culturelles. Le montant varie selon la catégorie d’hébergement, la localisation (commune, zone touristique) et parfois la saison. Les collectivités locales fixent les barèmes chaque année dans le cadre de leur compétence fiscale.\n\n## Qui paie et comment vérifier le montant\nLe paiement de la taxe de séjour incombe au client, qui la règle directement à l’hébergement, souvent en même temps que le règlement de la facture de séjour. Les établissements sont tenus de collecter la taxe et de la reverser à la collectivité territoriale concernée. Pour connaître le tarif exact applicable, il convient de consulter le site internet de la mairie ou de la communauté de communes où se situe le logement. Les informations sont également disponibles sur le portail officiel service-public.fr, dans la rubrique « Taxe de séjour ». En cas de doute, les voyageurs peuvent s’adresser à la réception de leur hébergement ou contacter la mairie via les coordonnées indiquées sur le site municipal.\n\n## Variations et exemptions éventuelles\nCertaines communes appliquent des exonérations ou des réductions, par exemple pour les jeunes de moins de 18 ans, les personnes en situation de handicap ou les séjours de courte durée. D’autres collectivités instaurent des tarifs différenciés selon la catégorie d’hébergement (hôtel 5 étoiles vs. camping). Il est donc recommandé de vérifier les conditions spécifiques de la destination avant la réservation. Les établissements sont obligés d’afficher clairement le montant de la taxe de séjour, ce qui permet aux usagers de s’y préparer financièrement.\n\nLes récentes caricatures mettant en scène la taxe de séjour rappellent son omniprésence dans le budget des vacanciers, tout en soulignant l’importance de la transparence et de la compréhension des règles locales. En s’informant à l’avance, chaque voyageur peut anticiper cette dépense et éviter les mauvaises surprises au moment du départ.",
+  "mots_cles": [
+    "taxe de séjour",
+    "hébergement touristique",
+    "collectivité locale",
+    "service-public.fr",
+    "tarif"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-01T06:35:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg/1280px-H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Charles Marville",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg",
+    "legende": "The Paris Town Hall, after the great fire of the Commune in 1871.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hôtel Ville Paris burnt Commune 1871.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Est Républicain",
+      "titre": "Humour. Le dessin du jour : Taxe de séjour",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdGw1MVY0ODZpNW1PX00wUXpyeHdSN1Znbklsa1BXSDU3TU5oMVNNZ0Y0dC1pN1VHekFlX1lQekVDOVhibkhHLVBnVllmSTA3TVAtQzRCWUcwMWwwaTAwSVpWeklFdlVnTFZiamtjZzZ3Rko2YmdSbEhWNjRzYkhheTNHSU5SVlFxYTJZ?oc=5"
+    },
+    {
+      "media": "Le Republicain Lorrain",
+      "titre": "Humour. Le dessin du jour : Taxe de séjour",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmpqWGMzRWxFMktwdWxkd1NTUG1ZdE02aF96SVdhQVNCTnctSXE2NmJiMnRfNVBOeVliWGcyZFBJOFAyTlFZaW03R2hfVXlvN2VhNW01Y3pwdUxiTkVheHUxMTZPYWNjTzZDaTlRTS1CTmRCUEtJNE8yWTFHN0EybFlmQjJ1M2NVamNFNV82cnIxZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
