@@ -1,0 +1,44 @@
+{
+  "slug": "nouvelles-mesures-d-aide-pour-les-travailleurs-independants",
+  "titre": "Nouvelles mesures d’aide pour les travailleurs indépendants",
+  "chapeau": "Des informations publiées le 1 début décembre 2026 évoquent la mise à disposition d’aides au chômage partiel, à la transmission d’entreprise et à la retraite pour les indépendants. Aucun détail chiffré n’est fourni dans les dépêches consultées.",
+  "corps": "## Un cadre d’aide élargi aux indépendants\nDes titres publiés le 1 décembre 2026 signalent que les travailleurs indépendants peuvent désormais accéder à des dispositifs d’aide couvrant le chômage partiel, la transmission d’entreprise et la retraite. Les annonces proviennent de plusieurs sources, mais les résumés ne précisent pas les conditions d’éligibilité, les montants ou les dates d’entrée en vigueur.\n\n## Chômage partiel pour les indépendants\nDans le système français, le chômage partiel (ou activité partielle) permet à une entreprise de réduire ou suspendre l’activité de ses salariés tout en maintenant une partie de leur rémunération grâce à un dispositif de prise en charge par l’État. Les indépendants, qui ne sont pas salariés, ne bénéficient traditionnellement pas de ce mécanisme. Les titres suggèrent toutefois que des mesures spécifiques pourraient être mises en place pour les travailleurs non salariés, sans toutefois indiquer si ces mesures sont déjà en vigueur ou simplement projetées.\n\n## Aides à la transmission et à la retraite\nLes mêmes titres mentionnent également des aides liées à la transmission d’entreprise et à la retraite des indépendants. En France, des dispositifs existent déjà pour soutenir la cession d’une activité (exonérations de plus-values, aides à la reprise) ainsi que pour préparer la retraite (régime social des indépendants, dispositifs de retraite complémentaire). Les dépêches ne précisent pas si les nouvelles mesures modifient ces dispositifs, les renforcent ou créent de nouveaux mécanismes.\n\n## Vérifier sa situation\nFace à l’absence de précisions chiffrées, les travailleurs indépendants souhaitant savoir s’ils sont concernés doivent consulter les sites officiels tels que service-public.fr ou le portail du régime social des indépendants. Les informations relatives aux aides au chômage partiel, à la transmission ou à la retraite y sont régulièrement mises à jour. En cas de doute, il est possible de contacter directement l’Urssaf ou la caisse de retraite dont dépend l’activité.\n\n## Enjeux pour le budget des indépendants\nSi les mesures annoncées se concrétisent, elles pourraient alléger la charge financière des indépendants confrontés à une baisse d’activité, faciliter la transmission d’entreprise et améliorer la préparation à la retraite. Toutefois, sans données précises, il reste difficile d’évaluer l’impact réel sur le budget personnel ou professionnel des travailleurs non salariés.",
+  "mots_cles": [
+    "indépendants",
+    "chômage partiel",
+    "transmission d'entreprise",
+    "retraite",
+    "aides publiques"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-01T15:30:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/CPSTI_%28couleur_avec_baseline%29.png/1280px-CPSTI_%28couleur_avec_baseline%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CPSTI",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CPSTI_(couleur_avec_baseline).png",
+    "legende": "Logo représentant une personne les bras levés, et les 5 lettres du conseil de la protection sociale des travailleurs indépendants, assorti d'un slogan \"ensemble pour la protection sociale des travaill",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CPSTI (couleur avec baseline).png"
+  },
+  "sources": [
+    {
+      "media": "Paperjam News",
+      "titre": "Le chômage partiel à portée des indépendants",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42SElIdjBaMFl1S1AwRnlQblgwdTlJRHJmVlQ4b0F6ZUZscG5ZTENTOGdjYm43d3R5OVFXejVjR3h5UnVic1FQZUdQNllIZTA1WEx1M2JGb3lXLXRtVDFNMUZWLXlZbGw4a05rSkhObTJ0TmxxVE9Ja1hsZjU?oc=5"
+    },
+    {
+      "media": "cedarnews.net",
+      "titre": "Travail au Luxembourg: Chômage, transmission, retraite: des aides pour les indépendants",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0xUUHotWlQ3a2dCd2FHdVpYSGphbThhN2p0Z1hzNVlDdko5M2tlMGtMejg3b29NSDNDN3dNVFRSdUl6X2lkMEdrZEVSTXpjclZIbVYzcjRjaHpqc3RCOUNiYjVyVTlFQ1gxU21saFpTNXBrZmJpWjJBbTc0VXpIeVFLUnNTV2RxMDNaa2hYZ3FxLVF3bDFOMnRwQ0tzdWhKaUN0Mlk1VU9QaVk?oc=5"
+    },
+    {
+      "media": "L'essentiel",
+      "titre": "Chômage, transmission, retraite: des aides pour les indépendants",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlBiNDUyNUZvbnlzcHNYSDY1VWFFNUZuclktQjNyaE45aWFJNWlEQXhHeXgyMkNlN3ZGS1IxNFB3dDRwOUZoOHV2dXFRVnptVVFIaThDWEpmZll0OFNUVWFKWGZSeVRfYzJSR19qcUxtbHFBT2h6a09kX0hSbjNTaWIzbFFWVFAyNGpHRVhJOEFzaEI2eTJYMnJHSS10MURuc0ZDbkZFWjVQanZYXzBLRVZaUFROckhDZVJKOTNxejllcDQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
