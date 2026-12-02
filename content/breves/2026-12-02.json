@@ -8,5 +8,25 @@
       "L’agent immobilier ne peut pas réclamer sa commission si elle ne figure pas dans le mandat et dans l’acte de vente",
       "L’agent immobilier ne peut pas réclamer sa commission si elle ne figure pas dans le mandat et dans l’acte de vente"
     ]
+  },
+  {
+    "titre": "Taux d'emprunt immobiliers à 4 % et ventes en chute en France",
+    "texte": "Les taux d'emprunt hypothécaires ont atteint 4 % en France, poussant le nombre de transactions immobilières à la baisse. Cette situation s'inscrit dans un contexte de récession nationale et de hausse du chômage.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-02T07:52:57+00:00",
+    "titres_sources": [
+      "Sur le marché immobilier, les taux d'emprunt atteignent 4% et le nombre de ventes chute",
+      "Sur le marché immobilier, les taux d'emprunt atteignent 4% et le nombre de ventes chute"
+    ]
+  },
+  {
+    "titre": "INEA prend 21,7 % du capital de SerenySun Energies",
+    "texte": "L'INEA a acquis 21,7 % du capital de SerenySun Energies. Cette prise de participation vise à renforcer la transition énergétique des territoires et à soutenir l'innovation dans l'immobilier durable.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-02T07:52:57+00:00",
+    "titres_sources": [
+      "PARIS : Immobilier durable – INEA acquiert 21,7 % du capital de SerenySun Energies",
+      "INEA entre au capital de SerenySun Energies : Accélérer la transition énergétique des territoires et poursuivre l’innovation au service de l’immobilier durable"
+    ]
   }
 ]
