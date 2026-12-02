@@ -1,0 +1,39 @@
+{
+  "slug": "le-dernier-gardien-de-phare-breton-prend-sa-retraite-sans-successeur",
+  "titre": "Le dernier gardien de phare breton prend sa retraite sans successeur",
+  "chapeau": "Le dernier gardien de phare en activité en Bretagne a officiellement quitté ses fonctions. Son poste n'est pas pourvu, marquant la fin d'une présence humaine permanente sur les phares de la région.",
+  "corps": "## Un poste historique qui s'éteint\nAprès plusieurs décennies de service, le dernier gardien de phare de la côte bretonne a mis un terme à sa carrière. Cette retraite intervient alors que les autorités ont annoncé qu'aucun nouveau gardien ne sera nommé pour le remplacer, confirmant la transition complète vers la automatisation des feux maritimes.\n\n## Conséquences pour le personnel de la fonction publique\nLe départ du gardien s'inscrit dans le cadre du régime général de retraite des fonctionnaires. Comme tout agent public, il bénéficie d'une pension calculée selon les règles en vigueur au moment de son départ, notamment la durée d'assurance et les cotisations versées tout au long de sa carrière. Les retraités du secteur public peuvent vérifier leurs droits et simuler le montant de leur pension sur le site service-public.fr, rubrique \"Retraite des fonctionnaires\".\n\n## Impact sur la gestion des phares\nL'absence de remplacement signifie que la surveillance et l'entretien quotidien du phare seront assurés par des équipes techniques spécialisées et des systèmes de télésurveillance. Cette évolution, déjà mise en œuvre dans la plupart des sites côtiers, vise à réduire les coûts de fonctionnement tout en maintenant la sécurité maritime. Les usagers du littoral sont invités à signaler tout dysfonctionnement via les services de la marine nationale.\n\n## Que retenir pour les futurs retraités\nCette retraite illustre la fin d'un métier traditionnel, mais elle rappelle également les garanties de la retraite publique. Tout fonctionnaire, quel que soit son corps d'affectation, doit s'assurer que ses trimestres sont bien enregistrés et que ses informations personnelles sont à jour. En cas de doute, il est possible de consulter son relevé de carrière sur le site officiel des retraites ou de prendre contact avec la caisse de retraite dont il dépend.\n\nLe départ du dernier gardien de phare breton marque donc la clôture d'une ère, tout en soulignant le fonctionnement du système de retraite des agents de l'État, qui continue de garantir une pension aux salariés ayant accompli leurs années de service.",
+  "mots_cles": [
+    "gardien de phare",
+    "Bretagne",
+    "retraite",
+    "fonction publique",
+    "pension"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-02T09:46:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Phare_de_Menton_2011-06-06_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Berthold Werner",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Phare_de_Menton_2011-06-06_(cropped).JPG",
+    "legende": "France, Menton seen from the Boulevard de Garavan",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phare de Menton 2011-06-06 (cropped).JPG"
+  },
+  "sources": [
+    {
+      "media": "20 Minutes",
+      "titre": "Le dernier gardien de phare de Bretagne part en retraite sans être remplacé",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWxLdU1DaHE0ZVBHRUNJNHdwbGJNVEdhWHEzdzd0WXczaGoxNTdLOHVLcjU4cmY5RFhvV2V1WUZVN2FpamtIX2V5YV9aakw3SjhVM0k4NF9nZEwzNkRoazFxRWZOSnEtWEc4NUZDYnhmclY5YVphWVh5QWV2RHBIMGlwWUxJUEZWY0FDNEpnYzdtMEJDY1FDb2s2T2x0NkMyb1hQQTVmOW9MTnR4VjFPazhaNFpRanl1bW82bHpmX2Q?oc=5"
+    },
+    {
+      "media": "Yahoo Actualités",
+      "titre": "Bretagne : « Il va me manquer »… Le dernier gardien de phare a quitté son « bon copain » et pris sa retraite",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2JhNkkxTVQyeTREcWs1R1NTYzBGc0JlQ0JKRTdKX0lQQTNvXzdEbldBSXVlVDlBSTFXZkxLaDlZZnRHaUI1b0dvOGdNQ09OYmVabHhyNFdqbWxTZXJvZjZWZmFGbnNTeUROeXdobUZ1SFh4ZGxPRlhaaWNrd0l2cEd3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
