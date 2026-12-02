@@ -1,0 +1,44 @@
+{
+  "slug": "smic-hausse-de-24-nets-nouveau-niveau-a-1-501-94",
+  "titre": "SMIC : hausse de 24 € nets, nouveau niveau à 1 501,94 €",
+  "chapeau": "Le salaire minimum français a été revalorisé de 24 € nets par mois, portant le SMIC à 1 501,94 € nets pour un temps plein. Cette augmentation, avancée d’un mois par le gouvernement, s’accompagne d’un dispositif supplémentaire qualifié de « coup de pouce ».",
+  "corps": "## Une revalorisation anticipée\nLe 1er décembre 2026, le salaire minimum légal en France a été porté à 1 501,94 € nets mensuels pour un emploi à temps plein, soit une hausse de 24 € nets par rapport au niveau précédent. Cette revalorisation, initialement prévue pour janvier 2027, a été avancée d’un mois par le gouvernement, qui a également annoncé la mise en place d’un « coup de pouce » destiné à soutenir davantage les salariés au SMIC.\n\n## Qui est concerné ?\nTous les salariés en contrat à durée indéterminée ou déterminée, à temps plein, dont la rémunération se situe au niveau du salaire minimum légal, bénéficient de cette hausse. Les travailleurs à temps partiel voient également leur salaire horaire ajusté proportionnellement. Les employeurs doivent appliquer le nouveau montant dès le premier jour du mois suivant la mise en œuvre, c’est‑à‑dire dès le 1er janvier 2027, conformément aux dispositions du Code du travail.\n\n## Vérifier son nouveau salaire\nPour s’assurer que le nouveau montant a bien été appliqué, chaque salarié peut consulter son bulletin de paie ou recourir aux services en ligne du ministère du Travail. Le site officiel service‑public.fr propose un simulateur permettant de comparer l’ancien et le nouveau salaire net. En cas de doute, il est possible de solliciter l’inspection du travail ou de contacter le représentant du personnel au sein de l’entreprise.\n\n## Le contexte européen\nL’augmentation du SMIC intervient dans un contexte où plusieurs pays de l’Union européenne réexaminent leurs niveaux de salaire minimum. Bien que les chiffres exacts des pays voisins ne soient pas fournis dans les informations disponibles, le gouvernement souligne l’importance de maintenir le pouvoir d’achat des salariés français face aux évolutions du marché du travail européen. Les observateurs attendent désormais les comparaisons chiffrées qui seront publiées dans les prochains mois.\n\n## Perspectives\nCette revalorisation, qualifiée de « coup de pouce », s’inscrit dans la politique salariale du gouvernement visant à soutenir le pouvoir d’achat des ménages les plus modestes. Les organisations syndicales et patronales ont réagi, certains saluant la mesure tandis que d’autres demandent des ajustements supplémentaires. Le suivi de l’impact sur le coût du travail et sur le niveau de vie des salariés sera réalisé par les instances statistiques nationales.",
+  "mots_cles": [
+    "SMIC",
+    "revalorisation",
+    "salaire minimum",
+    "pouvoir d'achat",
+    "France"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-02T06:19:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gouvernement_Queuille_1951.jpg/1280px-Gouvernement_Queuille_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Inter",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Gouvernement_Queuille_1951.jpg",
+    "legende": "Le gouvernement Queuille III de mars 1951",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Gouvernement Queuille 1951.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+      "media": "franceinfo",
+      "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMWw1VDg2cnFkTXlkelV6Um9ReldFeVoyS3JDQVJwX2VxVEozTFI3d0RYNnNXOVF5UVV0eHZ5NEhISnBwc2xDQ3EtMWg4OFl6TmVoRE9uOE00cFloM0ZZZ0kyNGlOYTZQbk1WeWV4SzlsSmpZano4cTlobmlZR0hyMEtCcnFZdU9ZcTdSNTAyQkFxc28wSGRGZlVXMFZycFFZOHpQNFpTcDdYT21RYVItanlnMmdKN2VPRWl0Wlk5aWpQY09nV3IxaXdqeFR2SS1wekNRLUlaQ1ZMeHVWQ1NKTG56RXl2NWNVZi1DNi05MkU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
