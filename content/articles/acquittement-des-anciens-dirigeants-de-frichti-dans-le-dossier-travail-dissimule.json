@@ -1,0 +1,33 @@
+{
+  "slug": "acquittement-des-anciens-dirigeants-de-frichti-dans-le-dossier-travail-dissimule",
+  "titre": "Acquittement des anciens dirigeants de Frichti dans le dossier travail dissimulé",
+  "chapeau": "L'ancienne présidente et l'ex‑directeur général de la plateforme de livraison Frichti ont été relaxés après avoir été jugés pour travail dissimulé et emploi illégal d'étrangers. Le tribunal a considéré que les coursiers étaient des travailleurs indépendants, une orientation différente de celle adoptée dans les affaires Deliveroo, Foodora et Take Eat Easy.",
+  "corps": "## Faits et décision de justice\nEn septembre, le tribunal a rendu son verdict dans le procès opposant les anciens dirigeants de Frichti – plateforme de livraison liquidée en 2023 – à l'accusation de travail dissimulé et d'emploi illégal d'étrangers. La cour a estimé que les coursiers intervenant pour la société étaient des indépendants, ce qui a conduit à la relaxation de l'ancienne présidente et de l'ex‑directeur général. Cette décision s'inscrit dans un contexte où d’autres entreprises du même secteur ont vu leurs pratiques jugées comme relevant du salariat.\n\n## Contexte juridique du travail dissimulé dans l'économie de plateforme\nLe travail dissimulé désigne le fait de ne pas déclarer une activité salariée ou de la masquer sous le statut d'indépendant. Dans le secteur de la livraison à domicile, plusieurs affaires récentes – notamment contre Deliveroo, Foodora et Take Eat Easy – ont abouti à des jugements reconnaissant les coursiers comme salariés, avec les droits afférents (contributions sociales, protection du droit du travail, etc.). La décision concernant Frichti contraste avec ces précédents, soulignant la complexité juridique qui entoure la qualification du lien de travail dans les modèles économiques basés sur les plateformes numériques.\n\n## Implications pour les salariés et les entreprises du secteur\nPour les travailleurs, la qualification en tant qu'indépendant implique l'absence de cotisations sociales obligatoires et de protections liées au contrat de travail, comme le salaire minimum ou les congés payés. En revanche, les entreprises bénéficient d'une flexibilité accrue et d'une réduction de leurs charges patronales. La relaxation des dirigeants de Frichti rappelle aux acteurs du marché que chaque dossier peut être examiné au regard de ses spécificités factuelles, et que les décisions de justice restent variables selon les circonstances présentées.\n\n## Comment vérifier sa situation\nToute personne exerçant une activité de coursier ou de prestation via une plateforme peut s'informer sur son statut en consultant les sites officiels tels que service‑public.fr ou le site du ministère du Travail. En cas de doute, il est possible de solliciter un conseil juridique gratuit auprès des maisons de justice et du droit ou de contacter les syndicats représentatifs du secteur de la livraison. Ces démarches permettent de confirmer si la relation de travail correspond à un contrat de prestation indépendante ou à un contrat de travail salarié, et d'identifier les droits et obligations associés.",
+  "mots_cles": [
+    "travail dissimulé",
+    "couriers indépendants",
+    "gig economy",
+    "Frichti"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-02T12:24:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Family_dining.jpg/1280px-Family_dining.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Family_dining.jpg",
+    "legende": "Woodcut of family dining, from the Roxburghe Ballads",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Family dining.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Les ex-dirigeants de Frichti poursuivis pour travail dissimulé et emploi illégal d’étrangers ont été relaxés",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
