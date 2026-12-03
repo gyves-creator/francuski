@@ -1,0 +1,39 @@
+{
+  "slug": "le-budget-2027-rejete-par-le-conseil-national-quelles-consequences",
+  "titre": "Le budget 2027 rejeté par le Conseil national : quelles conséquences",
+  "chapeau": "Le Conseil national a refusé d’adopter le projet de loi de finances pour 2027, suite à l’alliance entre les forces de gauche et l’UDC. Cette impasse budgétaire soulève des incertitudes sur le financement des services publics et les mesures fiscales à venir.",
+  "corps": "Le Parlement a voté en première lecture le rejet du budget 2027, marquant une première interruption du processus législatif habituel. L’alliance entre la gauche et l’Union démocratique du centre (UDC) a conduit à l’échec du texte, sans que les raisons détaillées du désaccord ne soient précisées dans les informations disponibles.\n\n## Processus d’adoption du budget\nEn France, le projet de loi de finances est examiné successivement par les deux assemblées. Après adoption en première lecture, il doit être validé en seconde lecture ou, à défaut, faire l’objet d’un arbitrage. Un refus du Conseil national bloque la progression du texte et déclenche généralement le recours à une loi de finances rectificative ou à un texte de financement provisoire, afin d’assurer la continuité des dépenses publiques.\n\n## Conséquences d’un refus\nL’absence d’adoption du budget 2027 peut entraîner plusieurs effets concrets pour les ménages et les entreprises. Sans texte définitif, les recettes fiscales prévues (impôt sur le revenu, TVA, taxes locales) restent en attente, ce qui peut retarder la mise en œuvre de nouvelles mesures ou la modification de taux existants. De même, les dépenses de fonctionnement des administrations, les subventions aux collectivités locales et les aides sociales sont susceptibles d’être financées sur la base des prévisions de l’année précédente ou via des crédits temporaires. Les contribuables sont invités à surveiller les annonces officielles concernant d’éventuels ajustements de prélèvements ou de plafonds d’aides.\n\n## Suivre l’évolution de la situation\nLes citoyens peuvent vérifier l’avancement du texte budgétaire et les éventuelles décisions de financement provisoire sur les sites officiels tels que service-public.fr ou impots.gouv.fr. Les communiqués du ministère des Finances et les bulletins du Parlement offrent également des informations actualisées. En cas de doute sur l’impact d’une éventuelle modification fiscale, il est recommandé de consulter les simulateurs disponibles sur ces plateformes ou de contacter les services d’information fiscale de son centre des finances publiques.",
+  "mots_cles": [
+    "budget 2027",
+    "Conseil national",
+    "finance publique",
+    "loi de finances",
+    "implications fiscales"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-03T20:13:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Conseil_national_suisse_-_2023.png/1280px-Conseil_national_suisse_-_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thibault Macé",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Conseil_national_suisse_-_2023.png",
+    "legende": "Diagramme représentant la répartition des sièges du Conseil national suisse, au 23 octobre 2023.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Conseil national suisse - 2023.png"
+  },
+  "sources": [
+    {
+      "media": "Le Temps",
+      "titre": "Une alliance gauche-UDC fait échouer le budget 2027 au Conseil national",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wdS1FcVlOYnpNX0Vjb1ZHcFZ4VzV5dTBiSFFOOHowblExa1VmYVk0NVY1di1JQ2x4a1FxanR0OXltNFhydWtJTWVhVzd0SUdBSXpvdXRIQTFBQjc1SHEtVk5uaG9LTU8yYzFfWmdGSTJMU3ZJNWpMdDBrb2o?oc=5"
+    },
+    {
+      "media": "blue News",
+      "titre": "Le Conseil national refuse le budget 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3B1eENDYXctZ3BqQ1BMQ2N2WGhZTVZjV0VuNjk5MF83d2xoY0lBMDZnWkxkZkFzNDUyNERYa004OF9ISWNRdXg0aV83blZ2am9idk13WnVmUU96MHdMTTlDM2ZvYXo0SkJ5U1lfMEdFUzZQeXpkRS1qYm1BMXdWalVER05TUGxRcTlZ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
