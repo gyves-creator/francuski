@@ -19,5 +19,26 @@
       "Au CHU, environ 10 000 salariés appelés à voter aux élections pros pour élire leurs représentants syndicaux dont le rôle est souvent méconnu",
       "Au CHU, environ 10 000 salariés appelés à voter aux élections pros pour élire leurs représentants syndicaux dont le rôle est souvent méconnu"
     ]
+  },
+  {
+    "titre": "Échec du projet de loi logement à la commission mixte",
+    "texte": "Les députés et les sénateurs n'ont pas trouvé d'accord sur le texte de réforme du logement, entraînant un revers pour le gouvernement. Le ministre du Logement a qualifié cet échec de collectif et a exprimé sa déception.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-03T09:57:44+00:00",
+    "titres_sources": [
+      "Les députés et les sénateurs échouent à s'accorder sur le projet de loi sur le logement, un revers pour le gouvernement",
+      "Relance logement : après l’échec de la commission mixte paritaire, le projet de loi peut-il encore être adopté",
+      "Loi logement et commission paritaire : après l’échec, quelles règles s’appliquent en attendant"
+    ]
+  },
+  {
+    "titre": "Document Bercy révèle des échappées fiscales de fortunes",
+    "texte": "Un document inédit du ministère de l'Économie montre que certaines fortunes françaises ont largement échappé à l'impôt sur le revenu il y a dix ans. Cette révélation intervient alors que le débat sur la taxation des grandes fortunes s'intensifie.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-03T09:57:44+00:00",
+    "titres_sources": [
+      "DOCUMENT. Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans",
+      "DOCUMENT. Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans"
+    ]
   }
 ]
