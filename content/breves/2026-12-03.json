@@ -64,5 +64,26 @@
       "Présidentielle 2027. Redressement fiscal, factures et loyers impayées : Teddy Riner encore rattrapé par les affaires",
       "Présidentielle 2027. Redressement fiscal, factures et loyers impayés : Teddy Riner encore rattrapé par les affaires"
     ]
+  },
+  {
+    "titre": "Le CAC 40 progresse et frôle les 8 400 points à l’ouverture",
+    "texte": "Le CAC 40 poursuit sa progression, flirtant avec les 8 400 points à l’ouverture de Paris. Les indicateurs montrent une consolidation prudente avant la séance.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-03T12:33:43+00:00",
+    "titres_sources": [
+      "CAC 40: La hausse se poursuit à Paris",
+      "Ouverture Paris : le CAC 40 flirte avec les 8.400 pts",
+      "Pré-ouverture Paris : le CAC 40 consolide prudemment"
+    ]
+  },
+  {
+    "titre": "1 300 automobilistes saisissent le Conseil d’État contre la hausse des péages",
+    "texte": "Environ 1 300 conducteurs ont introduit une requête devant le Conseil d’État pour contester la hausse des frais de péage. Ils demandent le remboursement des sommes perçues jugées excessives.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-03T12:33:43+00:00",
+    "titres_sources": [
+      "Frais de péages en hausse : 1 300 automobilistes saisissent le conseil d'Etat pour récupérer leur argent",
+      "Péages : 1 300 automobilistes attaquent les tarifs au Conseil d'État"
+    ]
   }
 ]
