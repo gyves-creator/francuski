@@ -96,5 +96,29 @@
       "Assurance vie : attention aux taux boostés sur les fonds euros, la Banque de France alerte",
       "On vous promet un meilleur rendement de votre assurance vie si vous acceptez de risquer une partie de votre épargne: la Banque de France alerte"
     ]
+  },
+  {
+    "titre": "Le Conseil national rejette le budget 2027",
+    "texte": "Le Conseil national a refusé le projet de loi de finances pour 2027 après trois jours de débats. Cette décision bloque l'adoption du budget et nécessite une nouvelle proposition du gouvernement.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-03T18:41:20+00:00",
+    "titres_sources": [
+      "Le National refuse le budget 2027",
+      "Le Conseil national refuse le budget 2027",
+      "Historique: le Conseil national refuse le budget 2027",
+      "Le Conseil national rejette le budget 2027 après trois jours de débats"
+    ]
+  },
+  {
+    "titre": "Pension pleine pour veuves et veufs dès janvier 2027",
+    "texte": "Le gouvernement a acté la revalorisation des retraites, prévoyant une pension à 100 % du conjoint décédé pour les veuves et veufs dès janvier 2027. Cette mesure s'applique à toutes les pensions de retraite concernées.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-03T18:41:20+00:00",
+    "titres_sources": [
+      "Retraites : ce qui va changer pour les veuves et les pensionnés dès janvier 2027",
+      "Revalorisation des retraites : la pension entière pour les veuves en vigueur dès janvier 2027",
+      "Le gouvernement acte la revalorisation des pensions de retraite dès janvier 2027",
+      "Retraite : les veuves et les veufs pourront toucher 100% de la pension du conjoint décédé à partir de janvier 2027"
+    ]
   }
 ]
