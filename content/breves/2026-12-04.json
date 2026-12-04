@@ -36,5 +36,25 @@
     "titres_sources": [
       "Miss France 2027 : salaire, cadeaux, avantages… voici les récompenses promises à la future reine de beauté"
     ]
+  },
+  {
+    "titre": "Des ultra-riches français auraient évité l'impôt sur le revenu en 2016",
+    "texte": "Un document interne des services de Bercy montre que, en 2016, dix foyers fiscaux parmi cinquante ont acquitté l’impôt sur le revenu. Il semblerait que certains ultra‑riches, dont le patrimoine s’élève à 5,3 milliard d’euros, n’aient payé aucun impôt et aient reçu 35 000 euros de remboursement.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-04T08:16:25+00:00",
+    "titres_sources": [
+      "Des milliers d'ultra-riches français échappent-ils à l'impôt sur le revenu ?",
+      "Des milliers d'ultra-riches français échappent-ils à l'impôt sur le revenu ?"
+    ]
+  },
+  {
+    "titre": "Âge moyen de départ à la retraite 2024 : 62 ans 11 mois",
+    "texte": "Il semblerait que, d’après la Drees, l’âge moyen de départ à la retraite en 2024 s’établisse à 62 ans et 11 mois, le niveau le plus élevé jamais enregistré. Ce repère dépasse les précédentes mesures et pourrait influencer les politiques de financement des retraites.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-04T08:16:25+00:00",
+    "titres_sources": [
+      "L'âge moyen de départ à la retraite a augmenté en 2024 : la Drees l'a mesuré, et votre année de naissance place votre âge légal avant ou après lui",
+      "62 ans et 11 mois : l'âge moyen de départ à la retraite en 2024, le plus tardif jamais mesuré"
+    ]
   }
 ]
