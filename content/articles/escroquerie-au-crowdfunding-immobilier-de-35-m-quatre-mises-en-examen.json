@@ -1,0 +1,38 @@
+{
+  "slug": "escroquerie-au-crowdfunding-immobilier-de-35-m-quatre-mises-en-examen",
+  "titre": "Escroquerie au crowdfunding immobilier de 35 M€ : quatre mises en examen",
+  "chapeau": "Une affaire de fraude présumée dans le secteur du financement participatif immobilier, estimée à 35 millions d’euros, a conduit à la mise en examen de quatre personnes. Cette enquête relance le débat sur les précautions à prendre avant d’investir via des plateformes de crowdfunding.",
+  "corps": "## Un dispositif de financement sous le feu des projecteurs\nLe 4 décembre, les autorités ont annoncé que quatre individus ont été placés sous le statut de mise en examen dans le cadre d’une escroquerie liée à un projet de crowdfunding immobilier. Le montant évoqué s’élève à 35 millions d’euros, ce qui place l’affaire parmi les plus importantes du secteur. Les faits reprochés concernent la collecte de fonds auprès d’investisseurs privés via une plateforme de financement participatif, avec des promesses de rendement liées à des opérations immobilières qui ne se sont pas concrétisées.\n\n## Qui est concerné et quelles sont les implications pour les épargnants ?\nLes victimes potentielles sont des particuliers qui, attirés par la perspective de placer leur argent dans l’immobilier sans mobiliser un capital important, ont confié leurs fonds à la plateforme incriminée. La mise en examen des quatre personnes indique que la justice considère les éléments comme suffisamment graves pour ouvrir une instruction. Pour les épargnants, le principal enjeu réside dans la perte éventuelle de leurs apports et dans la difficulté à récupérer les sommes investies. Les autorités rappellent que les procédures de remboursement peuvent être longues et dépendre de la liquidation éventuelle des actifs concernés.\n\n## Comment vérifier la fiabilité d’une plateforme de crowdfunding immobilier ?\nAvant de s’engager, il est recommandé de vérifier que la plateforme est enregistrée auprès de l’Autorité des marchés financiers (AMF) ou d’un autre organisme de contrôle compétent. Les informations relatives à l’enregistrement, aux conditions de souscription et aux risques associés sont généralement disponibles sur les sites officiels tels que service-public.fr ou le portail de l’AMF. Les investisseurs peuvent également consulter les documents d’information (prospectus, rapports d’activité) et s’assurer que les projets proposés sont soutenus par des partenaires immobiliers reconnus. En cas de doute, il est possible de solliciter un avis auprès d’un conseiller juridique ou de contacter les services de la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF).\n\n## Perspectives et suivi de l’enquête\nL’enquête est en cours et les autorités n’ont pas encore précisé les suites judiciaires prévues. Les mises en examen constituent une première étape qui pourra déboucher sur des procédures de jugement ou, le cas échéant, sur des mesures de restitution des fonds aux investisseurs. Les personnes concernées sont invitées à se tenir informées via les communiqués officiels publiés sur les sites gouvernementaux, notamment ceux du ministère de l’Économie et des finances. Le suivi de l’affaire permettra d’évaluer les éventuelles mesures de renforcement du cadre réglementaire du crowdfunding immobilier, afin de mieux protéger les épargnants à l’avenir.",
+  "mots_cles": [
+    "crowdfunding immobilier",
+    "escroquerie",
+    "investisseurs",
+    "mise en examen"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-04T19:23:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Rue_des_immeubles_industriels_02.jpg/1280px-Rue_des_immeubles_industriels_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Brunodumaine",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_des_immeubles_industriels_02.jpg",
+    "legende": "Entresol, briques bleues, fer et pierre",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rue des immeubles industriels 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "MySweetImmo",
+      "titre": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDBwbmlPV0tueENqZmVNWXhScVVJUVY4NlpTOVo0azVvV2xWakNUNjlqaUhHTjRhUEN0aThPeGJiSm96R0ctdEdMa2Q3VHZIakVJVW5pTWpfSGFFTDRjelNlejRtY1lzVXNHdkF5aFA0UzllTjNlSk5tbVppRUg5Vlg0R05pVzlkM0VmRzZoRExoc2w5?oc=5"
+    },
+    {
+      "media": "MoneyVox",
+      "titre": "Crowdfunding immobilier : une escroquerie à 35 millions d'euros, quatre mises en examen",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ1pLdm00Y21SQXF2Rnc0ZnhRU3U2MXAzbXFFUnM4OFhRdU5YU09ycXloTnJWWERfVTdtTHhwQzVfSnFpZWxtbGt3c1EybUp6c0V5ZFZkbnlRbHk3ejh5MzdGLTYzVTNaUXR5NC12aUlsYXAxTFpXdFpXUTVVMC1mdFBOV2pPYURVVENRcVF6cWtuTHJ1VnJjdmVyQ0wtdTRGMTlLbUpwYWdYUUZzdDcyXzFaeVJsbzV6d3JPQ2pWU1pnQkNUNzcxQmp3dWw0ZWs?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
