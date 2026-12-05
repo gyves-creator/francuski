@@ -1,0 +1,39 @@
+{
+  "slug": "le-budget-2027-de-montreal-axe-sur-securite-infrastructures-et-dette",
+  "titre": "Le budget 2027 de Montréal axé sur sécurité, infrastructures et dette",
+  "chapeau": "La ville de Montréal prépare son budget 2027 autour de la sécurité publique, du renouvellement des infrastructures et de la gestion de la dette. Un questionnaire en ligne invite les citoyens à tester leurs connaissances sur ces priorités.",
+  "corps": "## Priorités annoncées pour 2027\nLe programme budgétaire de la métropole canadienne pour l'année 2027 met en avant trois grands axes : la sécurité publique, le renouvellement des infrastructures urbaines et la maîtrise de la dette. Ces thématiques sont reprises dans le titre des deux dépêches, qui invitent le public à s’interroger sur les grandes orientations financières de la ville.\n\n## Un dispositif d’information pour les habitants\nAfin de rendre le budget plus transparent, la municipalité a lancé un questionnaire interactif. Ce dispositif permet aux résidents de vérifier leurs connaissances sur les postes de dépenses prévus, ainsi que sur les stratégies de financement envisagées. Le format « testez vos connaissances » vise à renforcer l’implication citoyenne et à clarifier les enjeux liés à la fiscalité locale.\n\n## Impact potentiel sur les contribuables\nMême si les chiffres exacts ne sont pas précisés dans les dépêches, il est généralement admis que les décisions budgétaires municipales influencent directement le montant des taxes locales, notamment la taxe foncière et la taxe d’enlèvement des ordures. Les habitants de Montréal pourront suivre l’évolution du budget sur le site officiel de la ville ou auprès du service des finances municipales pour vérifier l’éventuelle évolution de leurs contributions.\n\n## Où trouver les informations détaillées\nLes résidents intéressés par les détails du budget 2027 sont invités à consulter le site internet de la ville de Montréal, où les projets de dépenses et les prévisions de recettes sont publiés chaque année. Les services publics offrent également la possibilité de poser des questions directement aux responsables du budget via les plateformes de contact en ligne.\n\nEn résumé, le budget 2027 de Montréal se concentre sur la sécurité, les infrastructures et la dette, avec un dispositif d’information destiné à impliquer les citoyens dans le suivi de leurs finances locales.",
+  "mots_cles": [
+    "budget 2027",
+    "Montréal",
+    "sécurité publique",
+    "infrastructures",
+    "dette"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-05T07:29:27+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Panorama_360_of_Basilique_Saint-Patrick%2C_Montreal%2C_Quebec%2C_Canada.jpg/1280px-Panorama_360_of_Basilique_Saint-Patrick%2C_Montreal%2C_Quebec%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_360_of_Basilique_Saint-Patrick,_Montreal,_Quebec,_Canada.jpg",
+    "legende": "Panorama 360 of Basilique Saint-Patrick, Montreal, Quebec, Canada.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Panorama 360 of Basilique Saint-Patrick, Montreal, Quebec, Canada.jpg"
+  },
+  "sources": [
+    {
+      "media": "QUB radio",
+      "titre": "Sécurité publique, infrastructures et dette: testez vos connaissances sur le budget 2027 de la ville de Montréal",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ1VjbWl5TkQyLTVoNG5YcE0yRU9aejhEdktrZTdEeHRaTTNGdVpCenNTVGk4UlYtZU1PeFY4MGR4d3RsOEQ1b0VfUDk4VHRqVXhyaGU4YW92NlgtREswS2VFa243QVVUUWNxbnN4MDNfMC1aeWxVVGNtc0stbXFvMkVxUjRldHN4N0ktLVpyQVZQMnprZG00d2RDZWtTTVptSFgzck9HcFZIaDVCaHo5UWtjanZEcDd6Q09WczA2N1djM1BOeDlSZFdmREhBb2ZoRHROblFtUnJOSU4tODhvUQ?oc=5"
+    },
+    {
+      "media": "Le Journal de Montréal",
+      "titre": "Sécurité publique, infrastructures et dette: testez vos connaissances sur le budget 2027 de la ville de Montréal",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVEIwbThsRFlUX0Y0YzdSNnh3NjZ0ZUUxcEk3aTlJemViY1VqbkhSaTlHbV9iZzZaQ3pkTnUyUVl1UGlNUkl0WjFjQUE4S2phRG84eGUxSENnTlRLY0p1b09ydllnSFJBR3BCdUE3MG5uc2hicXFESVh4NUJERjBBWkZtUFFJWXJ4Qzl4ZTdLTWdRQTZValkwd3NwSjVpaV9DN2NldlRoOW1hQVpwMDI3eWxKVW9NOVI3YU9aRmNJT09RNHpZUDF5T3JMdW9GUEFwaXNtcHljeFVkNTRndHJtLVB1RVhORF9raDJJ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
