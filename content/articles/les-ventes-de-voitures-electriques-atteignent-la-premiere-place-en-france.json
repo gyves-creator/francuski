@@ -1,0 +1,38 @@
+{
+  "slug": "les-ventes-de-voitures-electriques-atteignent-la-premiere-place-en-france",
+  "titre": "Les ventes de voitures électriques atteignent la première place en France",
+  "chapeau": "Une étude publiée le 5 décembre 2026 indique que les véhicules électriques sont devenus les modèles les plus vendus en France. Cette évolution s’accompagne d’un intérêt croissant des ménages pour les économies de carburant et les aides publiques.",
+  "corps": "## Une première historique pour le marché automobile\nLe classement des ventes mensuelles montre que, pour la première fois, les voitures électriques ont dépassé les motorisations thermiques en volume. Cette situation reflète la combinaison d’une offre élargie, d’une meilleure visibilité des points de charge et d’une prise de conscience environnementale accrue parmi les consommateurs.\n\n## Quels impacts sur le budget des foyers ?\nPasser à l’électrique modifie plusieurs postes de dépenses. Le coût du carburant disparaît, remplacé par l’électricité, dont le prix varie selon le fournisseur et le type d’abonnement. Les ménages peuvent également bénéficier du bonus écologique, dont les conditions d’éligibilité sont précisées sur le site service‑public.fr. En outre, la carte grise des véhicules électriques est partiellement ou totalement exonérée de taxe régionale dans plusieurs départements, ce qui réduit le coût d’immatriculation.\n\n## Comment vérifier son éligibilité aux aides ?\nLes aides à l’achat et les exonérations fiscales sont gérées par l’État et les collectivités locales. Pour savoir si vous pouvez en bénéficier, il suffit de consulter les simulateurs en ligne disponibles sur impots.gouv.fr ou le portail officiel du service public. Les critères habituels portent sur le revenu fiscal de référence, le type de véhicule (puissance, autonomie) et la date d’immatriculation.\n\n## Perspectives pour les prochains mois\nLes constructeurs annoncent le lancement de nouveaux modèles électriques, ce qui devrait renforcer l’offre et potentiellement stabiliser les prix. Le réseau de recharge continue de s’étendre, avec des points de charge rapides implantés le long des autoroutes et dans les zones urbaines. Cette dynamique pourrait encourager davantage de conducteurs à envisager le passage à l’électrique, notamment ceux qui souhaitent réduire leurs dépenses liées à l’énergie et profiter des incitations en vigueur.",
+  "mots_cles": [
+    "voiture électrique",
+    "ventes auto",
+    "aides publiques",
+    "budget ménage"
+  ],
+  "rubrique": "auto",
+  "publie_le": "2026-12-05T10:09:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-01.jpg/1280px-Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CEphoto, Uwe Aranas",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-01.jpg",
+    "legende": "Cologne, Germany: Electric Car Charging Point at TUV Rheinland Headquarters in Cologne, Germany",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Cologne Germany Electric-Car-Charging-Point-at-TUV-Rheinland-01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sud Radio",
+      "titre": "L’électrique en tête des ventes en France pour la première fois de l’histoire !",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaWlfYUh1cF91Um9rbHhhby02Mzl6bmVneVFZTm1rVXBwbkxKZGVkN0FqT0JEZTJRX2NPVFdsaG5wR3ZZUkhTMDBRdlFqRzg5bDFRU1NKYmF5RGg4Ympkc3ZxN095WVY1bHE1cWhCSFNwMmc?oc=5"
+    },
+    {
+      "media": "ici.fr",
+      "titre": "Ma première fois en voiture électrique",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbTVzelpheGY5YlZsV3pTU2xRSGJoeUE5RUxOeGtPSnlCeUNpS1ZMRE5ETkZ6VWhMYnlhcndJUEdSM3JJc051TnFmTFlid3pTTlhNdUhfV0lpakZCeURSUHdLclZvYkxIU0FEZGg4d0VJQ21DU3o3QUlXVW1pNVRlbTVlbGxVTjdUb0dtYUhnbkgwZw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
