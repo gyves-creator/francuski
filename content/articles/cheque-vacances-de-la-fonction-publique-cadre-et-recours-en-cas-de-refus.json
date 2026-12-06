@@ -1,0 +1,34 @@
+{
+  "slug": "cheque-vacances-de-la-fonction-publique-cadre-et-recours-en-cas-de-refus",
+  "titre": "Chèque vacances de la fonction publique : cadre et recours en cas de refus",
+  "chapeau": "Le chèque vacances destiné aux agents de la fonction publique est soumis à des conditions d’éligibilité, à un barème de bonification et à la possibilité d’interrompre l’épargne. Un dispositif de recours est prévu pour les demandes rejetées.",
+  "corps": "## Conditions d’éligibilité et barème de bonification\nLe dispositif du chèque vacances s’adresse aux salariés du secteur public, qu’ils soient titulaires ou contractuels. L’attribution dépend de critères définis par l’administration, notamment la situation familiale et le niveau de revenu. Un barème de bonification, mentionné dans le texte législatif, permet d’ajuster le montant du chèque en fonction de ces paramètres, sans toutefois préciser les seuils ou les montants exacts.\n\n## Interruption de l’épargne liée au chèque vacances\nLorsque l’agent choisit d’utiliser le chèque vacances, il peut suspendre temporairement le versement de l’épargne qui y est associée. Cette interruption est encadrée par les règles internes de la caisse gestionnaire, qui précise les modalités de reprise ou de clôture du plan d’épargne. Aucun chiffre ne précise la durée ou les conditions de réactivation.\n\n## Recours en cas de refus de la demande\nEn cas de refus de la demande de chèque vacances, l’agent dispose d’une procédure de recours. Celle‑ci implique généralement la saisine d’une commission interne ou d’un service dédié, qui réexamine le dossier à la lumière des critères d’éligibilité. Les modalités exactes de dépôt du recours, ainsi que les délais de réponse, sont détaillées sur les sites institutionnels tels que service‑public.fr.\n\n## Vérifier sa situation et les démarches à suivre\nPour connaître son droit au chèque vacances, l’agent peut consulter son espace personnel sur le site du ministère dont il dépend ou se rendre sur le portail officiel du service public. Les informations relatives aux conditions, au barème de bonification, à la gestion de l’épargne et aux voies de recours y sont régulièrement mises à jour. En cas de doute, il est recommandé de contacter le service des ressources humaines de son administration ou de consulter les fiches pratiques disponibles en ligne.",
+  "mots_cles": [
+    "chèque vacances",
+    "fonction publique",
+    "épargne",
+    "recours",
+    "conditions"
+  ],
+  "rubrique": "placements",
+  "publie_le": "2026-12-06T17:01:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Pont_Royal_and_Mus%C3%A9e_d%27Orsay%2C_Paris_10_July_2020.jpg/1280px-Pont_Royal_and_Mus%C3%A9e_d%27Orsay%2C_Paris_10_July_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pierre Blaché from Paris, France",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg",
+    "legende": "Pont Royal and Musée d'Orsay at dusk, Paris, France.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pont Royal and Musée d'Orsay, Paris 10 July 2020.jpg"
+  },
+  "sources": [
+    {
+      "media": "Reda KOHEN",
+      "titre": "Chèque vacances fonction publique : conditions, barème de bonification, épargne interrompue et recours en cas de refus",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObmpSakcxeUc3cTRiYTJ3Nmg0TFdTcWpOOFlCYmZwRnYtdF9LUUVlbDRTbHBYY3ZIbUVUb3VVZTdCRnRwNDY4ZVI3Y1NkQnpHX3NKR2RKRGw4N3V2WldtbkRSQUpQUzFuY1FQQ05xM1ZHRTBIMTZVUUNJNXM0ck0xb0ZlTEdDamE5c0VnQUpObzllS2V1X2k4ZEFWNDh3R1piNVBWWGFrT2FKYUhaZjJHbEZTdmFNZkxfWEZ4aDFHVQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
