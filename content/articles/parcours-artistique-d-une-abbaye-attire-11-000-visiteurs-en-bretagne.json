@@ -1,0 +1,39 @@
+{
+  "slug": "parcours-artistique-d-une-abbaye-attire-11-000-visiteurs-en-bretagne",
+  "titre": "Parcours artistique d’une abbaye attire 11 000 visiteurs en Bretagne",
+  "chapeau": "Un projet initié par les salariés d’une abbaye bretonne a transformé leurs décorations en un itinéraire artistique. Ce parcours a déjà réuni 11 000 visiteurs, illustrant le potentiel du patrimoine local comme vecteur d’attraction.",
+  "corps": "## Un projet né de l’initiative des salariés\nL’idée a émergé au sein même de l’établissement religieux, où les employés ont commencé à décorer leurs espaces de travail avec des motifs inspirés de l’histoire et de l’art monastiques. Ces créations, d’abord destinées à embellir les locaux, ont été rassemblées pour former un circuit accessible au public. Le parcours propose ainsi de découvrir, pièce par pièce, la manière dont le personnel a intégré le patrimoine de l’abbaye à des expressions contemporaines.\n\n## Une affluence qui dépasse les attentes\nDepuis son ouverture, le circuit a enregistré 11 000 visiteurs, un chiffre indiqué par les organisateurs. Cette fréquentation témoigne de l’intérêt des touristes pour les initiatives qui mêlent culture, histoire et créativité locale. Le flux de visiteurs provient tant des habitants de la région que des touristes en provenance d’autres départements, attirés par la singularité de l’offre.\n\n## Impacts sur l’économie locale\nMême si aucun montant précis n’est communiqué, la présence d’un tel public génère naturellement des retombées pour les commerces environnants : cafés, boutiques d’artisanat et hébergements voient leur fréquentation augmenter pendant les heures d’ouverture du parcours. Les acteurs du tourisme local, comme les offices de visite, peuvent ainsi promouvoir l’itinéraire comme une étape supplémentaire dans leurs circuits, renforçant l’attractivité de la zone.\n\n## Comment s’y rendre et s’informer\nLes informations pratiques – horaires, accès, modalités de visite – sont généralement diffusées sur le site officiel de l’abbaye et auprès des offices de tourisme de la région bretonne. Les visiteurs sont invités à consulter ces sources ou à appeler les services d’information touristique pour vérifier les éventuelles conditions particulières, notamment en période de fêtes religieuses ou de travaux de restauration.\n\n## Un modèle à reproduire ?\nLe succès de ce parcours montre que les initiatives internes aux structures patrimoniales peuvent devenir des leviers de dynamisation culturelle. D’autres sites historiques pourraient s’inspirer de ce modèle, en mobilisant leurs équipes pour créer des expériences originales tout en valorisant le patrimoine local.",
+  "mots_cles": [
+    "abbaye",
+    "tourisme culturel",
+    "Bretagne",
+    "visiteurs",
+    "artisanat"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-06T10:06:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Saint-Michel_abbaye_1.jpg/1280px-Saint-Michel_abbaye_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Markus3 (Marc ROUSSEL)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Michel_abbaye_1.jpg",
+    "legende": "Saint-Michel (Aisne, France) - L'abbaye.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Saint-Michel abbaye 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Comment les décorations des salariés d’une abbaye sont-elles devenues un parcours artistique attirant 11 000 visiteurs en Bretagne",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQm9rRURERHl4bWRtTzVPTW1FTGJ4S21mYnFFZGF0UVd3M0RuTnJUV2xrRFFqTkZZUFFma0V5REZJbmIxdms3Wjg2cFpXWk1vRVBIWXYxNkhPbnUyNE1NbV9QeUVSTUJIZDVjREFONlFHNGJMalVJN2lfS2NUR3V6RzJ2UGpUdW1Xa2dEOUcyRE9SSzNTYUZ2WmtSV21SN0staUIwdklqQ1VySVhPam94bWRYcDZrNktqZFMwY255NE9VUkFlVkVOUEFjMl84NHlKUkNrdzVlX3N5eFVfQlAtM1lOQlA0dzRaanNHdGFaYjlXZFJkMzhIQ25ZWTBoMUVwWFJrOVAxUWtsWGEzbExVenBTRE8zMWFMaXdn?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Comment les décorations des salariés d’une abbaye sont-elles devenues un parcours artistique attirant 11 000 visiteurs en Bretagne ?",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQeFdZdWlaSHZxUHFfRWlxN1R4UVRYSWtRQ0hUMnF3bV9FSnJEN01KLThaLTNFaWdwZXFmRHFzdWt2c0l0S1VBQ2hudWJCSmpJcXBYQldaT1ZLbVo1clIyTmJ2OFZBUzBzYnlxUGVSSjFpaVRJaHJvSVB5czV4V0VWbkRycUJDM01SaE51ZlRPTXBFUTQzcExGY0tZZmEwNGxuRGtxbms5cVNvM3FLWXBQNlFPbUFodE9RSGh1NkZvUHViR3gtLTV3cXFheUwzTWtHVXJlTWRxaUFGaDhfQXRwXzQwZFZIWUJRT3FEajRBYTRNMmdwZXA1TDMwRjVaemJSaTBuN0JSRUZ5b1hPTHgzem5QTWNpSWhvWk42S0JyQy1RamJ6Y0ozbE1DZ2g4WEtndmdwbE93?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
