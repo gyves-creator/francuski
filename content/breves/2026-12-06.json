@@ -130,5 +130,24 @@
     "titres_sources": [
       "Immobilier : les loyers augmentent de 4,1 % à Paris malgré la crise"
     ]
+  },
+  {
+    "titre": "Retraité logé à l’hôtel après fissures causées par des travaux",
+    "texte": "Un retraité dont la maison a été fissurée par des travaux d’assainissement vit à l’hôtel depuis dix mois, à ses frais. Il doit financer l’hébergement et les réparations entièrement.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-06T11:36:04+00:00",
+    "titres_sources": [
+      "Les travaux ont fissuré sa maison : ce retraité dort à l’hôtel depuis dix mois et doit tout payer de sa poche",
+      "Sa maison fissurée par des travaux d’assainissement dans sa rue, ce retraité vit à l’hôtel à ses frais depuis 10 mois"
+    ]
+  },
+  {
+    "titre": "Indépendants, cinquième période de versements anticipés disponible",
+    "texte": "Les travailleurs indépendants disposent d’une cinquième échéance de versements anticipés pour ajuster leurs impôts. Cette mesure leur permet de régulariser leur situation fiscale avant la date limite habituelle.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-06T11:36:04+00:00",
+    "titres_sources": [
+      "Indépendants: profitez de la cinquième période de versements anticipés pour ajuster vos impôts"
+    ]
   }
 ]
