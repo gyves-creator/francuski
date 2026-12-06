@@ -112,5 +112,23 @@
       "Comment les décorations des salariés d’une abbaye sont-elles devenues un parcours artistique attirant 11 000 visiteurs en Bretagne",
       "Comment les décorations des salariés d’une abbaye sont-elles devenues un parcours artistique attirant 11 000 visiteurs en Bretagne ?"
     ]
+  },
+  {
+    "titre": "L’économiste Michaël Lainé critique l’impact de l’euro sur la France",
+    "texte": "Dans une tribune, l’économiste Michaël Lainé affirme que le cadre monétaire de la zone euro étouffe les finances publiques françaises et nuit à la compétitivité du pays. Il dénonce que le débat public évite de critiquer la monnaie commune.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-06T11:04:19+00:00",
+    "titres_sources": [
+      "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »"
+    ]
+  },
+  {
+    "titre": "Les loyers à Paris augmentent de 4,1 % malgré la crise",
+    "texte": "Les loyers résidentiels à Paris ont progressé de 4,1 % selon les dernières données. Cette hausse s’inscrit malgré le contexte de crise économique qui touche le pays.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-06T11:04:19+00:00",
+    "titres_sources": [
+      "Immobilier : les loyers augmentent de 4,1 % à Paris malgré la crise"
+    ]
   }
 ]

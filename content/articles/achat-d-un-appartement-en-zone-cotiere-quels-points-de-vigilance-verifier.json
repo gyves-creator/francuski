@@ -1,0 +1,34 @@
+{
+  "slug": "achat-d-un-appartement-en-zone-cotiere-quels-points-de-vigilance-verifier",
+  "titre": "Achat d’un appartement en zone côtière : quels points de vigilance vérifier",
+  "chapeau": "Avant de signer un compromis pour un bien à Antibes, Juan‑les‑Pins ou Toulon, il convient d’examiner les risques environnementaux et les obligations liées à la copropriété. Le respect des plans de prévention et la connaissance des phénomènes naturels sont essentiels pour éviter des travaux imprévus ou des coûts supplémentaires.",
+  "corps": "## Risques et obligations à Antibes et Juan‑les‑Pins\nDans la partie varoise de la Côte d’Azur, les projets immobiliers sont soumis au Plan de prévention des risques d’incendie (PPRi) adopté en 2022. Ce document impose aux acquéreurs de vérifier l’existence d’éventuels travaux obligatoires, dont la date limite est fixée à juin 2027. En outre, la zone est exposée à la submersion, un phénomène qui peut affecter la valeur du bien et les assurances. Le statut de la copropriété doit également être étudié afin d’identifier d’éventuelles charges ou travaux collectifs liés à ces risques.\n\n## Particularités à Toulon\nDans la ville du Var, les acquéreurs doivent se pencher sur plusieurs phénomènes naturels. Les crues du Las, rivière qui traverse la commune, constituent un risque d’inondation ponctuel. Le secteur est aussi sujet aux chutes de blocs du Faron, un relief montagneux qui peut engendrer des mouvements de terrain. Le radon, gaz naturellement présent dans certaines nappes souterraines, est mentionné comme facteur à contrôler, notamment pour les habitations situées en sous‑sol. Comme pour les biens de la Côte d’Azur, la situation de la copropriété doit être examinée afin de connaître les éventuelles obligations financières ou techniques.\n\n## Comment vérifier ces éléments ?\nLes documents officiels relatifs aux plans de prévention, aux cartes des zones inondables et aux études géologiques sont généralement disponibles auprès de la mairie ou sur le site service‑public.fr. Les dossiers de copropriété, incluant les procès‑verbaux d’assemblée générale et le carnet d’entretien, permettent de connaître les travaux déjà réalisés ou prévus. Pour le radon, il est possible de consulter les relevés publiés par les services de l’État ou de demander un diagnostic à un professionnel certifié. En cas de doute, le notaire peut également orienter l’acquéreur vers les sources d’information appropriées.\n\n## Pourquoi ces vérifications sont cruciales\nIgnorer ces points de vigilance peut entraîner des travaux imposés après l’achat, des hausses de charges de copropriété ou des difficultés d’assurance. Les délais imposés, comme le terme de juin 2027 pour les travaux liés au PPRi, sont des échéances légales qui, si elles ne sont pas respectées, peuvent conduire à des pénalités ou à la suspension de la garantie de conformité. Ainsi, une analyse complète des risques et des obligations avant la signature du compromis protège le budget de l’acheteur et assure la pérennité de l’investissement immobilier.",
+  "mots_cles": [
+    "immobilier",
+    "risques naturels",
+    "copropriété",
+    "PPRi",
+    "crues"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-06T11:04:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Antibes_in_winter_%2816352944512%29.jpg/1280px-Antibes_in_winter_%2816352944512%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Franck Michel from Antibes, France",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antibes_in_winter_(16352944512).jpg",
+    "legende": "The French Riviera is certainly a beautiful region, and winter gives it something really special when you can see both the sea and snowy mountains at the same time. This is the colour version of &lt;a",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Antibes in winter (16352944512).jpg"
+  },
+  "sources": [
+    {
+      "media": "Reda KOHEN",
+      "titre": "Achat appartement à Antibes ou Juan-les-Pins : PPRi de 2022, travaux obligatoires avant juin 2027, submersion et copropriété, ce qu'il faut vérifier avant de signer",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWFER3pINXE1bUZOTXQ0WWc1LVJrUkI2a0w2UGQ2c2hRc2F3OVpaeXFMbDJZaWhUUXZNbFJZSnFGSjlRQ19kbWkyN2VtcllFV3k2T00wYTVIemNwSkNNMzFzYnRIU2RuSGpVMHdKRkFnRXQtWjM5N2VVMkRtMWtlYnJROHZucU83YzNlSlVRdG1qUUg2WnFibzlTRm02RHdJOEFIX2ViZkpZajVscnFDSFQ2bDFkU3JXSGowYWdmMlBZVVRIWXAwdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
