@@ -28,5 +28,27 @@
       "Comment faire pour demander l'aide carburant de 100 € – Vidéo pratique",
       "Comment comprendre la hausse des prix du carburant"
     ]
+  },
+  {
+    "titre": "Cours de plusieurs sociétés françaises affichés à la Bourse de Paris",
+    "texte": "Plusieurs entreprises françaises, dont STMicroelectronics, BNP Paribas, Renault, Hermès et Thales, sont cotées à la Bourse Euronext Paris. Leurs cours évoluent quotidiennement sur le marché.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-06T07:29:25+00:00",
+    "titres_sources": [
+      "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris",
+      "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris",
+      "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris",
+      "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris"
+    ]
+  },
+  {
+    "titre": "Option de semaine de quatre jours sans perte de salaire pour les salariés",
+    "texte": "Des entreprises pourraient proposer à leurs salariés une semaine de quatre jours tout en maintenant le salaire. Cette mesure viserait à améliorer l’équilibre entre vie professionnelle et personnelle.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-06T07:29:25+00:00",
+    "titres_sources": [
+      "« Un équilibre vie pro-vie perso » : ces salariés ont le choix de travailler 4 jours par semaine sans baisse de salaire",
+      "« Un équilibre vie pro-vie perso » : ces salariés ont le choix de travailler 4 jours par semaine sans baisse de salaire"
+    ]
   }
 ]
