@@ -149,5 +149,25 @@
     "titres_sources": [
       "Indépendants: profitez de la cinquième période de versements anticipés pour ajuster vos impôts"
     ]
+  },
+  {
+    "titre": "Décret 2027 : possible baisse du RSA et de la prime d’activité",
+    "texte": "Un décret prévu pour 2027 pourrait réduire le montant du RSA et de la prime d’activité. La Caisse d’allocations familiales a publié les dates de versement pour l’APL, le RSA et la prime d’activité en 2027.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-06T12:00:18+00:00",
+    "titres_sources": [
+      "RSA et prime d’activité : ce nouveau décret pourrait faire baisser vos aides en 2027",
+      "APL, RSA, prime d’activité : voici les dates de versement de la CAF en 2027"
+    ]
+  },
+  {
+    "titre": "Plafond 1 000 € et abattement 10 % : impact sur les retraites",
+    "texte": "Le Sénat a validé un plafond de 1 000 € et un abattement de 10 % sur les pensions. Selon les estimations, cet abattement pourrait faire perdre à chaque retraité plusieurs centaines d’euros, selon le texte de la 49.3.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-06T12:00:18+00:00",
+    "titres_sources": [
+      "Plafond à 1 000 € voté au Sénat : l'abattement de 10 % pourrait coûter des centaines d'euros à un retraité",
+      "Retraites : gel des pensions ou abattement à 1 000 €, ce que le 49.3 pourrait coûter"
+    ]
   }
 ]
