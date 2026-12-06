@@ -1,0 +1,39 @@
+{
+  "slug": "budget-2027-debat-sur-l-usage-du-49-3-et-ses-effets-sur-les-retraites",
+  "titre": "Budget 2027 : débat sur l’usage du 49‑3 et ses effets sur les retraites",
+  "chapeau": "Le projet de budget pour 2027 suscite un débat autour de l’éventuel recours à l’article 49‑3 ou à des ordonnances. L’enjeu principal concerne les conséquences possibles sur les pensions des retraités.",
+  "corps": "## Un contexte législatif en question\nLe texte du budget 2027 fait l’objet d’une discussion au sein du Parlement, où le gouvernement pourrait recourir à l’article 49‑3 de la Constitution ou à des ordonnances pour faire adopter certaines mesures. Ces procédures permettent d’imposer un texte sans vote en séance, mais elles sont souvent critiquées pour leur caractère accéléré.\n\n## Les retraites au cœur du débat\nL’un des points soulevés dans le cadre de ce budget est l’impact potentiel sur les pensions des retraités. Les discussions portent sur la façon dont les éventuelles mesures budgétaires, si elles étaient adoptées via le 49‑3 ou par ordonnance, pourraient modifier le niveau ou le mode de calcul des pensions. Aucun détail chiffré n’a été communiqué dans les dépêches consultées.\n\n## Positions et perspectives\nLe recours à l’article 49‑3 ou aux ordonnances est présenté comme une option pour garantir la mise en œuvre du budget dans les délais. Les opposants au gouvernement soulignent généralement les risques pour la transparence et le contrôle parlementaire, tandis que les partisans insistent sur la nécessité d’assurer la continuité des finances publiques. Le débat reste ouvert, et les conséquences concrètes pour les retraités dépendront des décisions qui seront prises lors de l’examen du texte.\n\n## Suivi de la situation\nPour connaître l’évolution du budget 2027 et les éventuelles mesures affectant les pensions, les citoyens peuvent consulter les sites officiels tels que service-public.fr ou le site du ministère de l’Économie et des Finances. Les informations seront actualisées au fur et à mesure des débats parlementaires.",
+  "mots_cles": [
+    "budget 2027",
+    "49-3",
+    "retraités",
+    "pensions",
+    "ordonnances"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-06T15:59:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/National_Assembly_Paris%28Assembl%C3%A9e_nationale%29_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg/1280px-National_Assembly_Paris%28Assembl%C3%A9e_nationale%29_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_Paris(Assembl%C3%A9e_nationale)_(Ank_Kumar,_Infosys_Limited)_02.jpg",
+    "legende": "National Assembly Building in Paris, France (French: Assemblée nationale)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:National Assembly Paris(Assemblée nationale) (Ank Kumar, Infosys Limited) 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Orange Actualités",
+      "titre": "Budget 2027 : 49-3 ou ordonnances, quelles conséquences pour les pensions des retraités ?",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcGlPSE9Bdlg2NzZXUVRWOUdhbXp2Y256OEpUSDNMampTYzZiUDUyVWI1TVdaMG95b0NMTjZIYnJGRDJaY3RYYl92SEZNSThReUdLdXVlYWVxQWtjOEV0RjZfeUZMMjliQWh5UlpFTVRES0F5UjJYVWpId0dzeEFtS0tKVERmcTNmS0c5TGdTYzBkbHQtczZwY0N0SXBuOFpJZjZERC02RjRzNXFPUFZKZlJmQTZKRmUwcG4xcEI4VnM0N3R1M0x0VTBYNEI3MUlhWkpCUTUyS29YUFUzN2luak1FWEg1RGxwbXZSdjNEeEc?oc=5"
+    },
+    {
+      "media": "lejdd.fr",
+      "titre": "Budget 2027: 49-3 ou ordonnances, l'impact sur les retraités",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY3RyMHo2TGFEeW92bklMbUZCS1FmTVhKWlNCemJCV1dHTWlBSzJBY3RtaTY1NXV5LV9DendVMTJOVUM1UmxDdG0zcTdZdm40MjMzaFpGMWFFcG0tSF9uaFUtSjBaRTZrcXo4ZVFXblpkVmFlLXpoX1BfS3E0M1BBTW1MQl8zUHd4OWlybm50QzdwYzZSNTVoVGxUZzdBbF9RZUxENXQxMTYwZ1E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
