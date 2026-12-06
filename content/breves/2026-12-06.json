@@ -70,5 +70,27 @@
       "Budget 2027 : neuf amendements d’Audrey Bélim adoptés malgré l’opposition du Gouvernement",
       "Budget 2027 : le Sénat adopte neuf amendements d’Audrey Bélim en faveur des Outre-mer, tous contre l’avis du Gouvernement"
     ]
+  },
+  {
+    "titre": "Nano S05, voiture électrique chinoise, devient Chevrolet au Brésil",
+    "texte": "La Nano S05, petite voiture électrique fabriquée en Chine, sera commercialisée sous la marque Chevrolet. La production est prévue au Brésil, marquant le premier assemblage de ce modèle dans le pays.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-06T09:05:57+00:00",
+    "titres_sources": [
+      "TMT présente la Nano S05, la voiture électrique la plus petite et la plus abordable du marché.",
+      "Cette petite voiture électrique chinoise devient une Chevrolet et sera fabriquée au Brésil",
+      "Honda lance une voiture électrique abordable : 502 km/charge, disponible en Asie."
+    ]
+  },
+  {
+    "titre": "Achat d'appartement : points clés à vérifier avant de signer",
+    "texte": "Avant de signer, il faut vérifier les risques d'inondation, les phénomènes géologiques comme les fissures ou les cavités, ainsi que la présence de radon. Le dossier de copropriété, les réglementations locales, la nappe phréatique ou les zones protégées doivent également être étudiés.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-06T09:05:57+00:00",
+    "titres_sources": [
+      "Achat appartement à Toulon : crues du Las, chutes de blocs du Faron, radon et copropriété, ce qu'il faut vérifier avant de signer",
+      "Achat appartement Reims : cavités et crayères, état des risques, copropriété, ce qu'il faut vérifier avant de signer",
+      "Achat appartement à Strasbourg : droit local, copropriété, nappe phréatique, port aux pétroles et secteur sauvegardé, ce qu'il faut vérifier avant de signer"
+    ]
   }
 ]
