@@ -1,0 +1,44 @@
+{
+  "slug": "cs-sfaxien-l-emporte-4-1-contre-le-real-bamako-en-coupe-de-la-caf",
+  "titre": "CS Sfaxien l'emporte 4-1 contre le Real Bamako en Coupe de la CAF",
+  "chapeau": "CS Sfaxien a battu le Real Bamako 4-1 lors du deuxième tour de la Coupe de la CAF. Cette victoire nette se joue à Bamako et ouvre la voie à l'équipe tunisienne pour la suite du tournoi.",
+  "corps": "## Résultat du match\nLe club tunisien CS Sfaxien a dominé le Real Bamako sur le terrain malien, inscrivant quatre buts contre un seul. Le score final, 4-1, reflète une supériorité nette de l'équipe venue d'Afrique du Nord. Aucun autre détail de la rencontre n'est disponible dans les dépêches.\n\n## Contexte de la compétition\nLa Coupe de la CAF, tournoi continental réservé aux clubs champions de leurs championnats nationaux, se déroule en plusieurs tours éliminatoires. Le deuxième tour, où s'est tenue cette rencontre, constitue une étape décisive pour les clubs qui souhaitent accéder aux phases ultérieures, notamment les huitièmes de finale. Les équipes victorieuses poursuivent leur progression dans un calendrier qui s'étale sur plusieurs mois.\n\n## Conséquences sportives et financières\nEn l'absence de précisions chiffrées, il est toutefois habituel que les clubs qualifiés pour les tours suivants perçoivent des dotations financières allouées par la Confédération africaine de football (CAF). Ces montants, définis dans le règlement de la compétition, sont destinés à soutenir les frais de déplacement, d'organisation et à récompenser les performances sportives. Les clubs peuvent ainsi ajuster leurs budgets en fonction de leur avancement.\n\n## Perspectives pour les deux équipes\nPour CS Sfaxien, la victoire ouvre la porte à un nouveau défi contre un adversaire encore à déterminer. La progression dans le tournoi renforce la visibilité du club à l'échelle continentale et peut attirer des soutiens supplémentaires. De son côté, le Real Bamako devra analyser les raisons de la lourde défaite à domicile et envisager les mesures à prendre pour rebondir dans les compétitions nationales.\n\n## Comment suivre l'évolution du tournoi\nLes informations officielles sont publiées par la CAF et peuvent être consultées sur son site internet ou via les communiqués des fédérations nationales de football. Les supporters et les personnes intéressées par les aspects budgétaires du sport peuvent également se référer aux rapports annuels de la CAF, accessibles sur le portail officiel de la confédération.",
+  "mots_cles": [
+    "Coupe de la CAF",
+    "CS Sfaxien",
+    "Real Bamako",
+    "football",
+    "tour"
+  ],
+  "rubrique": "aides-social",
+  "publie_le": "2026-12-07T15:23:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/CS_Sfaxien_2015.jpg/1280px-CS_Sfaxien_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "mustapha ennaimi",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CS_Sfaxien_2015.jpg",
+    "legende": "CS Sfaxien 2015",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CS Sfaxien 2015.jpg"
+  },
+  "sources": [
+    {
+      "media": "African Manager",
+      "titre": "Coupe de la CAF (Gr D/2e J): Le CS Sfaxien bat le Real Bamako au Mali (4-1)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjkzRmY1dVh2aWUxTUVXenQ0YmhpaDB3N01CTXY4S0RpMVJERzQ2NzA4WU5WejdWUm5WNU9lRmtKNkstaDU2V1NtZmVNZVNrTFJsR1lNMF9PaTZNZmxEbUJrUGx5enZCR0Zham1EVGlSOTBkWFE4ZE5hTUFmUS05SHhRVzZDRGtkWklNdjhyckptZGR6WEttbW5xU2N5NU0?oc=5"
+    },
+    {
+      "media": "https://malijet.com/",
+      "titre": "Coupe de la CAF : lourde défaite à domicile pour l'AS Real",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbEp6VUZtajhRZnhWVXVEZlVTYzdKMmFFcUJLdUZJT2RvaFp3dlBVYlpMZWFGMF9GWEl1NXdZem9IdjViQkZiWTN6MklISElqTXhTU1lMVFdYUXhka3BPU3ppaEdMbTlEVk9jWVFRQ2o1dG8xeUppSXpmRE5WeTZNNXRmUG1ZTHhlcWFNZWtWa25XUDJjVmM0eDRSQVRLMlA2UlpxaURJaUE4MjNLMy04NEJOZUg?oc=5"
+    },
+    {
+      "media": "webdo",
+      "titre": "Coupe de la CAF : Le CSS frappe fort à Bamako",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFVWT083Z0xjSTRiWm92Rk81bXdXU1d6M2lzVGxLUVVrTW1nTFRFMHhDQnQ2MkU1VWZhNkdOMDVhcmVtbFVOY0pNLVFTaW5FaWFWRlZCa21pTUxOUmpPaE9nd2VZa1NKNl96OWRDRkU4NVZBcWJSelpuZTN1MmhJZ2hyQWhWWDdERVRPYlotZnE5ODNmYWc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
