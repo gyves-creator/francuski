@@ -1,0 +1,34 @@
+{
+  "slug": "remunerations-2026-des-metiers-de-la-fonction-publique-grille-primes-et-avantage",
+  "titre": "Rémunérations 2026 des métiers de la fonction publique : grille, primes et avantages",
+  "chapeau": "Les grilles de salaire 2026 pour plusieurs professions de l’État ont été publiées, détaillant les traitements de base, les primes et les indemnités spécifiques. L’article fait le point sur les principaux éléments de rémunération et indique comment chaque agent peut vérifier sa situation.",
+  "corps": "## Une mise à jour des grilles de traitement\nLes dernières publications portent sur les rémunérations de cinq professions relevant du secteur public : infirmier et médecin militaires, préfet et sous‑préfet, professeur d’université, ainsi que contrôleur aérien. Pour chacune, la structure du salaire comprend un traitement indiciaire de base, auquel s’ajoutent des primes liées à la fonction, à l’ancienneté ou à la localisation, ainsi que des indemnités de logement ou de fin de fonctions le cas échéant. Les fiches détaillent également les mécanismes de remboursement ou d’indemnisation propres à chaque corps, comme les frais de déplacement pour les préfets ou les primes de service pour les militaires de santé.\n\n## Qui est concerné et quelles différences ?\nLes infirmiers et médecins militaires bénéficient de grilles spécifiques au ministère des Armées, incluant des primes d’engagement de servir et des remboursements de frais liés aux missions. Les préfets et sous‑préfets, fonctionnaires d’État, perçoivent un traitement de base auquel s’ajoutent des indemnités de logement et, en fin de mandat, des indemnités de départ. Les professeurs d’université, relevant du ministère de l’Enseignement supérieur, voient leur rémunération composée d’un traitement indiciaire, de primes de recherche et d’indemnités liées aux responsabilités administratives. Enfin, les contrôleurs aériens, employés par la Direction générale de l'aviation civile, sont rémunérés selon la grille ICNA, avec des primes de fin de carrière et des indemnités de poste.\n\n## Vérifier sa rémunération\nPour chaque catégorie, les informations officielles sont accessibles sur les sites institutionnels : le ministère concerné publie les grilles de traitement sur service‑public.fr, les bulletins de salaire détaillés sont consultables via le portail impots.gouv.fr, et les conditions d’attribution des primes sont précisées sur le site du ministère de la Défense pour les personnels militaires. Les agents peuvent également se rapprocher de leur service des ressources humaines ou consulter les conventions collectives applicables pour confirmer le montant exact de leurs droits.\n\n## Enjeux budgétaires pour les ménages\nConnaître la composition de son salaire permet d’anticiper les revenus nets, notamment en tenant compte des cotisations sociales et des prélèvements fiscaux. Les primes et indemnités peuvent représenter une part non négligeable du revenu disponible, influençant la capacité d’épargne ou de financement de projets. Les salariés du secteur public sont donc invités à vérifier chaque composante de leur rémunération afin d’ajuster leur budget familial en fonction des évolutions annoncées pour 2026.",
+  "mots_cles": [
+    "salaires fonction publique",
+    "grille indiciaire",
+    "primes publiques",
+    "rémunération 2026",
+    "avantages salariés"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-07T07:53:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Appel_du_Ministre_de_l%27Instruction_publique_et_des_Beaux-arts_%C3%A0_la_jeunesse_Fran%C3%A7aise_-_btv1b10050283m.jpg/1280px-Appel_du_Ministre_de_l%27Instruction_publique_et_des_Beaux-arts_%C3%A0_la_jeunesse_Fran%C3%A7aise_-_btv1b10050283m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lafferre, Louis (1861-1929). Auteur du texte Prouvé, Victor (1858-1943). Illustrateur France. Ministère de l'instruction",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Appel_du_Ministre_de_l%27Instruction_publique_et_des_Beaux-arts_%C3%A0_la_jeunesse_Fran%C3%A7aise_-_btv1b10050283m.jpg",
+    "legende": "Sujet : Guerre mondiale (1914-1918) -- Propagande -- Ouvrages pour la jeunesse Emprunts publics -- France -- 1900-1945 Guerre mondiale (1914-1918) -- Finances Appartient à l’ensemble documentaire : Rt",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Appel du Ministre de l'Instruction publique et des Beaux-arts à la jeunesse Française - btv1b10050283m.jpg"
+  },
+  "sources": [
+    {
+      "media": "Hassan KOHEN",
+      "titre": "Salaire infirmier militaire 2026 : combien gagne un infirmier des armées, grille, primes, engagement et remboursement",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa0JYSVlac0UteTlpSzBuOWRneUZQZEJLOFplSVRHX3ZHeEFtR0pZVnNYMVZoUEFQRnkybHUxazVYWndWN3VqU1YtYlh1LTZySHhNX05PeUR4V0IwTEtYZzRBSnhlWmtCdzVGengzOFRCTURtR0cxYVNnbnNLeFZQZnVBZGdPZVRVbnF6cU1vSzlodlpCNU5KQ1FRYnh6QkVTUjN5Uk1adFIyNXU2MFR5UzFHdjBTSV9xZldaOEI3YU1naFNRZldDbDVSYlQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
