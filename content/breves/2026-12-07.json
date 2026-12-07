@@ -109,5 +109,28 @@
       "Crédit immobilier : vers la disparition des taux fixes d’ici 2032 ?",
       "Crédit immobilier : le patron du Crédit Agricole redoute la disparition des taux fixes d'ici à 2032"
     ]
+  },
+  {
+    "titre": "Autonomie des voitures électriques : enquête et solutions présentées",
+    "texte": "Une enquête auprès de plus de 4 000 conducteurs montre que l’autonomie des voitures électriques diminue après sept ans, tandis qu’EDF et Stellantis, lors d’un salon à Carhaix, présentent des solutions – dont une ceinture chauffante – pour en améliorer la portée.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-07T12:43:14+00:00",
+    "titres_sources": [
+      "Voiture électrique : cette ceinture chauffante pourrait vous faire gagner de l’autonomie",
+      "Que reste-t-il de l'autonomie d'une voiture électrique après sept ans ? Plus de 4 000 automobilistes ont répondu",
+      "Voiture électrique : à Carhaix, EDF et Stellantis tentent de lever les freins sur les prix et l’autonomie",
+      "Des automobilistes luxembourgeois bénéficieront d'une aide mensuelle de 300 € pour louer une voiture électrique neuve"
+    ]
+  },
+  {
+    "titre": "CS Sfaxien l’emporte 4-1 contre le Real Bamako en Coupe de la CAF",
+    "texte": "Le CS Sfaxien a battu le Real Bamako 4‑1 lors du deuxième tour de la Coupe de la CAF au Mali. Cette victoire assure à l’équipe tunisienne une qualification pour le tour suivant.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-07T12:43:14+00:00",
+    "titres_sources": [
+      "Coupe de la CAF (Gr D/2e J): Le CS Sfaxien bat le Real Bamako au Mali (4-1)",
+      "Coupe de la CAF : lourde défaite à domicile pour l'AS Real",
+      "Coupe de la CAF : Le CSS frappe fort à Bamako"
+    ]
   }
 ]
