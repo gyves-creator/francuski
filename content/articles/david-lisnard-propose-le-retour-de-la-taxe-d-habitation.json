@@ -1,0 +1,39 @@
+{
+  "slug": "david-lisnard-propose-le-retour-de-la-taxe-d-habitation",
+  "titre": "David Lisnard propose le retour de la taxe d'habitation",
+  "chapeau": "Le maire de Cannes, David Lisnard, a annoncé vouloir rétablir la taxe d'habitation. Cette proposition, présentée comme une réponse à ce qu'il qualifie de « crime contre les finances publiques », reste à l'étude législative.",
+  "corps": "## Une proposition de rétablissement\nDavid Lisnard, élu local, a indiqué que la suppression de la taxe d'habitation constituait une atteinte aux finances publiques. Il avance que la remise en place de cet impôt permettrait de rééquilibrer les recettes locales. Aucun texte de loi n'a encore été soumis au Parlement ; la mesure se situe donc au stade de proposition.\n\n## Qui serait concerné ?\nLe dispositif viserait les résidences principales, comme c'était le cas avant la suppression progressive opérée ces dernières années. Les foyers occupants de leur logement principal pourraient donc être à nouveau soumis à cet impôt local. Les propriétaires bailleurs, qui perçoivent déjà des prélèvements sur les revenus locatifs, ne seraient pas directement impactés par ce changement.\n\n## Suivi et vérification de la mesure\nPour connaître l'évolution de la proposition, les contribuables peuvent consulter le site du ministère de l'Économie ou la plateforme service-public.fr, où seront publiés les éventuels projets de loi et leurs textes officiels. Les informations locales sont également disponibles sur le site de la mairie de Cannes, qui détaillera les modalités éventuelles et les échéances si la mesure était adoptée.\n\n## Arguments avancés\nDans son discours, David Lisnard a déclaré : \"Sa suppression est un crime contre les finances publiques\". Il justifie ainsi le retour de la taxe par la nécessité de financer les services publics locaux et les investissements municipaux. Aucun autre acteur politique n'est mentionné dans les sources disponibles, la proposition restant pour l'instant un sujet de débat au sein de la collectivité.",
+  "mots_cles": [
+    "taxe d'habitation",
+    "David Lisnard",
+    "finances publiques",
+    "impôt local",
+    "proposition législative"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-07T05:29:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/1280px-David_Lisnard_en_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Grégor Sauvagère",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+    "legende": "David Lisnard in 2026",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:David Lisnard en 2026.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM",
+      "titre": "\"Le seul libéral de France qui propose d'augmenter les impôts\": pourquoi David Lisnard veut rétablir la taxe d'habitation",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZjZ4ZzZzOFpiWXRKaUhYNTJjWkkxX2pQV1BHek5FVXQyaDlBR3AycVEzcEQ1NkJUNk0zZktnQTVUc2dSclpkeWQxSDE4UGxsYTVJWl9fTFBTYmN0c29uSG1vUnpfemFkMllZcGxTaXhmNFdiSEc1Si1xWTQzWU1vbjVSWWFiTEVOZEYtUDJUMnNiQzVjSF9ncDVXTmMteDBlaWJ1aXl0SE5VNjFPUkRoYlVFbk5QdDZ0UkR2NTA3Y1J1aThSdHV0RlBmdnRFWi0yN3hzSDRUanFPdlJrQWdieHd2S2Jhcnd5TWZTdll0OXZMNWV4TkhtRm1BbjhOd0xaN1haa0NyWlVKY0pRcmlN?oc=5"
+    },
+    {
+      "media": "comment-economiser.fr",
+      "titre": "David Lisnard propose le retour de la taxe d'habitation à une condition : \"Sa suppression est un crime contre les finances publiques\"",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UUFYtT1NZRGU3WGxySjdMZG9sXzVEX0ZFdmhZU04xRFQ5TEZoVE51Wk43Y3liMS11NGEyd18xd24yQ2YtSlVlUHRXdVBMNnVReUcxd1FLU0ZwRTRhNnh6SmNlY2xrRmp5LUJON09n?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
