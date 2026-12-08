@@ -141,5 +141,26 @@
       "Les banques en force à l'ouverture : le CAC 40 frôle un nouveau record à 8 404 points",
       "Ouverture Paris : le CAC 40 a rejoint les 8.400 points"
     ]
+  },
+  {
+    "titre": "Retraites indexées sur l’inflation, baisse d’avantages fiscaux seniors",
+    "texte": "Le ministre du Travail a annoncé que les pensions seront totalement indexées sur l’inflation dans le cadre du budget 2027. Le gouvernement prévoit également de restreindre l’abattement fiscal dont bénéficient les retraités.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-08T12:20:14+00:00",
+    "titres_sources": [
+      "Les pensions indexées sur l'inflation mais une forte hausse d'impôts en vue : en attendant le 49.3, le sort des retraités se précise",
+      "DIRECT - Budget 2027 : les retraites « seront indexées » sur l'inflation",
+      "Budget 2027 : en cas de 49.3, les pensions de retraite seront indexées sur l’inflation «à 100%», confirme le ministre du Travail"
+    ]
+  },
+  {
+    "titre": "Dernière chance pour actualiser le crédit d’impôt 2027 avant janvier",
+    "texte": "Les contribuables disposent de deux jours supplémentaires pour mettre à jour leur situation et garantir le bon montant du crédit d’impôt en janvier. Cette démarche s’inscrit dans le dispositif du crédit d’impôt 2027.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-08T12:20:14+00:00",
+    "titres_sources": [
+      "Crédit d'impôts 2027 : dernière ligne droite pour actualiser votre situation et le bon montant en janvier",
+      "Crédit d’impôts 2027 : attention, plus que deux jours pour actualiser votre situation et toucher le bon montant en janvier !"
+    ]
   }
 ]
