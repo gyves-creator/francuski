@@ -121,5 +121,25 @@
       "Crédit immobilier : voici les taux prévus en décembre",
       "Crédit immobilier : les taux atteignent 4,10 % en décembre 2026, une nouvelle hausse attendue en 2027"
     ]
+  },
+  {
+    "titre": "Intérêts du LEP au plafond en 2026 : quelles sommes attendues",
+    "texte": "Des épargnants s’interrogent sur le montant des intérêts que le Livret d’Épargne Populaire, au plafond, leur versera d’ici la fin 2026. Aucun chiffre officiel n’a encore été communiqué.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-08T11:43:46+00:00",
+    "titres_sources": [
+      "LEP au plafond : combien d’intérêts allez-vous toucher fin 2026 ?",
+      "Combien d’intérêts va rapporter un LEP au plafond en 2026 ?"
+    ]
+  },
+  {
+    "titre": "Le CAC 40 ouvre à 8 404 points, frôlant un nouveau record",
+    "texte": "À l’ouverture de la séance parisienne, l’indice CAC 40 a atteint 8 404 points, se rapprochant d’un record historique. Cette performance reflète la vigueur des banques en début de journée.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-08T11:43:46+00:00",
+    "titres_sources": [
+      "Les banques en force à l'ouverture : le CAC 40 frôle un nouveau record à 8 404 points",
+      "Ouverture Paris : le CAC 40 a rejoint les 8.400 points"
+    ]
   }
 ]
