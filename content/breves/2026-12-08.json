@@ -216,5 +216,25 @@
       "PLFSS 2027 : taxe sur les groupements, les coopératives pourraient y échapper",
       "[PLFSS 2027] Le gouvernement ne lâche pas le morceau et veut rétablir la taxe sur les groupements de pharmacies"
     ]
+  },
+  {
+    "titre": "Le président aurait pris des mesures pour figer le prix du carburant",
+    "texte": "Selon Amara Camara, le président aurait pris toutes les dispositions pour empêcher toute hausse du prix du carburant dans l'immédiat. Cette mesure viserait à protéger le pouvoir d'achat des Français.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-08T18:38:37+00:00",
+    "titres_sources": [
+      "Carburant : « le président de la République a pris toutes les dispositions pour que le prix ne bouge pas », Amara Camara",
+      "Prix du carburant : Amara Camara ferme la porte à une hausse immédiate"
+    ]
+  },
+  {
+    "titre": "Naval Group mobilise entre 2 000 et 3 000 salariés en France pour leurs salaires",
+    "texte": "Entre 2 000 et 3 000 salariés de Naval Group sont mobilisés dans plusieurs sites français, dont jusqu’à 500 à Cherbourg, pour revendiquer une revalorisation salariale. Des employés de Lorient participent également à ces actions pour le pouvoir d’achat.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-08T18:38:37+00:00",
+    "titres_sources": [
+      "Entre 2 000 et 3 000 salariés de Naval Group mobilisés en France, dont jusqu’à 500 à Cherbourg, pour les salaires",
+      "À Lorient, des salariés de Naval Group mobilisés pour leur pouvoir d’achat"
+    ]
   }
 ]
