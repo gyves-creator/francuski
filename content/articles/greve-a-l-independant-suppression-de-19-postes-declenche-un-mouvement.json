@@ -1,0 +1,44 @@
+{
+  "slug": "greve-a-l-independant-suppression-de-19-postes-declenche-un-mouvement",
+  "titre": "Grève à L'Indépendant : suppression de 19 postes déclenche un mouvement",
+  "chapeau": "Les salariés du quotidien pérpignanais ont déclenché une grève après l’annonce d’un plan de suppression de 19 emplois. Le mouvement s’inscrit dans le cadre d’un plan de sauvegarde de l’emploi présenté en octobre.",
+  "corps": "## Un plan de sauvegarde de l'emploi contesté\nLes employés du journal **L'Indépendant**, basé à Perpignan, ont décidé de se mettre en grève mercredi suite à la décision de supprimer 19 postes. Cette mesure s’inscrit dans le cadre d’un plan de sauvegarde de l’emploi (PSE) présenté par la direction en octobre. Les syndicats du groupe contestent la nécessité de ces suppressions, affirmant que la situation financière du quotidien reste saine.\n\n## Quels sont les droits des salariés en cas de suppression de postes ?\nEn France, un PSE doit être précédé d’une phase de consultation avec les représentants du personnel et les syndicats. Les salariés concernés peuvent être informés de leurs droits à indemnités de licenciement, à un accompagnement au reclassement ou à une éventuelle reconversion professionnelle. Pour vérifier leur situation individuelle, les salariés peuvent consulter les informations disponibles sur **service-public.fr** ou prendre contact avec le **médecin du travail** et le **service des ressources humaines** de l’entreprise. Les organisations syndicales peuvent également fournir un accompagnement juridique.\n\n## Impact potentiel sur le budget des salariés\nLa suppression de postes peut entraîner une perte de revenu pour les personnes concernées, ainsi que des charges indirectes liées à la recherche d’un nouvel emploi (frais de transport, formation, etc.). Les salariés en arrêt de travail ou en période de préavis peuvent percevoir une allocation chômage, dont le montant et la durée sont déterminés par **Pôle emploi**. Il est recommandé de vérifier son éligibilité et le montant exact de l’allocation sur le site officiel **pole-emploi.fr**.\n\n## Comment suivre l’évolution du conflit ?\nLe mouvement de grève se poursuit dans l’attente d’une négociation entre la direction et les syndicats. Les salariés et les lecteurs peuvent suivre les annonces officielles via le site du journal, les communiqués syndicaux ou les informations publiées sur **info-entreprises.fr**. En cas de doute sur leurs droits ou sur les procédures à suivre, les salariés peuvent également solliciter l’inspection du travail ou un conseiller juridique.",
+  "mots_cles": [
+    "grève",
+    "plan de sauvegarde de l'emploi",
+    "suppression de postes",
+    "syndicats",
+    "salariés"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-09T05:51:25+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/L%27Abeille_de_Fontainebleau_-_1855-04-29%2C_no_801.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "The Bee of Fontainebleau",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:L%27Abeille_de_Fontainebleau_-_1855-04-29,_no_801.jpg",
+    "legende": "Une du journal L'Abeille de Fontainebleau datant du 29 avril 1855, numéro 801 de la seizième année. Y figure notamment un tableau des prix indicatifs pour la gare de Fontainebleau - Avon.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:L'Abeille de Fontainebleau - 1855-04-29, no 801.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo",
+      "titre": "Les salariés du journal \"L'Indépendant\" se mettent en grève mercredi après l'annonce de la suppression de 19 postes",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOHpQU3ZBUFl2TW1vOEFQWXZGZjNfY1FLc1ZrYUs2bjdQS2ZiUkFsYS1xN1FvNGhoQ2ZDOHVJd3JOZjBqY0VCU1cwSWdhMnZ2RGZpZFZmVVJoX3dXS0RNeDJiZkVjelZFcVBtamZwc3J2S3BlUkVpY0E4MDZsWFlPY0dDSGcxMnQ2N1l3TUt5bFdXSDZYREVxcjZ5OEtmcXE2M0pPMjlfT0tpTGRxeU9HT2VRbjQ2MGxadF95cEJRLUMxbUs1bUNrTVdkRWF0dzdMNHE4MGdDRk9BQXRFRUxpazRjVDd5OUZ1ZlN0VEcwQ2hvOGZPVUFEcEIwUmk?oc=5"
+    },
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Les salariés du journal \"L'Indépendant\" se mettent en grève mercredi après l'annonce de la suppression de 19 postes",
+      "url": "https://www.franceinfo.fr/economie/medias/les-salaries-du-journal-l-independant-se-mettent-en-greve-mercredi-apres-l-annonce-de-la-suppression-de-19-postes_8320782.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Les salariés du journal \"L'Indépendant\" se mettent en grève mercredi après l'annonce de la suppression de 19 postes",
+      "url": "https://www.franceinfo.fr/economie/medias/les-salaries-du-journal-l-independant-se-mettent-en-greve-mercredi-apres-l-annonce-de-la-suppression-de-19-postes_8320782.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
