@@ -1,0 +1,39 @@
+{
+  "slug": "immobilier-credits-incertains-et-prix-en-baisse-faute-d-offre",
+  "titre": "Immobilier : crédits incertains et prix en baisse faute d’offre",
+  "chapeau": "Le marché immobilier montre une évolution marquée par une incertitude croissante des conditions de crédit et une baisse des prix. Cette tendance s’explique principalement par une offre de logements insuffisante.",
+  "corps": "## Des crédits plus difficiles à obtenir\nLes acquéreurs rencontrent aujourd’hui une plus grande incertitude quant à l’obtention de prêts immobiliers. Les établissements financiers semblent plus prudents, ce qui se traduit par des dossiers de financement examinés avec davantage de critères. Les ménages souhaitant acheter un bien sont invités à vérifier leur capacité d’emprunt auprès de leur banque ou sur le site de la Banque de France, et à se renseigner sur les conditions de prêt en cours via le service public dédié.\n\n## Des prix à la baisse\nParallèlement, les prix affichés sur le parc immobilier ont tendance à reculer. Cette évolution est attribuée à une offre de logements qui ne suffit pas à répondre à la demande. Les vendeurs, confrontés à un marché plus tendu, ajustent leurs prix pour attirer les acheteurs. Les personnes intéressées peuvent consulter les annonces en ligne, comparer les prix moyens de leur secteur sur les sites officiels de l’État ou se rendre dans les agences immobilières locales pour obtenir une estimation actualisée.\n\n## Que faire face à cette situation ?\nPour les ménages, il est recommandé de suivre les évolutions du marché via les publications de l’Institut national de la statistique et des études économiques (INSEE) et de s’informer sur les dispositifs d’aide à l’accession à la propriété proposés par le ministère du Logement. Les futurs acquéreurs peuvent également se rapprocher des points d’information de la Caisse des Dépôts ou consulter le site service-public.fr afin de vérifier leur éligibilité aux aides éventuelles et d’ajuster leur projet en fonction des conditions de financement et des prix pratiqués dans leur zone géographique.",
+  "mots_cles": [
+    "immobilier",
+    "crédit",
+    "prix",
+    "offre",
+    "logement"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-09T08:06:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Minist%C3%A8re_du_Logement_et_de_la_R%C3%A9novation_urbaine.png/1280px-Minist%C3%A8re_du_Logement_et_de_la_R%C3%A9novation_urbaine.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CLF21",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_du_Logement_et_de_la_R%C3%A9novation_urbaine.png",
+    "legende": "Logo du Ministère du Logement et de la Rénovation urbaine en septembre 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ministère du Logement et de la Rénovation urbaine.png"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "« Notre vie ne tourne plus qu’autour de cette vente » : dans l’immobilier, des crédits incertains et des prix revus à la baisse faute d’offre",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNS1Yta0JUa3RxVEFWSnRPc2U3ZEljX2lncFVpbW9od0U0ZDVuZ3BaWmRTQ3NGREp3NF9la01vcC1IR0h5S2tHVEp4MmNBRWo2SGtIOXVIc3NKODVVdDU4c3FTUG9DdWNlWEFmWDBwTDRDeHVJams3Q1V2bFBmZ3hrbmJWd1NpWjRQTEVMenZHSl9lYXdaRVlneXU4cDZUTEQ3UDlvamxfYWtKUEg2SGhJSTBvd0E1SmJKelhRd1VVM1VQaC04MUY2cmJMaHNjb1R2RnRYcThhTFdCNWJodlJJME04RlVNM2E3YjdkR0NxX3cyX1BQTjVlYkpvZklFSklLcTgxUlBsLWdHSVNuS0JYWUM4Ul9wc2ZMMXl2bUxkTVBFdXc?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "« Notre vie ne tourne plus qu’autour de cette vente »: dans l’immobilier, des crédits incertains et des prix revus à la baisse faute d’offre",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNRkVCd2JqdlBRemx4UmpVLU53ZFVEN3lkN3BuaHB1Qnh0V3F6ZUJVZnN0bFRWZEdzZVRkX3R4QmZEOG5SRnIxZVhCWlpjZkFfOHdsczU0Ulg5MVRLTDF3VU1mUjdVTHNSdi1NQWVhaVY0MklqdUFXSS00TnhZc3llM3A5ajNyRS1sNk1iNGtKTEh1WjBldDFieWktcklDanowNm0yN20tellrNGxxZDBjQUFMYWo3RS1FWjRTcG9IOWVFU2xTVnBCemphWjAwbUd2R2JBVzNsV2FISXNpcVJYcWRrdUQ0MENMQ0tDQ2V5N0Etc3Jsa1pvYVRjNjlfbW1OcTlIUmtzdEVPUWFrdU1rc2VXTUtSejFGWTZWTldLWkc5ekJ3ZHMzbkJDTElaT3ByZzZDMlhKYmJDakE5?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
