@@ -1,0 +1,39 @@
+{
+  "slug": "indexation-des-pensions-sur-l-inflation-et-reduction-du-plafond-d-abattement-fis",
+  "titre": "Indexation des pensions sur l’inflation et réduction du plafond d’abattement fiscal",
+  "chapeau": "Le gouvernement a annoncé que les pensions de retraite seront désormais indexées sur l’inflation. En parallèle, le plafond de l’abattement fiscal applicable aux retraités sera abaissé.",
+  "corps": "## Indexation des pensions sur l’inflation\nLe pouvoir exécutif a indiqué que les pensions de retraite seront ajustées chaque année en fonction de l’inflation. Cette mesure vise à préserver le pouvoir d’achat des retraités face à la hausse des prix. Elle s’inscrit dans le cadre des dispositifs de revalorisation des pensions, qui peuvent être appliqués de façon automatique ou après décision ministérielle. Les bénéficiaires devront suivre les publications officielles, notamment sur le site du ministère chargé des retraites, pour connaître le taux appliqué chaque année.\n\n## Baisse du plafond de l’abattement fiscal pour les retraités\nDans le même temps, le gouvernement a prévu de réduire le plafond de l’abattement fiscal dont profitent les retraités. Cette réduction affecte le montant maximal de la réduction d’impôt que les personnes âgées peuvent obtenir. Aucun chiffre n’est communiqué dans les informations disponibles, mais la modification implique que certains retraités verront diminuer le bénéfice fiscal dont ils bénéficiaient auparavant.\n\n## Qui est concerné et comment vérifier son impact ?\nCes deux mesures concernent l’ensemble des personnes percevant une pension de retraite, qu’elles soient issues du régime général, des régimes complémentaires ou de régimes spéciaux. Pour connaître l’évolution de leur pension après indexation, les retraités peuvent consulter le simulateur disponible sur service‑public.fr ou le site du ministère des Solidarités et de la Santé. Concernant la réduction du plafond d’abattement, les contribuables peuvent vérifier leur situation fiscale sur impots.gouv.fr, où les barèmes actualisés sont publiés chaque année.\n\n## Contexte et enjeux budgétaires\nL’indexation sur l’inflation répond à la volonté de garantir la stabilité du niveau de vie des seniors, un sujet récurrent dans les débats sur le financement des retraites. En revanche, la diminution du plafond d’abattement fiscal s’inscrit dans une logique de réduction des dépenses publiques, en ajustant les avantages fiscaux accordés aux retraités. Les organisations syndicales de retraités ont exprimé leurs réserves, estimant que la baisse de l’abattement pourrait compenser partiellement les gains liés à l’indexation. Le gouvernement, quant à lui, souligne la nécessité d’équilibrer les comptes tout en maintenant le pouvoir d’achat des pensions.\n\nLes deux mesures seront détaillées dans les prochains décrets et circulaires. Les retraités sont invités à suivre les publications officielles pour connaître les dates d’entrée en vigueur et les modalités d’application.",
+  "mots_cles": [
+    "retraite",
+    "indexation",
+    "inflation",
+    "abattement fiscal",
+    "pension"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-09T11:53:06+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Minist%C3%A8re_des_Solidarit%C3%A9s_et_de_la_Sant%C3%A9.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "gouvernement français",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_des_Solidarit%C3%A9s_et_de_la_Sant%C3%A9.png",
+    "legende": "Ministère des Solidarités et de la Santé",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ministère des Solidarités et de la Santé.png"
+  },
+  "sources": [
+    {
+      "media": "franceinfo",
+      "titre": "Les retraités, une population très contrastée en terme de niveau de vie",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMW5fTlJ6ZzRGT2V3Nl9iRFotX2h0VFdTMHRPT1NWV0RFUVhYYXZIMUlaa0xoMUxYdDRLR2t3MWZ0ckVGeERndGJhU1lpNzBxNDNIZ1FjRDR3SmRlWlIzYk9IMFpSeTBOY0k3UXlJVGFObFNjbjlTcDRiQndhNGZJQnZCanhPVVBDbTdHLTR4QWhaUVNxcnozb1dEWE5uVDFPZ1pZbkZjX1JJYW5Hbmp4NmJNTU1FTmVlR2FpV3h0SkdNLXVwbGw5NE5GNGUwaVB3YlpralROd0dwOWhrZlE?oc=5"
+    },
+    {
+      "media": "franceinfo- Retraite",
+      "titre": "Les retraités, une population très contrastée en terme de niveau de vie",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/les-retraites-une-population-tres-contrastee-en-terme-de-niveau-de-vie_8321124.html#xtor=RSS-3-%5Beconomie%2Fretraite%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
