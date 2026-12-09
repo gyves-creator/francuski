@@ -38,5 +38,27 @@
       "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
       "Budget 2027 : les deux députés pro-Glucksmann ne voteront pas la censure"
     ]
+  },
+  {
+    "titre": "La Région Bourgogne‑Franche‑Comté investit 5 M€ dans un fonds PME",
+    "texte": "La Région a souscrit 5 millions d’euros au fonds CAP BFC 5, destiné aux petites et moyennes entreprises de Bourgogne‑Franche‑Comté. Ce financement vise à soutenir le développement des PME locales.",
+    "rubrique": "entreprise",
+    "publie_le": "2026-12-09T09:41:01+00:00",
+    "titres_sources": [
+      "La Région souscrit 5 M€ au nouveau fonds CAP BFC 5, dédié aux PME de Bourgogne-Franche-Comté",
+      "La Région Bourgogne-Franche-Comté investit 5 millions d’euros dans un nouveau fonds dédié aux PME",
+      "Bourgogne-Franche-Comté : la Région investit 5 millions d’euros dans un nouveau fonds dédié aux PME"
+    ]
+  },
+  {
+    "titre": "Édouard Philippe envisage de relever l’âge légal à 65 ans",
+    "texte": "Le candidat Horizons a déclaré vouloir débuter son mandat par une réforme des retraites, incluant un relèvement progressif de l’âge légal à 65 ans. Cette proposition serait la première mesure s’il accède à la présidence.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-09T09:41:01+00:00",
+    "titres_sources": [
+      "Sur BFMTV et RMC, Édouard Philippe veut commencer son mandat par une réforme des retraites",
+      "Il veut relever progressivement l'âge légal à 65 ans: Édouard Philippe veut mettre en place sa réforme des retraites \"très rapidement\"",
+      "La première mesure d'Édouard Philippe, candidat Horizons, s'il est élu président, serait une réforme des retraites"
+    ]
   }
 ]
