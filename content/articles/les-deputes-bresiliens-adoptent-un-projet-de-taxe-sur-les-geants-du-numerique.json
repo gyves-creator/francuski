@@ -1,0 +1,44 @@
+{
+  "slug": "les-deputes-bresiliens-adoptent-un-projet-de-taxe-sur-les-geants-du-numerique",
+  "titre": "Les députés brésiliens adoptent un projet de taxe sur les géants du numérique",
+  "chapeau": "Le 10 décembre 2026, la Chambre des députés du Brésil a voté en première lecture un projet de taxe visant les grandes plateformes numériques. Cette initiative s’inscrit dans la tendance mondiale de réexaminer la fiscalité des acteurs du secteur technologique.",
+  "corps": "## Un vote parlementaire décisif\nLe 10 décembre 2026, les députés du Brésil ont adopté, à la majorité, un projet de loi prévoyant l’instauration d’une imposition spécifique sur les entreprises qualifiées de « big tech ». Le texte a été soumis à la Chambre des députés, sans indication d’une adoption par le Sénat ou d’une promulgation présidentielle. Le vote marque la première étape législative d’une réforme fiscale qui vise à élargir l’assiette des contributions publiques.\n\n## Objectifs affichés par les législateurs\nLes parlementaires justifient la mesure par la volonté de garantir une contribution plus équitable des acteurs du numérique, dont les modèles économiques reposent largement sur la collecte de données et la diffusion de services à l’échelle internationale. Selon les discours tenus lors du débat, la taxe devrait permettre de compenser les externalités liées à la concentration du marché et de financer des programmes publics, notamment dans les domaines de l’éducation et de la santé.\n\n## Réactions et perspectives\nLe texte suscite des réactions contrastées. Certains députés soulignent la nécessité d’une fiscalité adaptée aux nouvelles formes de valeur créées par les plateformes, tandis que d’autres expriment des réserves quant aux risques de décourager l’investissement et d’alourdir les coûts pour les consommateurs. Aucun chiffre précis n’a été communiqué concernant le taux envisagé, le plafond de revenu concerné ou la date d’entrée en vigueur, la mesure restant à l’étude du Parlement.\n\n## Suivi de l’évolution législative\nPour les lecteurs intéressés par le suivi de ce projet, les informations officielles seront publiées sur le site de la Chambre des députés du Brésil (camara.leg.br) ainsi que sur le portail du gouvernement fédéral. Les décisions futures, notamment l’éventuelle adoption par le Sénat et la promulgation, détermineront la mise en application concrète de la taxe.\n\nEn attendant, il convient de rester attentif aux annonces officielles afin de comprendre les implications éventuelles pour les entreprises opérant dans le pays et, à plus long terme, les éventuels effets indirects sur les échanges commerciaux internationaux.",
+  "mots_cles": [
+    "taxe",
+    "big tech",
+    "Brésil",
+    "fiscalité",
+    "députés"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-10T07:39:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Chamber_of_Deputies%2C_Paris%2C_France.jpg/1280px-The_Chamber_of_Deputies%2C_Paris%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Chamber_of_Deputies,_Paris,_France.jpg",
+    "legende": "North facade of the Palais Bourbon in Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:The Chamber of Deputies, Paris, France.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Libre.be",
+      "titre": "Brésil : les députés votent le projet de taxe sur les \"big techs\"",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVQyZWhTX0o1dkkwQUZobmtmSUJMLTBQcGFSSzlWX0NJWDJ2NXJsdEZOdVp0eHBIb2ZVYzVpM29WQUNZNnpSdGYzRENMQW1tampieEFtVG9jblA4dnliX0JHU29RUXozeF9xMlRRdGJfa0VrOEdZM1hXVU11aE03X1oyclpDaTRRWjJ4RXh2cjNQcXJBNDZOdmVlRFNtUEZTS2hiTExuVlF1S1QxWE5vTE5Hb0tpVkM5Z2cydmlDWE5mYmhJUHNKUUttTTVPTlpad2RsdVlobksxdw?oc=5"
+    },
+    {
+      "media": "Le Figaro",
+      "titre": "Brésil : les députés votent une nouvelle taxe sur les «big techs»",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEFMc0lwUzdRXzY2c0I0NWtkYW1LSWhwZmpvR09WSkFUUU0zYVY0X3FLdXpOb0tEZUJuVEdHWnBQNVNWTlRJcWRzaVI0N1BfVEhSUEhfQ0V5eHE2ODk4ZDVEYm50OUpueExEck5WM1V6M2ZGVFJfVUU4TC1TTE1veXdvcEdvOTlrMFA1WnlMdTQ3WXgybWZhOVVsbGdBZzBibXktMkVsM0ZNZw?oc=5"
+    },
+    {
+      "media": "TradingView",
+      "titre": "Brésil : les députés votent le projet de taxe sur les \"big techs\"",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16TGJCU2F5WjRCcGRPbVJPeWxORXBsMVgyc3UtYXY3YzdvbFlkcnJZVXZDaDdKZXlFZDRIWGQxcE9rUnFQZ3VtWTJGWFpYTkQzVHBSQ2FNNlF4a005cVZfeVFRNA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
