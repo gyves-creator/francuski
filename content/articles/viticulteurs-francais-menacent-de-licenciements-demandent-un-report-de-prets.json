@@ -1,0 +1,39 @@
+{
+  "slug": "viticulteurs-francais-menacent-de-licenciements-demandent-un-report-de-prets",
+  "titre": "Viticulteurs français menacent de licenciements, demandent un report de prêts",
+  "chapeau": "La filière viticole signale une chute des ventes tant sur le marché intérieur qu'à l'étranger, mettant en danger l'emploi dans le secteur. Les producteurs sollicitent l'État pour obtenir un report des remboursements de leurs prêts bancaires afin d'éviter des faillites.",
+  "corps": "## Baisse de la consommation et impact sur l'emploi\nLes vignerons indépendants réunis lors du salon professionnel ont alerté sur une forte diminution des ventes de leurs produits, tant en France qu'à l'étranger. Cette contraction du chiffre d'affaires se traduit par une réduction des marges et augmente le risque de cessation d'activité pour de nombreuses exploitations. Au cœur de la préoccupation, la perspective de suppressions d'emplois dans une filière qui emploie plusieurs dizaines de milliers de salariés en France.\n\n## Demande de report des prêts bancaires\nFace à cette situation, les organisations professionnelles du vin ont formulé une requête officielle auprès du gouvernement : obtenir un report des échéances de leurs prêts bancaires. L'objectif affiché est de soulager la trésorerie des exploitations afin de préserver les emplois et d'éviter des procédures de faillite. Aucun détail quant aux modalités, aux montants concernés ou aux critères d'éligibilité n'a été communiqué dans les déclarations publiques.\n\n## Quels recours pour les salariés du secteur ?\nLes salariés concernés peuvent suivre l'évolution de la demande en consultant les sites institutionnels tels que service-public.fr ou le ministère de l'Agriculture. En cas de mise en place d'un dispositif de report, les informations relatives aux conditions d'application, aux éventuels critères d'éligibilité et aux démarches à entreprendre seront généralement publiées sur ces plateformes. Les représentants du personnel et les syndicats du secteur sont également des interlocuteurs privilégiés pour obtenir des précisions sur les impacts éventuels sur les contrats de travail.\n\n## Contexte général du secteur viticole\nLe vin français représente une part importante de l'exportation agricole et constitue un pilier de l'économie rurale. Les fluctuations de la demande, liées notamment aux évolutions des habitudes de consommation, peuvent rapidement affecter la santé financière des exploitations. Dans ce contexte, les mécanismes de soutien étatiques, tels que les reports de prêts ou les aides temporaires, sont souvent mobilisés pour stabiliser l'activité et protéger l'emploi.\n\nLes viticulteurs attendent désormais une réponse officielle du gouvernement. La mise en place d'un éventuel dispositif de report de prêts pourra être un facteur déterminant pour la préservation des emplois dans la filière, tout en offrant aux exploitations un répit financier pour traverser la période de baisse de la consommation.",
+  "mots_cles": [
+    "viticulture",
+    "emploi",
+    "prêts bancaires",
+    "report de dette",
+    "secteur vin"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-12T11:10:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Paris_-_Galerie_Vivienne_%2831851257483%29.jpg/1280px-Paris_-_Galerie_Vivienne_%2831851257483%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fred Romero from Paris, France",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Galerie_Vivienne_(31851257483).jpg",
+    "legende": "Vivienne | Galerie Vivienne Shopping passage, wine store.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris - Galerie Vivienne (31851257483).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir",
+      "url": "https://www.franceinfo.fr/societe/baisse-de-la-consommation-chute-des-ventes-emplois-menaces-au-salon-des-vignerons-independants-les-viticulteurs-s-inquietent-pour-leur-avenir_8325756.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir",
+      "url": "https://www.franceinfo.fr/societe/baisse-de-la-consommation-chute-des-ventes-emplois-menaces-au-salon-des-vignerons-independants-les-viticulteurs-s-inquietent-pour-leur-avenir_8325756.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
