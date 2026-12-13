@@ -8,5 +8,23 @@
       "Budget 2027 : victoire en vue pour Sébastien Lecornu",
       "Budget 2027 : pourquoi le bras de fer entre Marine Le Pen et Sébastien Lecornu arrange les deux camps"
     ]
+  },
+  {
+    "titre": "Coût du chauffage stationnaire d'une voiture en période de gel",
+    "texte": "Le chauffage stationnaire d’une voiture coûterait jusqu’à 0,68 euro la demi‑heure en cas de gel. Cette dépense supplémentaire pourrait impacter le budget quotidien des automobilistes.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-13T06:13:41+00:00",
+    "titres_sources": [
+      "Le chauffage stationnaire de la voiture coûte jusqu’à 0,68 euro la demi-heure contre le gel"
+    ]
+  },
+  {
+    "titre": "Prix de recharge d’une voiture électrique à 0,29 €/kWh",
+    "texte": "Recharger une voiture électrique pourrait coûter 0,29 €/kWh selon l’offre du moment. Ce tarif bas serait attractif pour les usagers souhaitant réduire leurs frais de mobilité.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-13T06:13:41+00:00",
+    "titres_sources": [
+      "Recharger sa voiture électrique à seulement 0,29 €/kWh : l’offre du moment"
+    ]
   }
 ]
