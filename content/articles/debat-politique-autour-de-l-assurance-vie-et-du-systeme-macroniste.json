@@ -1,0 +1,39 @@
+{
+  "slug": "debat-politique-autour-de-l-assurance-vie-et-du-systeme-macroniste",
+  "titre": "Débat politique autour de l’assurance‑vie et du système macroniste",
+  "chapeau": "Des responsables politiques ont utilisé l’expression « assurance‑vie du système macroniste » pour qualifier la candidature de David Lisnard. Aucun changement législatif ou fiscal n’a été annoncé dans ce contexte.",
+  "corps": "## Un usage polémique du terme assurance‑vie\nDes personnalités de la droite ont employé l’expression « assurance‑vie du système macroniste » pour critiquer la progression de David Lisnard dans les sondages. L’allusion à l’assurance‑vie, produit d’épargne très répandu en France, sert ici de métaphore politique et ne fait pas référence à une mesure concrète concernant les contrats d’assurance‑vie.\n\n## Pas de nouveauté réglementaire ou fiscale\nLes déclarations publiques ne comportent aucun chiffre, taux, plafond ou date d’entrée en vigueur relatif aux produits d’assurance‑vie. En l’absence d’information officielle, les épargnants n’ont pas à anticiper de modification de leurs contrats. Pour vérifier l’éventuelle évolution de la fiscalité ou des règles de souscription, il convient de consulter les sites institutionnels tels que service‑public.fr ou impots.gouv.fr.\n\n## Contexte du débat\nL’assurance‑vie reste, selon les données de la Banque de France, l’un des piliers de l’épargne des ménages français, offrant à la fois un cadre d’épargne à moyen‑long terme et une fiscalité avantageuse sous conditions. Le débat actuel porte davantage sur la perception du système politique que sur des ajustements techniques du produit d’épargne.\n\n## Que faire en tant qu’épargnant ?\nMême si le discours public ne signale aucun changement, il est recommandé de rester informé des évolutions législatives. Les assureurs et les autorités publient régulièrement des bulletins d’information. En cas de doute sur la situation de son contrat, le lecteur peut se rapprocher de son assureur ou consulter les simulateurs disponibles sur le site officiel de l’Autorité des marchés financiers.\n\nEn résumé, les récentes prises de parole ne traduisent pas une réforme de l’assurance‑vie, mais illustrent une utilisation du vocabulaire financier dans le débat politique.",
+  "mots_cles": [
+    "assurance-vie",
+    "politique",
+    "épargne",
+    "fiscalité",
+    "débat"
+  ],
+  "rubrique": "placements",
+  "publie_le": "2026-12-13T15:13:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Assurance-vie_-_France_Patrimonial.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "France Patrimonial",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assurance-vie_-_France_Patrimonial.png",
+    "legende": "Logo d'un bonhomme qui souscrit un contrat d'assurance-vie",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assurance-vie - France Patrimonial.png"
+  },
+  "sources": [
+    {
+      "media": "Orange Actualités",
+      "titre": "\"L'assurance-vie du système macroniste\" : Éric Ciotti étrille David Lisnard, en hausse dans les sondages",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdDFac0lYNW1sclZYYWNjSzFzdmNGRzB2SGIwa2RMUGpDanRBVUNFTDBVOXAwZ0JSRnJad0pkRWQ4R0JQQl9CNmQ5SUpsQnVqek9xTEFzQmJXVHhJNS10Q2gySWotLWVVT2Z3blkwQVIzQnFoN1FNOWhqc2ljc3l3V24xSkFBZjlyUjRPaUU1VWNSVi1fY2tVMHNWOFhWMDlGbmZGMlVwT3duZTNZa2hYTGt4NnRITUlkMnEwSkRLeWJPRXBzbTNwZk9GUFVDZEVwdVNIRWVhNmRxNFNYS0lpTDlHZUJSNGtiNzU0RG9vYTJkeGJOVE02RS1yal9CTFlGWDg5LQ?oc=5"
+    },
+    {
+      "media": "Nice-Matin",
+      "titre": "« La candidature de David Lisnard est l’assurance-vie du système macroniste » : Éric Ciotti canonne le maire de Cannes qui poursuit sa percée dans les sondages",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZmp6RU9wT2R6Q3ktX1RpLUcteEotME55dmVBVzVlVm8zdWZ1QkVNOXl5aU1adHVrdWpKU19yZk5kb1NmV1hTSGg2WlpaR0FnejMzaV90Vkd1a3BRNHdpYTFYQVJuRjBfQmJlS2tGUjNIclY2azJhcUZ3X1d4S2FGMnh0VDc5TXRSYWNNLXlVNUNtcmJkLTVxdzZLZC1aaWplMWRyTjJ5ei0zMnVvZ2Y1T01kdkZMZlB3Y0ZGLWZvZm13a3c4RXFVTDZWOHFqNDZ5YmFfUXdDejU5T1dlaXRiZ0tJcUxWT2M4NU1qSER6dU1MLVlxdTNaMEoyY2VnNDJPRFVOUkVkRjNYVkt6WFUzOHNCSEk3S05VcUtONUdEWXhPUlU5aWtqanlqZlBzc0E?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
