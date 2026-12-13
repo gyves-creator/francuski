@@ -1,0 +1,39 @@
+{
+  "slug": "les-cadres-restent-partages-sur-l-interet-des-formations-au-management",
+  "titre": "Les cadres restent partagés sur l'intérêt des formations au management",
+  "chapeau": "Une enquête de l'Apec révèle que, malgré la complexité croissante du management, les cadres n'adoptent pas unanimement les formations dédiées. Cette ambivalence soulève des questions sur les attentes et les contraintes liées au développement professionnel.",
+  "corps": "## Un constat nuancé\nL'Association pour l'emploi des cadres (Apec) a publié les résultats d'une enquête portant sur la perception des formations au management parmi les cadres. Le contexte actuel, où la gestion d’équipes se révèle plus exigeante, aurait pu laisser supposer un engouement généralisé pour ces dispositifs. L’étude montre toutefois que les avis divergent fortement, indiquant une réalité bien plus contrastée.\n\n## Pourquoi les cadres hésitent-ils ?\nPlusieurs facteurs peuvent expliquer cette ambivalence. D’une part, le coût du temps dédié à la formation peut être perçu comme un frein, surtout lorsque les responsabilités opérationnelles sont lourdes. D’autre part, la pertinence des programmes proposés, parfois jugés trop génériques, peut ne pas répondre aux besoins spécifiques des postes de direction. Enfin, l’impact réel sur la progression de carrière reste parfois incertain, ce qui conduit certains encadrants à privilégier d’autres formes d’apprentissage, comme le mentorat interne ou l’expérience terrain.\n\n## Que faire pour éclairer sa décision ?\nLes cadres souhaitant évaluer l’opportunité d’une formation au management sont invités à se référer aux ressources disponibles sur le site officiel de l'Apec, où sont détaillés les critères d’éligibilité et les différents types de dispositifs. Il est également recommandé de consulter le service des ressources humaines de son entreprise, qui peut fournir des informations sur les budgets formation alloués et les modalités de prise en charge. Enfin, les salariés peuvent s’informer auprès de leur représentant du personnel ou du comité social et économique, afin de connaître les éventuelles aides ou accords collectifs en matière de formation continue.\n\n## Un aperçu du débat professionnel\nL’enquête de l'Apec ne précise pas les proportions exactes d’opinions favorables ou défavorables, mais elle souligne que la question du management continue de susciter des débats au sein des organisations. Les syndicats, les directions d’entreprise et les organismes de formation participent tous à la réflexion sur la meilleure façon d’adapter les compétences managériales aux exigences contemporaines. Cette diversité de points de vue reflète la complexité du sujet et la nécessité d’une approche personnalisée pour chaque cadre.",
+  "mots_cles": [
+    "formation management",
+    "cadres",
+    "Apec",
+    "développement professionnel",
+    "management"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-13T10:14:20+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Apec_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "1402 group 2",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apec_blue.jpg",
+    "legende": "A photo of the blue sky in Beijing during the APEC 2104",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Apec blue.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Les cadres portent un regard ambivalent sur les formations au management",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-cadres-portent-un-regard-ambivalent-sur-les-formations-au-management_8282963.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Les cadres portent un regard ambivalent sur les formations au management",
+      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-cadres-portent-un-regard-ambivalent-sur-les-formations-au-management_8282963.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
