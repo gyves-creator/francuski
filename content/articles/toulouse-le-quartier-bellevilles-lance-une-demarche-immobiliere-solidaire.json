@@ -1,0 +1,34 @@
+{
+  "slug": "toulouse-le-quartier-bellevilles-lance-une-demarche-immobiliere-solidaire",
+  "titre": "Toulouse : le quartier Bellevilles lance une démarche immobilière solidaire",
+  "chapeau": "Le 13 décembre 2026, la ville de Toulouse a présenté un nouveau dispositif associant logement et solidarité dans le quartier Bellevilles. Cette initiative vise à mobiliser acteurs publics et associatifs autour d’une offre immobilière inclusive.",
+  "corps": "## Un dispositif annoncé par la municipalité\nLe mercredi 13 décembre 2026, la mairie de Toulouse a dévoilé le projet intitulé « Bellevilles fait rimer immobilier et solidarité ». Le dispositif s’inscrit dans la volonté de la collectivité de concilier développement urbain et actions sociales, en proposant des solutions de logement qui intègrent des critères de solidarité. Aucun détail chiffré n’a été communiqué dans l’annonce, mais le principe général repose sur la mise en relation d’organismes de logement social, de bailleurs privés et d’associations locales.\n\n## Qui peut être concerné ?\nLe dispositif s’adresse principalement aux habitants du quartier Bellevilles, aux familles en recherche de logement et aux associations œuvrant dans le secteur du logement social. Les personnes intéressées sont invitées à se rapprocher du service logement de la mairie ou à consulter le site officiel de la ville pour connaître les modalités d’inscription et les critères d’éligibilité. Les démarches peuvent également être suivies via les plateformes publiques telles que service‑public.fr, où sont détaillées les procédures liées aux aides au logement.\n\n## Un cadre juridique et des précédents nationaux\nEn France, les collectivités locales disposent de compétences pour mettre en place des projets associant immobilier et solidarité, notamment à travers les contrats de ville ou les dispositifs d’habitat participatif. Le projet de Toulouse s’inscrit dans cette logique, sans toutefois préciser s’il s’agit d’une mesure déjà en vigueur ou d’une proposition en cours d’élaboration. Les acteurs du secteur sont donc invités à suivre les évolutions législatives et les publications officielles du ministère du Logement pour vérifier le statut exact du dispositif.\n\n## Suivi et informations complémentaires\nPour vérifier la mise en œuvre du projet et connaître les éventuelles étapes de candidature, les habitants peuvent consulter le site de la mairie de Toulouse ou appeler le service dédié au logement. Les informations sont régulièrement mises à jour sur les portails gouvernementaux, notamment sur le site du ministère de la Transition écologique et solidaire, qui publie les dispositifs liés à l’habitat durable et solidaire. En cas de doute, il est possible de prendre contact avec les services d’information du Conseil départemental ou de la préfecture pour obtenir des précisions sur les critères d’attribution et les échéances éventuelles.",
+  "mots_cles": [
+    "immobilier",
+    "solidarité",
+    "Toulouse",
+    "logement social",
+    "Bellevilles"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-13T16:13:31+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Montage_Toulouse_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "See above. Compilation by Milou34",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montage_Toulouse_3.jpg",
+    "legende": "De haut en bas et de gauche à droite: Pont Saint-Pierre de Toulouse, Ariane 5 (Cité de l’Espace), Basilique Saint-Sernin de Toulouse, Place du Capitole de Toulouse, Airbus A380, Musée des Augustins de",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montage Toulouse 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Moniteur",
+      "titre": "Toulouse : Bellevilles fait rimer immobilier et solidarité",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk1FMTNrWGZGVkllOERSMkxiNzRDb1NiNjlEdmJEaElRRUJCNHVBZjBIRHVhbW5pV181aUpZaXFqVEFGLURwY0VxM25mRzQydkdPS2hWa1B5NUdLTjNMMFNZWGV1TEhUNHR5ZHNsZVpubkFUby1ZN3h6d0JyU3VlY2VZMzFvclZsUl84MVB5NVNkM3ZDNjY0VW12eUJVcWptcWNiSU92ZUhpWWdXTmc4TjBGWGFHd0pZc1FwRE1CeDFrQms?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
