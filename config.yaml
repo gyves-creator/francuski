@@ -18,7 +18,7 @@ site:
 
 publication:
   articles_par_jour: 10
-  max_par_passage: 2
+  max_par_passage: 4   # jusqu'à 4 par passage pour rattraper le retard si GitHub lance le robot moins souvent que prévu
   heure_debut: 6
   heure_fin: 23
   # Créneaux (heure de Paris → nombre d'articles), juste AVANT les pics de lecture :
