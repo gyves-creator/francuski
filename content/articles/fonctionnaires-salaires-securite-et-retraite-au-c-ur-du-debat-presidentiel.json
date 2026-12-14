@@ -1,0 +1,39 @@
+{
+  "slug": "fonctionnaires-salaires-securite-et-retraite-au-c-ur-du-debat-presidentiel",
+  "titre": "Fonctionnaires : salaires, sécurité et retraite au cœur du débat présidentiel",
+  "chapeau": "À l'approche de la présidentielle, le statut des fonctionnaires fait l'objet d'un débat national. À Villeurbanne, agents municipaux, salariés du privé et futurs fonctionnaires expriment leurs attentes, révélant les enjeux budgétaires pour de nombreux foyers.",
+  "corps": "## Le statut des fonctionnaires sous les projecteurs\nLe calendrier de la campagne présidentielle a recentré l'attention sur le régime des fonctionnaires. Les discussions portent sur trois piliers : la sécurité de l’emploi, le niveau de la rémunération et les perspectives de retraite. Dans la métropole de Villeurbanne, près de Lyon, ces thématiques sont abordées directement par les personnes concernées : agents municipaux, salariés du secteur privé et candidats à la fonction publique. Tous soulignent l'importance de la stabilité de leur revenu pour la gestion du quotidien, que ce soit pour le paiement du loyer, les dépenses courantes ou l'épargne.\n\n## Implications pour le budget des ménages\nLa sécurité de l’emploi, souvent perçue comme un atout majeur du statut de fonctionnaire, permet aux foyers de planifier leurs dépenses sur le long terme. Un emploi stable facilite l'accès à des prêts immobiliers ou à des crédits à la consommation, car les banques considèrent ce type de contrat comme un gage de fiabilité. En revanche, les débats actuels sur d’éventuelles réformes salariales ou de retraite suscitent des interrogations. Une modification du barème de rémunération ou du calcul des pensions pourrait impacter le revenu net disponible, notamment pour les ménages dont le budget est déjà serré.\n\nPour vérifier l'impact d'une éventuelle réforme sur sa situation personnelle, chaque fonctionnaire peut consulter le site officiel du service public (service-public.fr) afin d'accéder aux grilles indiciaires en vigueur. Les informations relatives aux droits à la retraite sont détaillées sur le portail info-retraite.fr, où il est possible d’estimer le montant de la future pension en fonction de la carrière et du régime applicable. Les salariés du privé qui envisagent une reconversion dans la fonction publique peuvent également s’informer sur les conditions d’accès et les avantages associés via le même service.\n\n## Perspectives et suivi du débat\nLe sujet reste d'actualité alors que les programmes des candidats se précisent. Les propositions peuvent varier : certains envisagent de renforcer la protection de l’emploi, d’autres souhaitent ajuster les échelles de traitement ou réviser l’âge de départ à la retraite. Aucun texte n’est encore adopté, et les discussions se poursuivent au sein des instances parlementaires et des organisations syndicales.\n\nDans ce contexte, les ménages doivent rester vigilants et suivre les évolutions législatives. Les bulletins officiels et les sites gouvernementaux offrent des mises à jour régulières. En s’appuyant sur ces sources, chaque foyer pourra adapter sa gestion financière aux éventuels changements du statut des fonctionnaires.",
+  "mots_cles": [
+    "fonctionnaires",
+    "salaires",
+    "retraite",
+    "budget ménager",
+    "sécurité emploi"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-14T05:13:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_view_of_Le_Tonkin_district_in_Villeurbanne_in_spring.jpg/1280px-A_view_of_Le_Tonkin_district_in_Villeurbanne_in_spring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "a.s.serov",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Le_Tonkin_district_in_Villeurbanne_in_spring.jpg",
+    "legende": "Vue sur le quartier Le tonkin et du Groupe Scolaire Louis Armand à Villeurbanne au printemps 2020.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A view of Le Tonkin district in Villeurbanne in spring.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Salaires, avantages... Les fonctionnaires au cœur de la campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Salaires, avantages... Les fonctionnaires au cœur de la campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
