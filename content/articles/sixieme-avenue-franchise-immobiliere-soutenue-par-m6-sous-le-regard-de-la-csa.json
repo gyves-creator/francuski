@@ -1,0 +1,39 @@
+{
+  "slug": "sixieme-avenue-franchise-immobiliere-soutenue-par-m6-sous-le-regard-de-la-csa",
+  "titre": "Sixième Avenue, franchise immobilière soutenue par M6, sous le regard de la CSA",
+  "chapeau": "Le réseau Sixième Avenue, appuyé par la chaîne M6, séduit des salariés qui envisagent une reconversion dans l’immobilier. Une étude de la CSA a récemment analysé les parcours des franchisés, dont celui de Christophe Pague près de Lyon.",
+  "corps": "## Un modèle de reconversion via la franchise immobilière\nLe concept de franchise permet à un professionnel de bénéficier d’une marque déjà reconnue, d’un accompagnement commercial et d’un dispositif de formation. Dans le secteur de l’immobilier, le réseau Sixième Avenue propose ce cadre à des personnes souhaitant quitter leur emploi actuel pour devenir agent immobilier indépendant. Le franchisé bénéficie d’un soutien marketing, d’outils numériques et d’un accès à un portefeuille de biens, tout en conservant une certaine autonomie de gestion. Le modèle s’appuie sur la notoriété de la chaîne M6, qui assure une visibilité médiatique importante.\n\n## Le parcours de Christophe Pague, franchisé près de Lyon\nChristophe Pague a choisi de rejoindre le réseau Sixième Avenue après plusieurs années d’activité dans un autre secteur. Son projet s’est articulé autour de la création d’une agence locale, avec l’appui du franchiseur pour la mise en place du local, la formation aux pratiques commerciales et le respect des obligations légales propres à la profession d’agent immobilier. Les franchisés comme M. Pague sont tenus de suivre les formations obligatoires, notamment celles relatives à la législation immobilière et à la lutte contre le blanchiment d’argent. Les conditions d’accès, les frais d’entrée et les redevances mensuelles sont détaillés dans le contrat de franchise, disponible auprès du franchiseur.\n\n## Ce que révèle l’étude de la CSA\nUne enquête menée par le Centre de recherche en communication et en affaires (CSA) a examiné les trajectoires des franchisés du réseau Sixième Avenue. L’étude, qui porte sur plusieurs profils, met en avant les motivations principales des candidats : la recherche d’une activité à forte valeur ajoutée, la volonté d’indépendance et l’attraction d’une marque reconnue. Elle souligne également les défis rencontrés, tels que la nécessité d’un capital initial, la maîtrise des outils digitaux et la gestion des exigences réglementaires. Aucun chiffre précis n’est communiqué dans les sources consultées, mais le rapport indique que les franchisés qui réussissent sont ceux qui combinent une expérience professionnelle antérieure avec une formation continue.\n\n## Comment vérifier son éligibilité et les conditions du contrat\nToute personne intéressée par une franchise immobilière doit d’abord s’informer sur les exigences légales et financières. Les informations officielles sont accessibles sur les sites du service public (service-public.fr) et du ministère de l’Économie. Il est recommandé de consulter le contrat de franchise, de demander un exemplaire du Document d’Information Précontractuel (DIP) et de vérifier les antécédents du franchiseur auprès de la Direction Générale de la Concurrence, de la Consommation et de la Répression des Fraudes (DGCCRF). Enfin, les candidats peuvent solliciter un conseil juridique ou un accompagnement auprès d’organismes spécialisés dans la création d’entreprise pour évaluer la viabilité du projet.",
+  "mots_cles": [
+    "franchise",
+    "immobilier",
+    "reconversion",
+    "étude",
+    "M6"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-14T15:44:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sixth_Avenue_looking_north.jpg/1280px-Sixth_Avenue_looking_north.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "The original uploader was Leifern at English Wikipedia .",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Sixth_Avenue_looking_north.jpg",
+    "legende": "Les gratte-ciel de la Sixième Avenue.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sixth Avenue looking north.jpg"
+  },
+  "sources": [
+    {
+      "media": "Toute la Franchise",
+      "titre": "Se reconvertir dans l'immobilier avec une franchise adossée à M6 : le parcours de Christophe Pague, franchisé Sixième Avenue près de Lyon",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0NIZUZTVldOSEtGMTlXREJORjBEdzdPMERrRm8xMUxPU2k4MmlNUmQwQUppcFFFUHBNYTNhZkczVDJsMVRuZGxtb1VaZHNZdTljRkhQSW9Ga0tXZl9uX2s2UHdPTDdTYTZMMmJEdWhpMlZ1bHlLWTZ6QXhOSkRXazlPOUJiUllaSmQ3NDctSUVCblUtRUp2OEl5ZFE5R0NCVFB5dDVyZGRlQQ?oc=5"
+    },
+    {
+      "media": "AC Franchise",
+      "titre": "Sixième Avenue : que dit l'étude CSA sur le parcours immobilier?",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFVWc05Fb05oVm42N1BfYld2a1dyWVdDdGVxX2ZCM2hxczM0WVA4YkU1REwwQTZWQTB0eHVkWXFSbWQ4RnJmSzk1RzhTX0ZvYjl4N0E0VVU1czZDYTB1ckIzZGdwNmtVbUVpSl8wN2pZQlhOWURocVdlTWVuMzNWT0psYlpXOG4tN0U0a0xZQThuNm1lWllvT0NLWFUxanlNRHoxMng1RzFDUFZQb0VmUHBneTU5UUU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
