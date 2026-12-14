@@ -1,0 +1,39 @@
+{
+  "slug": "la-norvege-rend-publiques-les-fiches-fiscales-de-ses-contribuables",
+  "titre": "La Norvège rend publiques les fiches fiscales de ses contribuables",
+  "chapeau": "Le fisc norvégien publie chaque mois les revenus, le patrimoine et les impôts de 500 contribuables via les « skattelistene ». Cette transparence, déjà en vigueur, alimente les classements médiatiques des plus fortunés du pays.",
+  "corps": "## Un dispositif de transparence fiscale\nEn Norvège, la direction des impôts, connue sous le nom de Skatteetaten, propose aux contribuables un accès mensuel à des informations détaillées concernant 500 de leurs concitoyens. Les données comprennent le revenu déclaré, le patrimoine possédé et le montant des impôts acquittés. Ce service est accessible à tous les contribuables via le site officiel de l'administration fiscale, sans frais supplémentaires.\n\n## Réactions et enjeux\nLe caractère public de ces listes suscite des réactions contrastées. D’une part, les médias exploitent les données pour établir des classements des personnes les plus riches du royaume, offrant ainsi une visibilité sur les inégalités de revenu. D’autre part, certains observateurs soulèvent la question du respect de la vie privée, même si les informations publiées sont déjà déclarées aux autorités fiscales.\n\n## Comparaison avec le contexte français\nEn France, les informations fiscales individuelles restent strictement confidentielles et ne peuvent être consultées que par les autorités compétentes. Le modèle norvégien illustre une approche différente, où la transparence est considérée comme un moyen de renforcer la confiance dans le système fiscal et de décourager l’évasion. Les lecteurs souhaitant vérifier la situation en Norvège peuvent se rendre sur le site de Skatteetaten, où les listes sont régulièrement mises à jour.\n\n## Perspectives\nSi le dispositif reste en vigueur, il continuera d’alimenter le débat public sur la frontière entre transparence et protection des données personnelles. Aucun changement législatif n’a été annoncé à ce jour concernant la portée ou le mode d’accès à ces listes.",
+  "mots_cles": [
+    "Norvège",
+    "fiscalité",
+    "transparence",
+    "skattelistene",
+    "impôts"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-14T06:13:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Urz%C4%85d_skarbowy_helsfyr_oslo.JPG/1280px-Urz%C4%85d_skarbowy_helsfyr_oslo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Panek",
+    "licence": "CC BY-SA 3.0 pl",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Urz%C4%85d_skarbowy_helsfyr_oslo.JPG",
+    "legende": "Urząd skarbowy w dzielnicy Helsfyr w Oslo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Urząd skarbowy helsfyr oslo.JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Monde.fr",
+      "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVmpfMFVQM29zS1lCV1dNX3JqcTYxWkxKeGxLSkdOemZzRVFldUdWNjFTS2xyWXI2QUJqS3I0V29xa2tUZEhzSjVZWUVxSUtSREpMRk1IaXU5Z1JyQ2lfQWtLaUw4QmozcHJvVE9wQm5fdlVrdzRFRllHS2FwUFhNZHN1ejlodlVZak8tdXd3YlY4WjVaLWtvcGdhZGpzdDNwa09HLWV2LVlFaHFlc3Y3TnlTX2FlOU5GdE55blpOUUV3ZlpncVBoM3RMWkhGb1FnbkZwZm1RY0FhcXBxcnp2VF9Fb2l2dFZmNl9hWWUxQVJmNEFBSnRMSUJINkpTSjMwREplaDJTQTI3emJ1RW95dnRPOUZrMlVYWGlYXzFzd1doTU5zQkdmOEJDUlMxdw?oc=5"
+    },
+    {
+      "media": "Économie : Toute l’actualité sur Le Monde.fr.",
+      "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
