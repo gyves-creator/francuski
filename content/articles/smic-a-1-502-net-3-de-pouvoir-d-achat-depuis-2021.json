@@ -1,0 +1,34 @@
+{
+  "slug": "smic-a-1-502-net-3-de-pouvoir-d-achat-depuis-2021",
+  "titre": "SMIC à 1 502 € net : +3 % de pouvoir d’achat depuis 2021",
+  "chapeau": "Le salaire minimum légal a été porté à 1 502 € nets. Cette hausse correspond à une progression de 3 % du pouvoir d’achat depuis 2021.",
+  "corps": "## Nouveau niveau du SMIC\nLe salaire minimum, appelé SMIC, s’élève désormais à 1 502 euros nets. Cette valeur, exprimée après déduction des cotisations sociales, constitue le montant minimal que doit percevoir tout salarié à temps plein dont la rémunération est indexée sur le SMIC. Le chiffre indique également que le pouvoir d’achat du SMIC a progressé de 3 % depuis 2021, selon les données officielles.\n\n## Conséquences pour les salariés\nPour les travailleurs dont la rémunération est fixée au SMIC, cette revalorisation se traduit par une hausse du revenu disponible chaque mois. Un revenu net plus élevé peut alléger le budget consacré aux dépenses courantes telles que l’alimentation, le logement ou les transports. Les salariés concernés peuvent vérifier le montant exact applicable à leur situation en consultant le site service-public.fr ou le portail du ministère du Travail, où les barèmes sont régulièrement mis à jour.\n\n## Implications pour les employeurs\nLes entreprises qui emploient des salariés au SMIC doivent ajuster leurs fiches de paie pour refléter le nouveau montant net. Cette évolution peut entraîner une augmentation des coûts salariaux, notamment pour les petites structures qui comptent un grand nombre de salariés au salaire minimum. Les employeurs peuvent se renseigner sur les modalités de mise en œuvre auprès de la Direccte ou du site impots.gouv.fr, qui propose des informations sur les obligations légales liées à la rémunération.\n\n## Suivi et perspectives\nLe SMIC est revu chaque année en fonction de l’inflation et de la croissance des salaires. La progression de 3 % du pouvoir d’achat depuis 2021 montre que les ajustements successifs ont permis de compenser partiellement la hausse du coût de la vie. Les salariés et les employeurs sont invités à suivre les annonces officielles, généralement publiées à l’automne, pour anticiper les éventuels changements à venir.",
+  "mots_cles": [
+    "SMIC",
+    "salaire minimum",
+    "pouvoir d’achat",
+    "revenu net",
+    "employeurs"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-15T06:13:31+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Euro_banknotes%2C_First_series.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Bericht",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_banknotes,_First_series.png",
+    "legende": "All the denominations of the First series of the euro, containing 500, 200, 100, 50, 20, 10 and 5 euro banknotes.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro banknotes, First series.png"
+  },
+  "sources": [
+    {
+      "media": "MCE TV",
+      "titre": "Le Smic grimpe à 1 502 euros nets et gagne 3 % de pouvoir d’achat depuis 2021",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDA2dmtUMEpTcHZDUjA4U0R0WDlkLVpSbG54dTN3Y1RKeWZjZDl3bWY0Rk5Rd3RLWDYya08wcUtmQ2hESWVxbnB6YXJqVnFnaE41VkhOeFU1cW5IdlFabDBXTnk1VllqNHlzeFV4dVhkaVNmZlM1UjFEVW9vMWtlOXBCeDg5UQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
