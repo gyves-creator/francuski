@@ -85,5 +85,24 @@
       "Tinchebray-Bocage instaure une taxe sur les logements vacants et adopte son budget primitif",
       "Logements vacants à Grenoble : la Ville peut alourdir la taxe dès 2027"
     ]
+  },
+  {
+    "titre": "Urgence CGT : salariés en souffrance à l’établissement Auteuil",
+    "texte": "La CGT aurait indiqué que des salariés d’un établissement scolaire des Apprentis d’Auteuil se trouvent en situation de souffrance. Le syndicat prévoit d’alerter le procureur, estimant l’affaire urgente.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-15T07:43:35+00:00",
+    "titres_sources": [
+      "Salariés en souffrance dans un établissement scolaire des Apprentis d’Auteuil : une urgence selon la CGT, qui alertera le procureur",
+      "Salariés en souffrance dans un établissement scolaire des Apprentis d’Auteuil : une urgence selon la CGT, qui alertera le procureur"
+    ]
+  },
+  {
+    "titre": "Le Parlement aurait adopté le budget 2027",
+    "texte": "Le Parlement aurait validé le projet de loi de finances pour l’exercice 2027. Cette adoption marque la dernière étape avant la mise en œuvre du budget national.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-15T07:43:35+00:00",
+    "titres_sources": [
+      "Le Parlement approuve le budget 2027"
+    ]
   }
 ]
