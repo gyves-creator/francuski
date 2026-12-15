@@ -1,0 +1,39 @@
+{
+  "slug": "abattement-fiscal-des-retraites-ce-que-prevoit-le-budget-2027",
+  "titre": "Abattement fiscal des retraités : ce que prévoit le budget 2027",
+  "chapeau": "Le projet de loi de finances pour 2027 mentionne un maintien partiel de l’abattement fiscal pour les retraités. Certains foyers pourraient ainsi conserver le même avantage que l’année précédente.",
+  "corps": "## Un dispositif fiscal au cœur du budget 2027\nLe texte de loi de finances qui sera présenté pour 2027 comporte une disposition relative à l’abattement fiscal accordé aux personnes retraitées. Cette mesure vise à réduire l’impôt sur le revenu des foyers dont le chef de famille perçoit une pension de retraite. Le texte indique que, sous certaines conditions, les bénéficiaires pourraient garder le même niveau d’avantage fiscal que l’an passé.\n\n## Qui est concerné ?\nL’abattement s’applique aux contribuables dont le revenu provient majoritairement d’une pension de retraite. Les critères d’éligibilité, tels que le montant du revenu ou le nombre de parts fiscales, ne sont pas précisés dans les informations disponibles. En pratique, les foyers qui remplissent les conditions fixées par la loi de finances pourront bénéficier de la réduction d’impôt prévue.\n\n## Où vérifier son éligibilité ?\nLes retraités souhaitant savoir s’ils seront concernés par le dispositif de 2027 sont invités à consulter les sites officiels du service public. La plateforme **service‑public.fr** propose des fiches pratiques sur les abattements fiscaux, tandis que le site **impots.gouv.fr** permet de simuler son impôt en intégrant les éventuelles réductions. En cas de doute, il est possible de contacter le centre des finances publiques de son lieu de résidence.\n\n## Le statut de la mesure\nLes informations communiquées ne précisent pas si l’abattement a déjà été voté ou s’il reste à débattre au parlement. Le texte de la loi de finances pour 2027 apparaît donc comme une proposition qui devra être examinée et adoptée avant d’entrer en vigueur. Les acteurs du débat (gouvernement, syndicats de retraités, organisations patronales) n’ont pas encore exprimé publiquement leurs positions dans les dépêches consultées.\n\nEn résumé, le projet de budget 2027 prévoit un maintien partiel de l’avantage fiscal accordé aux retraités, avec la possibilité pour certains foyers de conserver le même niveau d’abattement. Les bénéficiaires devront vérifier leurs conditions d’éligibilité sur les sites officiels dès que le texte sera définitivement adopté.",
+  "mots_cles": [
+    "retraite",
+    "abattement fiscal",
+    "budget 2027",
+    "impôt",
+    "éligibilité"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-15T05:13:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Arr%C3%AAt_Bus_Minist%C3%A8re_%C3%89conomie_Finances_Rue_Bercy_-_Paris_XII_%28FR75%29_-_2025-02-02_-_2.jpg/1280px-Arr%C3%AAt_Bus_Minist%C3%A8re_%C3%89conomie_Finances_Rue_Bercy_-_Paris_XII_%28FR75%29_-_2025-02-02_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arr%C3%AAt_Bus_Minist%C3%A8re_%C3%89conomie_Finances_Rue_Bercy_-_Paris_XII_(FR75)_-_2025-02-02_-_2.jpg",
+    "legende": "Arrêt de bus Ministère Économie Finances, rue de Bercy, Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Arrêt Bus Ministère Économie Finances Rue Bercy - Paris XII (FR75) - 2025-02-02 - 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Notre Temps",
+      "titre": "Abattement des retraités: ces foyers qui pourraient conserver le même avantage fiscal en 2027",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUhBdWdINGhqbmMtNTFqV0RTX0xzY3U4b0FNRldVajVmUzVhTE94V3cwNlp2SFQ5UHNfSE1ERzJ1OFhtNDIzdnJySFBUZXRVLXBsNlVQM2l0N1dmdG9IY3F1aXVvalFKRXRuRlJBLTJqUktXTldMS3ZUbzc2d1ItdXlVOFRMLU9OT3ZBX1dhbzNxTUxadUFwTHE4djJoeG1Yb2lsbkVVbW5odTNuaVU5WkFsTnFnZlR0WTRGak1UeG5HODliMFFGUDJZTkFxbWNfZEozdXIyTWlmSzFBclFJ?oc=5"
+    },
+    {
+      "media": "Syndicat FO Justice",
+      "titre": "Retraités : BUDGET 2027 – Abattement fiscal des retraités",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3g2UnVabm9TdEI4OUpmcF9qMXhfTlZpTG81NXlUVVJFWnRtT21HTWx0S1MtR2FfWlczcC1WSTNJbGNNQUFWQ05pdUM3SWtNLXpPaTVTaVRTbHFEWmcxRVJGOHhpSjJfUFVVLTlOSFJldGEtTXFTQXhkX2FyTzdhMTVqY3ludw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "le-president-senegalais-adopte-le-budget-2027-par-decret-apres-le-rejet-parlemen",
+  "titre": "Le président sénégalais adopte le budget 2027 par décret après le rejet parlementaire",
+  "chapeau": "Le président Bassirou Diomaye Faye a signé un décret portant le budget de l’État pour 2027, suite au refus du Parlement. Cette décision vise à débloquer l’aide du Fonds monétaire international prévue pour l’année à venir.",
+  "corps": "## Contexte législatif et décision présidentielle\nLe Parlement sénégalais a rejeté le projet de loi de finances pour 2027, ce qui aurait retardé le financement des programmes publics. Dans le cadre de la Constitution sénégalaise, le chef de l’État dispose de la faculté d’édicter un budget par décret lorsque le processus législatif ne conduit pas à une adoption. Le 14 décembre 2026, le président Bassirou Diomaye Faye a donc exercé ce pouvoir pour faire entrer en vigueur le budget 2027.\n\n## Objectif de débloquer l’aide du FMI\nLe texte indique que le recours au décret a pour but de débloquer l’assistance financière du Fonds monétaire international (FMI). L’aide du FMI est conditionnée à la mise en place d’un cadre budgétaire que le pays doit présenter comme opérationnel. En adoptant le budget par voie de décret, le gouvernement cherche à satisfaire cette exigence et à garantir la disponibilité des ressources nécessaires au financement des politiques publiques.\n\n## Implications pour les finances publiques\nL’adoption du budget par décret rend les dépenses et recettes prévues effectives à compter du 1er janvier 2027. Les ministères concernés devront se conformer aux plafonds et aux affectations définis dans le texte, même si le débat parlementaire n’a pas abouti à une loi. Les acteurs économiques, les entreprises et les ménages peuvent donc s’attendre à la continuité des services publics et des programmes d’investissement prévus, sous réserve de la mise en œuvre des mesures budgétaires.\n\n## Comment vérifier la situation\nLes citoyens et les acteurs économiques souhaitant s’assurer de la validité du budget peuvent consulter le Journal officiel du Sénégal, disponible en ligne sur le site du gouvernement. Les informations relatives aux décaissements du FMI et aux conditions d’accès sont publiées par la Banque centrale des États de l’Afrique de l’Ouest (BCEAO) et le ministère de l’Économie et des Finances. En cas de doute, il est possible de s’adresser aux services d’information du ministère ou de suivre les communiqués officiels diffusés par les autorités sénégalaises.",
+  "mots_cles": [
+    "budget 2027",
+    "décret présidentiel",
+    "FMI",
+    "Sénégal",
+    "finances publiques"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-15T05:13:31+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bassirou_Diomaye_Faye_in_Yokohama_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Cabinet Public Relations Office of the Cabinet Secretariat",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bassirou_Diomaye_Faye_in_Yokohama_(cropped).jpg",
+    "legende": "Bassirou Diomaye Faye, President of the Republic of Senegal, met with Prime Minister Shigeru Ishiba at Pacifico Yokohama during TICAD 9 on August 20, 2025.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bassirou Diomaye Faye in Yokohama (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "RFI",
+      "titre": "Sénégal: le président Bassirou Diomaye Faye fait adopter par décret le budget 2027 rejeté par les députés",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNblF1dEU4aHhOTzRRM1JFdTFXZkxDaWZpekdHT2s1Ui1ZUlRFU2FtLWh2V0NsNHZrU3BycFprWHF0alZJOHNaM1JESUQzcHZwRjhJRW9yemJQb2t3SzBIeFdPazludWE4WXRJY1pUWnZ1QjZmS1I3WnBpRGxpMjhZSW5RVVpRdUdkTkE2WllTMTZINUN1NjBUZTBaSUR2enpPTGNoVVMxanNsWDUwZ3dib1hSZGg5b0k1SFFydmpheWpOZVNjQTR6T3Vidkt0Y1FZWkVfVl9taVBJUHJKX2JTVnlVTXV4aFlGWGd6NTZYUVJaX3diX29mYmw1SURLYUJGbVItWGM1ZDljZw?oc=5"
+    },
+    {
+      "media": "France 24",
+      "titre": "Au Sénégal, Bassirou Diomaye Faye adopte le budget 2027 par décret pour débloquer l'aide du FMI",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNckJ1dm5qaHU4a1d6ZTMzZXh2MldiZmR6VlhrbHFUc1FFNVN2N1VQSHJOVWozT285c241TkJWamhMZXBUU0xSRjY4NWtqS2xTeHNzNWUteVRwcWlYYjVrdDBwSEZUbDIzbFQ4WDQ3YVBSMkJLTHJ0dUFCNFlZNHhDXzFLaDhfaWl0allfNlp1YjBZQ3Q4dVdTWHJiOXZTczEyd1RZR2hwdld2XzlPdjhGYk1iN04xcmg5UThfbDhCcGVheHRTUDZsemVGaHZnVkNFbUVmTWdrbjlQLU1oY0VTVlNrZmlrb1VYejlTWlZ2RHc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
