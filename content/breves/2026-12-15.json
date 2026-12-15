@@ -104,5 +104,25 @@
     "titres_sources": [
       "Le Parlement approuve le budget 2027"
     ]
+  },
+  {
+    "titre": "Donner un bien immobilier pourrait entraîner perte du RSA et de l'APL",
+    "texte": "Une donation immobilière pourrait entraîner la perte du RSA et de l'APL, le bien étant intégré aux ressources du foyer. Les bénéficiaires sont ainsi invités à vérifier l’impact fiscal et social avant de procéder.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-15T08:13:29+00:00",
+    "titres_sources": [
+      "RSA, APL… La donation d’un bien immobilier peut-elle se transformer en cadeau empoisonné et faire perdre les aides ? On vous répond",
+      "RSA, APL… La donation d’un bien immobilier peut-elle se transformer en cadeau empoisonné et faire perdre les aides ? On vous répond"
+    ]
+  },
+  {
+    "titre": "Vente d’entreprise : bail et mandats peuvent être cédés au repreneur",
+    "texte": "En cas de cession d’une agence immobilière ou d’un restaurant, le bail commercial et les mandats pourraient être transmis à l’acquéreur, sous réserve de l’accord du propriétaire. Le bailleur pourrait toutefois imposer des conditions ou refuser le transfert selon les clauses du contrat.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-15T08:13:29+00:00",
+    "titres_sources": [
+      "Agence immobilière à vendre : les mandats et le bail passent-ils au repreneur avec le fonds ?",
+      "Restaurant à vendre : ce que le bail autorise et ce que le bailleur pourra encore opposer au repreneur"
+    ]
   }
 ]
