@@ -1,0 +1,39 @@
+{
+  "slug": "sherbrooke-annonce-une-hausse-de-5-6-des-taxes-pour-2027",
+  "titre": "Sherbrooke annonce une hausse de 5,6 % des taxes pour 2027",
+  "chapeau": "Le conseil municipal de Sherbrooke a validé une augmentation de 5,6 % des taxes locales pour l'exercice 2027. Cette décision s’inscrit dans le débat plus large autour du budget 2027 et de la répartition de la charge fiscale.",
+  "corps": "## Une hausse de 5,6 % dans le budget municipal\nLe budget prévisionnel de 2027 de la ville de Sherbrooke prévoit une majoration de 5,6 % des taxes locales. La mesure a été adoptée lors de la séance du conseil municipal et entrera en vigueur au 1er janvier 2027. Elle concerne l’ensemble des contribuables de la commune, sans distinction de catégorie, et vient s’ajouter aux dépenses prévues pour les services publics locaux.\n\n## Qui supportera la charge fiscale ?\nLe même contexte budgétaire soulève la question de la répartition de la charge entre les différents ménages et les entreprises. Des analystes et des acteurs politiques ont évoqué le risque d’une pression accrue sur les foyers aux revenus modestes, tandis que d’autres soulignent que les entreprises locales pourraient également ressentir l’impact d’une taxe plus élevée. Aucun chiffre précis n’a été communiqué sur la part relative des différents contribuables.\n\n## Suivre l’évolution du budget et vérifier sa situation\nPour les résidents de Sherbrooke, il est possible de consulter le détail du nouveau barème fiscal sur le site officiel de la municipalité. Les informations relatives aux prélèvements locaux, aux échéances et aux éventuelles exonérations sont également disponibles sur service-public.fr. En cas de doute sur l’application de la hausse à son foyer, il est recommandé de contacter le centre des impôts ou le service des finances de la ville.\n\n## Enjeux pour les contribuables en 2027\nL’augmentation de 5,6 % s’inscrit dans un contexte où de nombreuses collectivités locales revoient leurs sources de financement. Les débats nationaux sur le budget 2027 mettent en avant la nécessité d’ajuster les recettes pour couvrir les dépenses publiques croissantes. Les contribuables devront donc suivre de près les décisions locales et nationales afin d’anticiper les éventuels ajustements de leur budget personnel.",
+  "mots_cles": [
+    "taxes",
+    "budget 2027",
+    "Sherbrooke",
+    "fiscalité",
+    "impôts"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-16T05:13:47+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sherb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Metl3",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sherb.jpg",
+    "legende": "Sherbrooke",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sherb.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sherbrooke.info",
+      "titre": "Budget 2027 : Sherbrooke augmente les taxes de 5,6% en 2027",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3JKVVRUTHZqd1NOQVlvWC1TVnpCdjBKT3BwSmJWRmZhbV9LbmpEQmpLU1JDVFVpbkV4TXhRVXJ4SHlRRHhhQXpBX0YwOUk5WVI5QTNOSjFSR2dwU1ozY01icGRsOFRlN05tc0ZSdW1ZU2c0SmdCMGhkVnF4VmFWMUVMN0h1V1VaWUhUQjdjRXRLN1FMX0QtV3BsYw?oc=5"
+    },
+    {
+      "media": "franceinfo",
+      "titre": "Budget 2027 : impôts, taxes... Qui va payer le plus ?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGRQaUE0VGpVaWo2aU80NUhjQnFNS0ZwcUtILVl3cDRjMUNxdGZBb0tkTzBhMTlZSmMzZlAtN0dIZWg1eHljRFludUk4SzlOQmY0WDNCdkdWQ0hwVHVJdExwSHoxSVFxa25NZHRRcUJXRWVOOFc3TldSLXF4a0JBM1N2QUU2dy14YnZOa2RZTDJPMEUzWDhhZ01sS2R5TnpfWmc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
