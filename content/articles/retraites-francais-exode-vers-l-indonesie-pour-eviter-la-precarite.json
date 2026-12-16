@@ -1,0 +1,34 @@
+{
+  "slug": "retraites-francais-exode-vers-l-indonesie-pour-eviter-la-precarite",
+  "titre": "Retraités français : exode vers l’Indonésie pour éviter la précarité",
+  "chapeau": "À 77 ans, Robert a tout quitté pour s’installer sur une île indonésienne, affirmant ne pas vouloir vivre sa retraite dans la pauvreté. Son choix illustre une tendance croissante parmi les seniors français à chercher des destinations où le coût de la vie est moins élevé.",
+  "corps": "## Un départ motivé par le coût de la vie\nRobert, âgé de 77 ans, a décidé de quitter la France pour s’établir sur une île d’Indonésie. Dans une déclaration, il a expliqué ne pas vouloir vivre sa retraite dans la pauvreté, soulignant ainsi le poids que représente le niveau de vie en métropole pour certains retraités. Cette décision s’inscrit dans un contexte où le pouvoir d’achat des pensions est régulièrement remis en question, notamment en raison de l’inflation et du ralentissement de la hausse des salaires.\n\n## Les aspects pratiques du déménagement à l’étranger\nLes Français qui souhaitent s’établir à l’étranger doivent respecter plusieurs formalités. Le transfert de la pension de retraite peut se faire directement sur un compte bancaire à l’étranger, à condition d’informer la caisse de retraite et de fournir les coordonnées bancaires. Le service public indique que le bénéficiaire doit également déclarer son changement de résidence fiscale, ce qui peut entraîner des ajustements d’impôt selon la convention fiscale signée entre la France et le pays d’accueil. En Indonésie, les visas de long séjour, souvent appelés « visas retraite », requièrent la preuve de ressources suffisantes, généralement un revenu mensuel minimum fixé par les autorités locales.\n\n## Une décision individuelle, mais un phénomène partagé\nSi le cas de Robert reste personnel, il rejoint une vague de retraités français qui envisagent l’expatriation comme solution pour alléger leurs dépenses quotidiennes. Les destinations privilégiées sont souvent des pays où le logement, l’alimentation et les services de santé sont moins onéreux. Cette orientation ne fait pas l’unanimité : certains syndicats de retraités soulignent les risques liés à la perte de proximité avec les services publics français, tandis que les organisations de défense des expatriés mettent en avant la liberté de choisir son cadre de vie.\n\n## Vérifier sa situation avant de partir\nAvant d’envisager un tel changement, il est recommandé de consulter les sites officiels tels que service-public.fr ou le site de la caisse de retraite concernée afin de connaître les démarches exactes de transfert de pension et de déclaration de résidence. Le site impots.gouv.fr propose également des informations sur les obligations fiscales des expatriés. Enfin, le consulat français en Indonésie peut fournir des précisions sur les exigences de visa et les droits des ressortissants français vivant à l’étranger.",
+  "mots_cles": [
+    "retraite",
+    "expatriation",
+    "coût de la vie",
+    "Indonésie",
+    "pension"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-16T06:13:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Robert_Barnes_-_Elderly_Couple_on_a_Park_Bench%2C_with_Two_Men_Beyond_-_B1977.14.20920_-_Yale_Center_for_British_Art.jpg/1280px-Robert_Barnes_-_Elderly_Couple_on_a_Park_Bench%2C_with_Two_Men_Beyond_-_B1977.14.20920_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Robert Barnes",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Barnes_-_Elderly_Couple_on_a_Park_Bench,_with_Two_Men_Beyond_-_B1977.14.20920_-_Yale_Center_for_British_Art.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Robert Barnes - Elderly Couple on a Park Bench, with Two Men Beyond - B1977.14.20920 - Yale Center for British Art.jpg"
+  },
+  "sources": [
+    {
+      "media": "Marie France, magazine féminin",
+      "titre": "Robert, 77 ans, a tout quitté pour vivre sur une île en Indonésie : \"Je ne voulais pas vivre ma retraite dans la pauvreté\"",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0tDT2xJU3pUTldOZFJRRXI4WWRqQ3pIMWlHTE9xZE1ScDlvLUMzWjRIU3pqcFMyaXMzWWNlNG9sZmJ1WngwTUEtejhlLXhiTTVMdkNWN2loT2Q0bFhTemxuOU1xZ3MzamhPUy0zZ3ZQcmt5LWhCMURBbE9HaVdVeDlqLVNxTHNUR3pYMnMxdjMwaVZMM0loWUJ6QmNLZVFLUU5uWjhUT29ORXZqNzFLT0VYeTZlaVRPT09kdmdjdWUwSXU2S0NYTlprSHJ2TXBhN0VTYUhB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
