@@ -1,0 +1,39 @@
+{
+  "slug": "budget-2027-15-milliards-d-euros-d-impots-supplementaires-prevus",
+  "titre": "Budget 2027 : 15 milliards d’euros d’impôts supplémentaires prévus",
+  "chapeau": "Le projet de budget de l’État pour 2027 prévoit une hausse des recettes fiscales de 15 milliards d’euros, selon un dossier publié le 16 décembre 2026. Cette évolution intervient alors que le gouvernement avait annoncé vouloir limiter la charge fiscale des ménages.",
+  "corps": "## Un budget 2027 plus taxé\nLe dossier intitulé « 15 milliards d’euros d’impôts : on va tous payer ! », diffusé le 16 décembre 2026, indique que le futur budget de l’État inclura une augmentation globale des impôts de l’ordre de 15 milliards d’euros. Le même jour, un autre aperçu du budget souligne que, malgré les promesses précédentes, les recettes fiscales devraient croître en 2027. Aucun détail n’est fourni sur les types d’impôts concernés, ni sur les ménages ou les entreprises qui seront les plus affectés.\n\n## Pourquoi cette hausse ?\nLe texte du budget, qui doit être examiné par le Parlement avant son adoption, doit tenir compte de plusieurs exigences budgétaires, notamment le financement des dépenses publiques et le respect des règles de l’équilibre des comptes. La mention d’une hausse de 15 milliards d’euros reflète donc une décision de l’État d’accroître les recettes fiscales pour répondre à ces exigences. Les débats parlementaires permettront d’évaluer les mesures envisagées et leurs impacts.\n\n## Suivre l’impact sur son foyer\nLes contribuables souhaitant connaître les conséquences de cette hausse sur leur situation personnelle peuvent consulter les simulateurs et informations disponibles sur les sites officiels tels que service-public.fr ou impots.gouv.fr. Ces plateformes offrent des outils pour estimer le montant de l’impôt sur le revenu, la taxe d’habitation ou la contribution sociale généralisée, en fonction du revenu déclaré et de la composition du foyer.\n\n## Points de vigilance\n- La somme de 15 milliards d’euros représente le total prévu d’augmentation, mais la répartition entre les différents impôts n’est pas précisée.\n- Le texte budgétaire doit encore être adopté ; la hausse reste donc soumise à l’approbation parlementaire.\n- Les réactions des partis politiques et des organisations syndicales ne sont pas détaillées dans les dossiers consultés, mais le contraste entre les promesses de limitation de la charge fiscale et la hausse annoncée pourrait alimenter le débat public.\n\nEn attendant la discussion parlementaire, les contribuables sont invités à vérifier régulièrement leurs avis d’imposition et à se tenir informés des éventuelles modifications via les canaux officiels.",
+  "mots_cles": [
+    "budget 2027",
+    "impôts",
+    "augmentation fiscale",
+    "revenus fiscaux",
+    "service public"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-17T05:13:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ibis_Budget_Bar-le-Duc.JPG/1280px-Ibis_Budget_Bar-le-Duc.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ketounette",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ibis_Budget_Bar-le-Duc.JPG",
+    "legende": "Hôtel Ibis Budget à Bar-le-Duc (ZAC de la Grande Terre)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ibis Budget Bar-le-Duc.JPG"
+  },
+  "sources": [
+    {
+      "media": "TF1 Info",
+      "titre": "Le Grand Dossier « 15 milliards d'euros d'impôts : on va tous payer ! » du mercredi 16 décembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUmI4ZWxsWjQ4dWJ4MGxZdXhwQXUtWEh2Y0Q0X0JQYnEyRjVSTGJ2MGVHTU03WVJpYUR5TkJUUVVsRGZjeHdWZDN0aDZBQks3a2pVYW8tbmNucG4wc3BsTG5rc3FkaE9rVlhLai1RWTZkaDJQYlE?oc=5"
+    },
+    {
+      "media": "franceinfo",
+      "titre": "Budget : malgré les promesses, plus d'impôts en 2027. Les informes du mercredi 16 décembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSXlQZjFhR1pLbldfQjJoY0J2QXliRVZqNHRRSGtubDBxakJvbzZCUjBlN0NDQmZnYlZxVHRTZ3JSbVVVQTMyRDlSdE1RYXQyeHV4WDVPczNHUWExc0FoeXhrMWZfTHg5ZjhHN01DRFdVc0dsMjZEYkEwUTNkVTRHN3QyaEducEV5bUd0MGxQbVZfRXppVnFFZHJ4b25HUElXR1ZpRmtzWHpMdkoteEFpb2xXNlcyQlVqUTZJTXN6Q3BudGRwMTgwN1JfZ3pBZGtpQ1Q3b1NJcFU4dmVWYndsQVRJdnQxUHQzbDN1Sk5jVlFZOW9ISm4tSjNBZDVJdE1G?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
