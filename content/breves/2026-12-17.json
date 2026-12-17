@@ -26,5 +26,23 @@
     "titres_sources": [
       "Politique. Budget 2027 : pour Sébastien Lecornu, une mission (presque) accomplie"
     ]
+  },
+  {
+    "titre": "Société Générale pourrait supprimer 229 emplois en France d'ici 2028",
+    "texte": "La Société Générale envisagerait de supprimer 229 postes en France d’ici la fin 2028, notamment dans ses services informatiques. Les syndicats critiquent ce projet, le qualifiant de manœuvre visant à externaliser massivement ces fonctions.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-17T17:18:55+00:00",
+    "titres_sources": [
+      "La Société générale prévoit de supprimer 229 postes en France d’ici à la fin de 2028"
+    ]
+  },
+  {
+    "titre": "Le maire de Crêts-en-Belledonne devrait rembourser 11 000 € de loyers indus",
+    "texte": "Le maire de Crêts-en-Belledonne, en Isère, aurait perçu gratuitement deux logements communaux pour lui et sa fille, entraînant un préjudice estimé à 11 000 €. Il devrait désormais rembourser à la commune l’intégralité des loyers et charges dus.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-17T17:18:55+00:00",
+    "titres_sources": [
+      "Le maire et sa fille s’étaient attribué gratuitement deux logements communaux pour un préjudice de 11.000 euros"
+    ]
   }
 ]
