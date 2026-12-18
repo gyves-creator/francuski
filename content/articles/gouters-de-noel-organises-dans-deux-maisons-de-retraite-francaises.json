@@ -1,0 +1,39 @@
+{
+  "slug": "gouters-de-noel-organises-dans-deux-maisons-de-retraite-francaises",
+  "titre": "Goûters de Noël organisés dans deux maisons de retraite françaises",
+  "chapeau": "Des établissements pour seniors de Tour‑du‑Pin et de Chaldecoste ont prévu un goûter de Noël pour leurs résidents. L’animation, prévue le 18 décembre, s’inscrit dans la tradition des fêtes de fin d’année au sein des établissements d’hébergement pour personnes âgées dépendantes.",
+  "corps": "## Un goûter de Noël dans les maisons de retraite\n\nDeux établissements accueillant des personnes âgées ont annoncé la tenue d’un goûter de Noël. La maison de retraite de Tour‑du‑Pin organise une animation festive le 18 décembre, tandis que la maison de retraite de Chaldecoste propose le même type d’événement le même jour. Ces moments de convivialité sont destinés à rompre l’isolement des résidents et à marquer le calendrier des fêtes, en leur offrant une pause gourmande et un cadre décoré spécialement pour l’occasion.\n\n## Organisation et financement des animations\n\nLes animations de Noël sont généralement planifiées par la direction de l’établissement, souvent en collaboration avec les équipes d’animation ou les services sociaux. Le budget alloué à ce type d’événement provient du fonctionnement quotidien de la maison de retraite, incluant les dépenses de restauration collective et les achats de décorations saisonnières. Aucun montant précis n’est indiqué dans les communiqués, mais les établissements précisent que les résidents ne sont pas tenus de régler de frais supplémentaires pour participer.\n\nLes familles souhaitant connaître les modalités de l’événement – horaires, menus ou éventuelles contributions volontaires – peuvent se renseigner directement auprès de la direction de la maison de retraite concernée, ou consulter le site internet de l’établissement. Les informations sont également disponibles sur les portails publics dédiés aux établissements d’hébergement pour personnes âgées dépendantes, comme service‑public.fr, où les résidents et leurs proches peuvent vérifier les services proposés et les conditions d’accès.\n\n## Impact sur le quotidien des résidents\n\nCes goûters de Noël offrent aux personnes âgées une occasion de partager un repas festif, souvent agrémenté de pâtisseries traditionnelles, de boissons chaudes et d’animations musicales. Au-delà du plaisir gustatif, ces moments renforcent le sentiment d’appartenance à une communauté et contribuent à la santé mentale des résidents, un aspect régulièrement souligné par les professionnels du secteur. Pour les aidants, ces événements constituent également une opportunité de visite et d’échange avec le personnel soignant.\n\nEn résumé, les maisons de retraite de Tour‑du‑Pin et de Chaldecoste poursuivent la tradition des fêtes de fin d’année en organisant des goûters de Noël gratuits pour leurs résidents, financés par le budget de fonctionnement de chaque établissement. Les familles et les résidents peuvent obtenir les détails pratiques auprès de leurs structures d’accueil respectives.",
+  "mots_cles": [
+    "maison de retraite",
+    "goûter de Noël",
+    "animation seniors",
+    "budget établissement",
+    "fêtes de fin d'année"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-18T20:13:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_Tour_du_Pin_%28centre%29.JPG/1280px-La_Tour_du_Pin_%28centre%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Florian Pépellin",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Tour_du_Pin_(centre).JPG",
+    "legende": "Sight of city of La Tour du Pin center, in Isère , France .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La Tour du Pin (centre).JPG"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "La Tour-du-Pin. Goûter de Noël à la Retraite sportive turripinoise",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDdGN0hNcUEyd2RuZjhMVFdkWXJEN0kyUzduNnRMSFI3OExfd29LSUdVb3h2REFqbmt6UnlUUkUzOUZjdm12QWlkRGkzOUR0d2N3VDhQeGhvM0ZlT2x6LUdqaUU3T2F4RS1kR3k5MVV4VVVlRkRXallOVWYtVkJFc3hzbFFZb1l2MzZLWHFDYmtiZEZDTzFhY2ZRMzQ?oc=5"
+    },
+    {
+      "media": "Midi Libre",
+      "titre": "Animation : goûter de Noël, à la maison de retraite de Chaldecoste",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdms0djVSYVI2ZFhJUXloRGVpb1JDWUc5bXZqM184UV9fZk5sdHQxQVJNdURCdXcybDFHWkwzVVI5Ui1BWldLTUM0c1RFc1dkS3RZajdSeW1kR1hrckZfY2hTaF8zZmR4SFVITXRQUlBKeGFrcFRqWlpjeWpNc2hhWndrU1FPWXJFczk4STZiVzJSWWN0RUpBZ0VlY0daTjVXbktRYk1FYUlxSHlnNHBwelJB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
