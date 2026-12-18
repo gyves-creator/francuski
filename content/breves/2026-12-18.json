@@ -28,5 +28,29 @@
       "Budget 2027 : impôts, retraites, santé… ce qui va changer pour vous dès le 1er janvier",
       "Impôts : ce qui va changer pour les particuliers en 2027"
     ]
+  },
+  {
+    "titre": "Budget 2027 : le Haut Conseil des finances publiques alerte sur le déficit",
+    "texte": "Le ministre des Finances s’appuie sur le Haut Conseil des finances publiques pour soutenir les prévisions du budget 2027. Le conseil estime que l’objectif de déficit à 5 % reste atteignable mais signale des risques et une crédibilité mitigée, notamment en raison d’aléas baissiers.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-18T12:14:53+00:00",
+    "titres_sources": [
+      "Budget 2027 : Lecornu s’appuie sur le Haut Conseil des finances publiques pour défendre ses prévisions",
+      "Budget 2027 : la cible de déficit à 5% est atteignable mais elle soulève «des risques», prévient le Haut Conseil des finances publiques",
+      "Budget 2027 : l’avis en demi-teinte du Haut Conseil des finances publiques sur la crédibilité de la copie du gouvernement",
+      "Budget 2027 : des aléas avant tout baissiers autour de la cible de déficit, pointe le Haut conseil des finances publiques"
+    ]
+  },
+  {
+    "titre": "Vente de SFR : les syndicats valident deux accords salariés",
+    "texte": "Les syndicats ont approuvé, après de longues négociations, deux accords portant sur l’avenir des salariés de SFR dans le cadre de sa cession. Ces accords prévoient des indemnités pouvant atteindre 40 mois de salaire et des primes allant jusqu’à 10 000 €.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-18T12:14:53+00:00",
+    "titres_sources": [
+      "Vente de SFR : les syndicats valident deux accords sur l’avenir des salariés, permettant le rachat de l'opérateur",
+      "Des indemnités jusqu'à 40 mois de salaire, des primes jusqu'à 10.000 euros: les syndicats de SFR valident deux accords sur l'avenir des salariés dans le cadre de la vente de l'opérateur",
+      "Vente de SFR : après de longues négociations, les syndicats valident des accords sur l'avenir des salariés",
+      "Vente de SFR : après de longues négociations, les syndicats valident des accords sur l'avenir des salariés (sources syndicales)"
+    ]
   }
 ]
