@@ -1,0 +1,39 @@
+{
+  "slug": "l-ipres-etend-sa-couverture-sociale-aux-independants-au-senegal",
+  "titre": "L'IPRES étend sa couverture sociale aux indépendants au Sénégal",
+  "chapeau": "L'institution de prévoyance du Sénégal élargit son champ d'action en incluant les travailleurs indépendants dans son dispositif. Cette réforme vise à sécuriser la situation sociale de cette catégorie de salariés non salariés.",
+  "corps": "### Une extension de la protection\nJusqu'ici, le système de prévoyance sénégalais, géré par l'IPRES (Institution de Prévoyance et de Sécurité Sociale), était principalement structuré autour des salariés du secteur formel. Les nouvelles orientations annoncées marquent un tournant en intégrant explicitement les travailleurs indépendants. Ces derniers, qui exercent souvent dans des secteurs variés allant du commerce à l'artisanat, se trouvaient auparavant en marge des filets de sécurité collective traditionnels. L'objectif affiché est de réduire les inégalités de traitement entre les différents statuts d'activité économique et d'offrir une couverture plus homogène à l'ensemble de la population active.\n\n### Les enjeux pour les indépendants\nPour les travailleurs non salariés, cette intégration signifie l'accès à des prestations de sécurité sociale qu'ils ne pouvaient pas toujours obtenir de manière centralisée. Cela concerne notamment la prise en charge des risques liés à la maladie, la maternité ou les accidents. En s'inscrivant dans ce cadre institutionnel, les indépendants bénéficient d'une mutualisation des risques qui renforce leur résilience face aux aléas de la vie professionnelle et personnelle. Cette mesure s'inscrit dans une dynamique plus large de modernisation du système de protection sociale dans la sous-région, où la part des travailleurs indépendants est significative dans le tissu économique.\n\n### Un dispositif à suivre\nLes modalités pratiques d'application, telles que les conditions d'affiliation, les taux de cotisation spécifiques ou le calendrier de mise en œuvre détaillé, restent des points clés à surveiller. L'élargissement de la base de cotisants aura également un impact sur l'équilibre financier de l'institution, qui devra gérer un flux de ressources et de dépenses plus diversifié. Pour les professionnels concernés, il s'agira de s'informer auprès des organismes officiels pour comprendre les droits et obligations liés à cette nouvelle affiliation, garantissant ainsi une transition fluide vers ce nouveau régime de protection.",
+  "mots_cles": [
+    "IPRES",
+    "travailleurs indépendants",
+    "Sénégal",
+    "sécurité sociale",
+    "prévoyance"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-20T15:13:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Iran_-_Artisan_dans_son_atelier%2C_photo_Khomeiny_au_mur_-_artisan_in_his_workshop%2C_photo_wall_Khomeini_%289258499445%29.jpg/1280px-Iran_-_Artisan_dans_son_atelier%2C_photo_Khomeiny_au_mur_-_artisan_in_his_workshop%2C_photo_wall_Khomeini_%289258499445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jeanne Menj",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Artisan_dans_son_atelier,_photo_Khomeiny_au_mur_-_artisan_in_his_workshop,_photo_wall_Khomeini_(9258499445).jpg",
+    "legende": "Iran - Artisan dans son atelier, photo Khomeiny au mur - artisan in his workshop, photo wall Khomeini Environs d'Ispahan - near Isfahan",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Iran - Artisan dans son atelier, photo Khomeiny au mur - artisan in his workshop, photo wall Khomeini (9258499445).jpg"
+  },
+  "sources": [
+    {
+      "media": "Netcomsn",
+      "titre": "🇸🇳 L’IPRES étend sa couverture sociale aux travailleurs indépendants du Sénégal",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3lvdFNlWDVMWWlPT082cHNUeVBHZTVtZTNqc3dabmVWVmhMNFF4UUNKbUc5M2VDQVNnbHNUbmp0YVVKRDIxUDA1SGZaT0NUekNQV3kwdEhuYTNBWXRzbTJwWTJ6ang2cUZ6cHFpZVBrRG9COGZ2dU40NlhfeDZEVnlfeWhmYWtFRzY1RDZrUGZFSjdtMWI2N1Jn?oc=5"
+    },
+    {
+      "media": "Seneweb",
+      "titre": "Couverture sociale : L’IPRES étend ses services aux travailleurs indépendants du Sénégal",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbnBzNjkzTHo0YldPN045TGtIM0I1ekRzZkNGUElmdXE4dXUwSHN1eXdhR1VzRHV5OG5mSmMzU2tMd1dlZUN5Uk5RalJrWWV0bjkyUkoxQlVkVkU5RFlyM1V3WGtxSm9tSzlZWlBTM1BaRzRBSFl4LXlGUTBteVFPUTZNSGRteUtudUFYQmYyR2hfWDFrRjE3TkRyX0hBeHZaQW5UM05qY0RXeDBuYTRoQW5NR0lNWkJXMjdaT0ZmcEJTcUZoYTI1UXBxN0JWdEg1MVNaSzBNdE95Zw?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b",
+  "importance": 2
+}

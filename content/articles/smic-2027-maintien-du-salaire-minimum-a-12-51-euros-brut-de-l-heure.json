@@ -1,0 +1,44 @@
+{
+  "slug": "smic-2027-maintien-du-salaire-minimum-a-12-51-euros-brut-de-l-heure",
+  "titre": "SMIC 2027 : maintien du salaire minimum à 12,51 euros brut de l'heure",
+  "chapeau": "Le salaire minimum interprofessionnel de croissance (SMIC) ne sera pas revalorisé au 1er janvier 2027, sauf à Mayotte. Il reste fixé à 12,51 euros brut de l'heure et 1 897,35 euros brut mensuels.",
+  "corps": "## Pas de hausse générale en métropole\n\nContrairement aux habitudes qui prévalent généralement lors du passage à une nouvelle année, le SMIC ne connaîtra pas d'augmentation nationale au 1er janvier 2027. Les salariés concernés par ce salaire minimum en métropole verront donc leur rémunération brute rester stable par rapport au niveau actuel. Ce maintien s'explique par le fait que les conditions légales ou économiques déclenchant une revalorisation automatique n'ont pas été réunies avant cette date butoir.\n\n## Une exception notable à Mayotte\n\nL'archipel de Mayotte fait figure d'exception dans cette dynamique. Contrairement au reste du territoire, le SMIC local sera en effet revalorisé de 3,3 % à compter du 1er janvier 2027. Cette différence de traitement s'inscrit dans la spécificité économique et sociale de ce département d'outre-mer, où les barèmes salariaux suivent souvent une trajectoire distincte de celle de la métropole.\n\n## Quel impact sur le budget des ménages ?\n\nPour les millions de travailleurs français rémunérés au SMIC, l'absence de hausse signifie que le pouvoir d'achat lié à cette base salariale ne progressera pas mécaniquement en début d'année. Le montant horaire brut de 12,51 euros et le montant mensuel brut de 1 897,35 euros demeurent donc les références officielles pour 2027. Les salariés peuvent vérifier leurs fiches de paie pour s'assurer que ces montants sont bien appliqués.\n\n## Un mécanisme de révision à surveiller\n\nLe SMIC est un salaire plancher qui évolue en fonction de plusieurs critères, notamment l'inflation et la progression du pouvoir d'achat. Bien qu'aucune modification ne soit prévue pour janvier 2027, le gouvernement et les partenaires sociaux restent attentifs à l'évolution des indices économiques. Une nouvelle revalorisation pourrait intervenir à un autre moment de l'année si les seuils de déclenchement sont atteints, mais aucune date ni montant n'a été annoncé à ce stade pour une éventuelle révision ultérieure.",
+  "mots_cles": [
+    "SMIC",
+    "salaire minimum",
+    "revalorisation",
+    "Mayotte",
+    "pouvoir d'achat"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-20T15:13:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Euro_banknote_shreds.jpg/1280px-Euro_banknote_shreds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "SchmiAlf",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_banknote_shreds.jpg",
+    "legende": "The shreds were produced by the cross-cut shredder of a banknote processing system BPS M7 from Giesecke+Devrient when destroying euro banknotes (series ES2) of different denominations. The shredder cu",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro banknote shreds.jpg"
+  },
+  "sources": [
+    {
+      "media": "MCE TV",
+      "titre": "Le SMIC n’augmentera pas au 1er janvier 2027, sauf à Mayotte (+3,3 %)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOemF0WXhlOW9Ka0E5TndTR1oycVJRb0F1ejhXUTNiMHV5R3RsMmtwc3dJeVJ0d19lVGZ0c3ItQzExWW5UQmk2eE1tM2NHV3R4TkZaelBuZkFYOWFqWUQ5MzJnMV9qbjh3R2VHNEZvVUotXzBfLVl3MGVrTjNGUDRxZ0cxa2d3aE91eHc?oc=5"
+    },
+    {
+      "media": "La Voix du Nord",
+      "titre": "SMIC : il augmente normalement tous les 1er janvier, voici pourquoi ça ne sera pas le cas en 2027",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYkk0YVlmS3paazNpV3E1c0sxV254c2k3Nl85RnoxQ0dtODBaRVRWQVlmdGJIQW50SXJjLTc2NWowWjd5cmk4N1p2N2txYkF4cXRmNFVVbHNGNmtDT1Fob0M4cHE3TzZ3akFTaUxpQ0k5X0Izdld6bXRmZVZZc0dVZE1xaHpzdzFqZl85SjVvempOT2JHckRjWHJfa3FDdmpiYV83T2M0azB6RENxb2t2M1J2Y2FkYzNKZ3N4RGFmcE1QU01PYnZHUWQwZ0hzZkE?oc=5"
+    },
+    {
+      "media": "Bulletin des Communes",
+      "titre": "Smic janvier 2027 : pas de nouvelle hausse, il reste à 12,51 € brut de l’heure",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaThwQzlLUFVKMkpmRUZiNkVFR2g0dkh0b3FaeEFua0lUUjYtODctU3hHV0JpWGZFbmk4VEc0RFFSVEc4VUI2ZHVOdjlCSlkzbFNiOFIzZzc3d0pvZGgw?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b",
+  "importance": 3
+}
