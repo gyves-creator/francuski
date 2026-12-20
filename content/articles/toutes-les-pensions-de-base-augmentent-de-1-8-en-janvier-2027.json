@@ -1,0 +1,39 @@
+{
+  "slug": "toutes-les-pensions-de-base-augmentent-de-1-8-en-janvier-2027",
+  "titre": "Toutes les pensions de base augmentent de 1,8 % en janvier 2027",
+  "chapeau": "À compter du 1er janvier 2027, les pensions de base seront revalorisées de 1,8 %. Cette hausse concerne l’ensemble des retraités du régime général et les futurs bénéficiaires.",
+  "corps": "## Une revalorisation de 1,8 % appliquée dès janvier 2027\n\nLes autorités ont confirmé que, dès le premier jour de l’année prochaine, toutes les pensions de base du régime général seront majorées de 1,8 %. Cette décision s’inscrit dans le cadre de l’ajustement annuel des pensions, destiné à compenser l’inflation et à maintenir le pouvoir d’achat des retraités. Aucun autre taux ou plafond n’a été indiqué dans les informations communiquées.\n\n## Qui est concerné et comment vérifier son droit\n\nLa mesure touche les personnes déjà à la retraite percevant une pension de base ainsi que les futurs bénéficiaires dont le droit à la retraite sera ouvert à compter de la même date. Pour connaître le montant exact de la nouvelle pension, chaque allocataire peut consulter son relevé de carrière sur le site officiel du service public ou se connecter à son espace personnel sur le site de la Caisse nationale d’assurance vieillesse (CNAV). En cas de doute, il est possible de contacter le centre d’appel de la CNAV ou de se rendre dans une agence locale.\n\n## Impact sur le budget des ménages\n\nCette revalorisation, bien que modeste, représente une hausse directe du revenu mensuel des retraités. Elle peut contribuer à alléger les dépenses courantes, notamment les frais de santé, d’alimentation ou de logement. Les ménages disposant d’un revenu de retraite unique ou partagé doivent toutefois prendre en compte l’ensemble de leurs charges pour évaluer l’effet réel sur leur budget. Les informations détaillées sur les modalités de versement et les éventuelles démarches administratives sont disponibles sur le portail officiel des retraites.\n\n## Perspectives et suivi de la mesure\n\nLa revalorisation de 1,8 % est effective à la date indiquée et ne dépend pas d’une procédure législative supplémentaire. Les observateurs économiques suivront l’évolution de l’inflation pour déterminer si d’autres ajustements seront nécessaires au cours de l’année. Les retraités sont invités à rester informés via les canaux officiels afin de connaître d’éventuelles nouvelles annonces relatives aux pensions.",
+  "mots_cles": [
+    "pension",
+    "retraite",
+    "augmentation",
+    "2027",
+    "CNAV"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-20T06:13:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Crim%C3%A9e_-_Ligne_7_-_2025_-_Acc%C3%A8s_n%C2%B02_de_nuit.jpg/1280px-Crim%C3%A9e_-_Ligne_7_-_2025_-_Acc%C3%A8s_n%C2%B02_de_nuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Métroën",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Crim%C3%A9e_-_Ligne_7_-_2025_-_Acc%C3%A8s_n%C2%B02_de_nuit.jpg",
+    "legende": "Vue nocturne de l'accès n°2 (Caisse nationale d'assurance vieillesse) de la station Crimée, sur la ligne 7 du métro de Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Crimée - Ligne 7 - 2025 - Accès n°2 de nuit.jpg"
+  },
+  "sources": [
+    {
+      "media": "MCE TV",
+      "titre": "Toutes les pensions de base grimpent de 1,8 % dès janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1IzZE1rS3hUWV9ZRFV0djdQX2pLRVdOdHFJTmVfQ0xrbjJkb2NGZG0wcXRoQlhSb2ZsOTJnLWkzNE5XTkZZcnRwdXltcmo2cEtqWnBuTjdoM3p0RGozU3ZCZG9ReU9ZaVlYMFlUTVU1QXh3Uko5SUM0NmNvRVVhUWFzbjUzWjZBVVE?oc=5"
+    },
+    {
+      "media": "Capital.fr",
+      "titre": "C'est officiel : toutes les pensions de base augmentent de 1,8 % en janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFQ1d281MnowVHRiTkhDQlV1dTN4QzYwMkpud2h1a2NpX0MxNlFBNEZWUk44cWtVUFFCa0xkbnVSaks3aFVkVGRGZWZBMXVZdXYxUmRzSTFPVWhXWXdrc2JrYWl6cWM2dXowbXcybGdaOHpsWDd5WDhEMDBEQlVUSExzWjdpXzZpMXJYN1oxSkl3SWtBM09VTVB2WHp2b0Ixd2ZwVkZkcGNrYVVhMjlwdlFkOGt5amZvT3ZuLWdB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

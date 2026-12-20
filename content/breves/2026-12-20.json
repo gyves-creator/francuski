@@ -25,5 +25,23 @@
     "titres_sources": [
       "Budget 2027 : les swaps en stablecoins restent hors impôt"
     ]
+  },
+  {
+    "titre": "Fermeture définitive du garage BestDrive au Parcq",
+    "texte": "Le garage BestDrive, situé au Parcq, envisagerait une fermeture définitive, mettant en danger l’emploi de ses salariés. Cette situation pourrait entraîner des licenciements et affecter l’activité économique locale.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-20T06:13:40+00:00",
+    "titres_sources": [
+      "Le Parcq : Coup dur pour les salariés, qui savaient leur garage en danger - BestDrive va fermer définitivement"
+    ]
+  },
+  {
+    "titre": "Privation d'électricité d'un locataire après tempête : obligations du bailleur",
+    "texte": "Après une tempête, un locataire se retrouverait privé d'électricité pendant plusieurs jours. Le bailleur serait tenu d’assurer la remise en service du réseau et pourrait être amené à indemniser le locataire pour le préjudice subi.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-20T06:13:40+00:00",
+    "titres_sources": [
+      "Coupure électrique après la tempête : locataire privé de courant plusieurs jours, que doit le bailleur et qui indemnise"
+    ]
   }
 ]
