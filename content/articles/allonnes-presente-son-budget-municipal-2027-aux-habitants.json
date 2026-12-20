@@ -1,0 +1,33 @@
+{
+  "slug": "allonnes-presente-son-budget-municipal-2027-aux-habitants",
+  "titre": "Allonnes présente son budget municipal 2027 aux habitants",
+  "chapeau": "Le conseil municipal d’Allonnes a exposé le projet de budget pour l’exercice 2027 lors d’une réunion publique. Les résidents ont pu découvrir les grandes orientations financières de la commune pour l’année à venir.",
+  "corps": "## Une séance d’information ouverte aux citoyens\nLors d’une assemblée tenue au sein de la mairie, les élus d’Allonnes ont présenté le budget prévisionnel pour 2027. Cette présentation, ouverte à tous les habitants, a permis de détailler les principales dépenses prévues, ainsi que les sources de financement envisagées. Le dispositif de consultation publique, habituel dans les communes, vise à assurer la transparence des choix budgétaires et à recueillir les remarques des administrés.\n\n## Principales priorités du budget 2027\nMême si les montants exacts n’ont pas été communiqués dans le compte‑rendu, le programme budgétaire s’articule autour de plusieurs axes classiques pour une collectivité de taille similaire. Il comprend le maintien et le développement des services de proximité (écoles, crèches, équipements sportifs), la rénovation du parc immobilier communal, ainsi que le financement de projets d’aménagement urbain. La politique fiscale locale, notamment les taxes d’habitation et foncières, est également abordée, avec l’objectif de garantir l’équilibre financier tout en limitant la pression sur les ménages.\n\n## Comment vérifier l’impact sur son foyer ?\nLes habitants souhaitant connaître l’incidence du budget 2027 sur leur situation peuvent consulter les documents officiels mis à disposition sur le site de la commune ou se rendre à la mairie. Les informations détaillées, telles que le taux de la taxe d’habitation ou le montant des contributions foncières, sont généralement publiées sur le portail officiel du service public (service‑public.fr) ou sur le site des impôts (impots.gouv.fr) dès que le budget est adopté par le conseil municipal.\n\n## Suivi et adoption du budget\nAprès cette séance d’information, le projet de budget 2027 devra être débattu et voté en séance du conseil municipal. Une fois adopté, il entrera en vigueur à compter du 1ᵉʳ janvier 2027. Jusqu’à cette date, les habitants restent invités à formuler leurs observations, qui pourront être prises en compte lors des délibérations finales.",
+  "mots_cles": [
+    "budget municipal",
+    "Allonnes",
+    "impôts locaux",
+    "dépenses publiques"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-20T05:13:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Allonnes_%28Sarthe%29_pont_Arc_en_ciel.JPG/1280px-Allonnes_%28Sarthe%29_pont_Arc_en_ciel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Stephvvv",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Allonnes_(Sarthe)_pont_Arc_en_ciel.JPG",
+    "legende": "pont entrée de ville",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Allonnes (Sarthe) pont Arc en ciel.JPG"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "Allonnes. Le budget 2027 présenté aux habitants",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM0h2SFRJUFNnVjdsNm9ITjUtUUFyWEFVbnp0SjVoV1d0cmlTbUhoS2JBUFpXTG9VcGlQcW8zcWp2cG5oTHpXXzlQY21iemROUDlZNElocDE2eTVfNE9HRzF5dG1TWk9rNmdhWDJpMW40ZTY0Uk1SOUt0Zjczc1liZm9uN0x6YTU0U015WHB1Q0VYbFJLX2lTeEExTEZNQUlrLW5PUV8zOFE3YlFfejVIdXNCS194V3NDN09vYXJfSXVvLTVQbEQxa3NsWVJ5UFlFaXRUSk9jYmc0NEE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

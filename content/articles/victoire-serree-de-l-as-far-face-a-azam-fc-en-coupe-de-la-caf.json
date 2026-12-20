@@ -1,0 +1,44 @@
+{
+  "slug": "victoire-serree-de-l-as-far-face-a-azam-fc-en-coupe-de-la-caf",
+  "titre": "Victoire serrée de l'AS FAR face à Azam FC en Coupe de la CAF",
+  "chapeau": "L'AS FAR Rabat a remporté une victoire de justesse contre Azam FC lors du dernier tour de la Coupe de la CAF. Le match, décisif à la fin, a permis au club marocain de se qualifier pour l'étape suivante.",
+  "corps": "## Un affrontement au suspense jusqu'aux dernières secondes\nLe duel opposant l'AS FAR Rabat à Azam FC s'est soldé par une victoire de l'équipe marocaine, obtenue dans les toutes dernières secondes du jeu. Les deux formations ont présenté leurs compositions officielles avant le coup d'envoi, témoignant d'une préparation minutieuse des deux camps. Le déroulement du match a été marqué par une alternance de phases d'attaque, avec une mi-temps où les deux équipes se sont retrouvées à égalité, avant que l'AS FAR ne prenne l'avantage dans les ultimes instants.\n\n## Implications sportives et financières du succès\nCette qualification ouvre la porte à la prochaine phase de la compétition continentale, offrant à l'AS FAR l'opportunité de poursuivre sa campagne au sein du tournoi. Au-delà de l'aspect sportif, la progression dans la Coupe de la CAF peut générer des revenus supplémentaires liés aux droits télévisés, aux primes de participation et à la billetterie, comme le prévoit le règlement de la Confédération africaine de football. Les clubs souhaitant connaître le détail de ces versements peuvent consulter les documents officiels disponibles sur le site de la CAF ou s'adresser aux services financiers de leur fédération nationale.\n\n## Ce que les supporters et les clubs doivent surveiller\nLes supporters de l'AS FAR, ainsi que les observateurs du football africain, sont invités à suivre les annonces officielles concernant les dates et les lieux des prochains matchs, ainsi que les éventuelles exigences administratives liées aux déplacements. Les clubs participants peuvent vérifier leurs obligations en matière de licences, de contrôles antidopage et de conformité aux normes de sécurité en consultant les plateformes du ministère des Sports ou du Comité national olympique. Pour toute question relative aux aspects financiers de la compétition, les équipes peuvent se référer aux services dédiés du ministère de l'Économie ou aux publications de la CAF.",
+  "mots_cles": [
+    "AS FAR",
+    "Azam FC",
+    "Coupe de la CAF",
+    "qualification",
+    "football"
+  ],
+  "rubrique": "aides-social",
+  "publie_le": "2026-12-20T05:13:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Leuchtturm_in_Westerheversand_crop.jpg/1280px-Leuchtturm_in_Westerheversand_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marco Leiter",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leuchtturm_in_Westerheversand_crop.jpg",
+    "legende": "Aerial photograph of Westerheversand Lighthouse .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Leuchtturm in Westerheversand crop.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le7tv",
+      "titre": "COUPE DE LA CAF : L’AS FAR ARRACHE UNE PRÉCIEUSE VICTOIRE FACE À AZAM FC DANS LES DERNIÈRES SECONDES",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbElOcnhxdFowUzZlTmhibE04OXg0MkNDekRhemUzSXV1VkRVMHFhX1cxek9FcWZmU2oxRGFfcW5HOVlIakV4UGx1NVFZdndUTmJ2RHpSRnlLeFBGZ0d2anBCV3RIc2UwT05ocV9SeHNkbWxuZV9HWGJOeUVMeHpvdXVOWS1kRTlKTWRTQ0hBWUlfNXgzSURNc3JxZG9kbWtsYzhUck04S1lTeHN5XzVzeW5nMG5ocFQ1Qldad3hKclVqbG04VWpuaA?oc=5"
+    },
+    {
+      "media": "Africa Top Sports",
+      "titre": "Coupe CAF : l’AS FAR Rabat arrache la victoire face à Azam FC au bout du suspense",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ByQUtDYThKSjJvZVpSUGx5WDlvdjZIYlh6aFlEX21yaEV2YVE4Nk1KLTR6M0cxMVBLTV9oLUNpS1JwSjhBS3FTTnZoclp1Vm5LTFZhb0ZXbkV0Q2g2MGNsRWVKbDJiMGhKV0NMZGJ6S0pSa2d5dFFRRmhpaHVJQ3Q3Y3E1MTEyQnh0QVNQVTd0OUsxMlVpRXd2SEEtdUpGUWNwM0t5TzVldmVqVmtrbg?oc=5"
+    },
+    {
+      "media": "Hespress Français - Actualités du Maroc",
+      "titre": "Coupe de la CAF : l'AS FAR bat Azam au bout du fil - Hespress Français",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3VKT0hLRzVsd2U5bE9fMFBVU2JQZ0ZKcVZFS1V2UmVSM216dng4V1czZ2JqY0otOUZ2R3JrZDFyYVBTT2wtZ3Y2UHZtR09vRk1DU3ZCTE82LWZSeWZTNWJjRi1JaWNSOVJaSEVsM3VZMUJtWERNU0FDaTI3aURWX0JjaHVTSDN6LXBr?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
