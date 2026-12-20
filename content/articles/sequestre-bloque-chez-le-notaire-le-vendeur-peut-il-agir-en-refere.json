@@ -1,0 +1,34 @@
+{
+  "slug": "sequestre-bloque-chez-le-notaire-le-vendeur-peut-il-agir-en-refere",
+  "titre": "Séquestre bloqué chez le notaire : le vendeur peut-il agir en référé",
+  "chapeau": "Lorsqu'un compromis de vente n'est pas signé, la somme déposée en séquestre chez le notaire peut rester bloquée. Une question se pose sur la capacité du vendeur à obtenir le paiement de son bien par une procédure en référé.",
+  "corps": "Le mécanisme du séquestre notarial est une étape courante dans la réalisation d'une transaction immobilière. Il consiste à confier une somme d'argent, souvent les fonds propres de l'acquéreur ou une partie du prix, à un tiers impartial, ici le notaire, jusqu'à la signature de l'acte authentique. Cette sécurité vise à protéger les deux parties en attendant la levée des éventuelles conditions suspensives.\n\n## Une procédure d'urgence limitée\n\nDans le scénario décrit, le compromis de vente n'a pas été signé. Cette absence de contrat définitif crée une incertitude juridique quant à l'obligation de payer le prix. Le vendeur, qui attend la contrepartie de sa cession, souhaite savoir s'il peut recourir à une procédure en référé. Cette voie juridique permet d'obtenir une décision rapide du juge, souvent sous quelques jours, pour trancher un litige urgent où le droit n'est pas sérieusement contestable.\n\nToutefois, les dépêches indiquent que la situation est complexe en l'absence de compromis signé. Le juge des référés doit vérifier l'existence d'un droit certain. Sans compromis, la preuve de l'accord sur le prix et sur la transaction peut être plus difficile à établir, ce qui pourrait freiner la demande de paiement immédiat. Le séquestre, en attendant, reste gelé chez le notaire, qui ne peut pas libérer les fonds sans instruction claire des parties ou une décision de justice.\n\n## Les enjeux pour les parties\n\nCette situation met en lumière les risques liés à l'absence de documentation écrite formelle avant le dépôt de fonds. Pour le vendeur, le risque est de voir son capital immobilisé sans perspective de recouvrement rapide. Pour l'acquéreur, la somme déposée est théoriquement protégée, mais sa récupération dépendra également de l'issue du litige.\n\nLes experts juridiques rappellent que le recours au juge est la solution de dernier recours lorsqu'un accord amiable ne peut être trouvé. Les parties sont encouragées à consulter leur conseil pour évaluer les chances de succès d'une telle action, en tenant compte des délais et des frais de procédure associés. La transparence dans les échanges et la rigueur dans la rédaction des accords préalables restent les meilleures protections contre ce type de blocage financier.",
+  "mots_cles": [
+    "séquestre",
+    "notaire",
+    "compromis de vente",
+    "référé",
+    "immobilier"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-20T16:13:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Paris_-_Immeubles_Agar.jpg/1280px-Paris_-_Immeubles_Agar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Davitof",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Immeubles_Agar.jpg",
+    "legende": "Paris - Immeubles Agar, 21 rue Jean-de-La-Fontaine &amp; 6 rue Agar.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris - Immeubles Agar.jpg"
+  },
+  "sources": [
+    {
+      "media": "Reda KOHEN",
+      "titre": "Séquestre bloqué chez le notaire après un compromis non signé : le vendeur peut-il se faire payer en référé",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXAxUldmZlFySjQtWnVvX1ZtZnI1OHg5THlNVDc0Rmd3dEh4MHNXQjgtYzduWGxxbFpKMnJISW1mYmY3ZWFZc3R0Ui1CWGJ4TWR3RkVRcThfUmpOXzNGM1pDaE1sQ21Bb29vR2NlcV9rdXd0STY2VTZmcFBtZDhHbXYyS2ktUUlhVVNfbW1mY2liVzV3ZjBSZ0hxei1vcXhGRUd0OGk2RzA?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b",
+  "importance": 1
+}
