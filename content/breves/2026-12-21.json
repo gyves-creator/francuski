@@ -100,5 +100,26 @@
       "CAC 40 : La Bourse de Paris ouvre en légère hausse dans le sillage de Wall Street",
       "CAC 40: L'Europe ouvre prudemment après le rebond de Wall Street"
     ]
+  },
+  {
+    "titre": "Bilan du bâtiment : 20 000 emplois perdus en 2026",
+    "texte": "La Fédération française du bâtiment signale une perte de 20 000 emplois salariés et intérimaires en 2026, portant le total des suppressions depuis 2022 à près de 110 000 postes. Cette chute accentue les inquiétudes du secteur sur le marché du travail.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-21T09:13:38+00:00",
+    "titres_sources": [
+      "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+      "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+      "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026"
+    ]
+  },
+  {
+    "titre": "Adoption définitive du budget 2027",
+    "texte": "Le projet de loi de finances pour 2027 a été adopté définitivement, ouvrant la voie à la mise en œuvre des mesures prévues. Les collectivités et les services publics devront intégrer ces dispositions dans leurs propres budgets.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-21T09:13:38+00:00",
+    "titres_sources": [
+      "Le budget 2027 est adopté !",
+      "Budget 2027 définitivement adopté : les mesures à inscrire dans vos budgets"
+    ]
   }
 ]
