@@ -1,0 +1,44 @@
+{
+  "slug": "construction-20-000-postes-perdus-en-2026-110-000-depuis-2022",
+  "titre": "Construction : 20 000 postes perdus en 2026, 110 000 depuis 2022",
+  "chapeau": "La Fédération française du bâtiment signale une perte de 20 000 emplois, salariés et intérimaires, en 2026. Le même bilan indique une diminution cumulée d’environ 110 000 postes depuis 2022.",
+  "corps": "## Un recul marqué en 2026\nLa Fédération française du bâtiment (FFB) a indiqué que le secteur du bâtiment a perdu 20 000 postes, tant salariés qu’intérimaires, au cours de l’année 2026. Cette perte s’inscrit dans le contexte d’un marché du travail déjà sous tension, où les entreprises du BTP peinent à recruter et à maintenir leurs équipes.\n\n## Une tendance à la baisse depuis 2022\nLe même document consulté par les médias précise que le secteur a vu disparaître près de 110 000 postes depuis 2022. Cette évolution reflète une contraction progressive de l’activité du bâtiment sur plusieurs années, avec des conséquences sur le nombre d’emplois disponibles, tant en CDI qu’en contrat d’intérim.\n\n## Implications pour les salariés et les demandeurs d’emploi\nCette perte d’emplois peut affecter les travailleurs du BTP, notamment les intérimaires qui représentent une part importante de la main‑d’œuvre du secteur. Les personnes concernées peuvent vérifier leur situation auprès de Pôle emploi ou consulter les dispositifs d’accompagnement professionnel proposés par les missions locales et les OPCO du bâtiment. Les informations détaillées sont disponibles sur le site service-public.fr ou sur le portail du ministère du Travail.\n\n## Perspectives d’évolution\nLa FFB n’a pas indiqué de mesures spécifiques en réponse à ces chiffres, mais le constat soulève la question des stratégies de relance du secteur et du soutien aux salariés touchés. Les acteurs du bâtiment, les organisations professionnelles et les pouvoirs publics restent attentifs à l’évolution de l’emploi dans ce domaine.",
+  "mots_cles": [
+    "construction",
+    "emploi",
+    "perte d'emplois",
+    "intérim",
+    "FFB"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-21T11:14:04+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Office_and_workers_at_the_Scenic_camp%2C_January_20%2C_1928_%28PICKETT_630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lee Pickett",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Office_and_workers_at_the_Scenic_camp,_January_20,_1928_(PICKETT_630).jpg",
+    "legende": "Construction of the Cascade Tunnel for the Great Northern Railway Caption on image: Office and commisary force at Scenic camp. 1-20-28. A. Guthrie and Co. Pickett Index, Wn. 3763 Subjects (LCTGM): Off",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Office and workers at the Scenic camp, January 20, 1928 (PICKETT 630).jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo",
+      "titre": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaEdTd1pQaXNVN2FxSUZjTFAxRHdTWEhzRnRILTU5OTY0NmZRRjY1djhDeXo3QWtSdDBNRHpvUmZ6cDRJaE14NWlVTFRJVEZDdWRRYWRhYjdBOHA1aTVyZXRxRkZuSXpYQ05iSkZMSENTR3RSXzBWUElJSDVzX2h1M09GdlY5VGdMMXpnclY3X1hUNUZLV1JjOEhpTXJpdnY3SlM0OVJENEd2MnpmOFRLYnJWWldyS1NmTk9fR1pDM2VlbE1Hc2QxalRoVkw?oc=5"
+    },
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+      "url": "https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+      "url": "https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}

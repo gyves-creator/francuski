@@ -151,5 +151,25 @@
       "Comprendre l’impact de la directive européenne sur l’assurance-vie, le PEA et les comptes-titres",
       "Assurance-vie, PEA, compte-titres : les épargnants vont-ils enfin payer moins de frais grâce à une directive européenne"
     ]
+  },
+  {
+    "titre": "Accord signé pour le rachat de SFR, 8 000 emplois garantis",
+    "texte": "Le protocole de rachat de SFR a été conclu, prévoyant la préservation des postes pour 8 000 salariés. Les modalités financières et le calendrier restent détaillés dans le document d’accord.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-21T11:14:11+00:00",
+    "titres_sources": [
+      "Rachat de SFR : prix, salariés, calendrier… voici ce que prévoit l'accord",
+      "Rachat de SFR : l’accord est signé, 8 000 salariés obtiennent une garantie d’emploi"
+    ]
+  },
+  {
+    "titre": "Réforme 2027 du minimum vieillesse : bonnes et mauvaises nouvelles",
+    "texte": "La réforme du minimum vieillesse prévue pour 2027 apporte une hausse pour les retraités et leurs héritiers, mais réduit le montant pour certains bénéficiaires. Le dispositif ASPA sera ainsi ajusté à compter de 2027.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-21T11:14:11+00:00",
+    "titres_sources": [
+      "Retraite : une bonne et une mauvaise nouvelle pour les bénéficiaires du minimum vieillesse",
+      "Réforme 2027 du minimum vieillesse (ASPA) : bonne nouvelle pour les retraités et les héritiers"
+    ]
   }
 ]
