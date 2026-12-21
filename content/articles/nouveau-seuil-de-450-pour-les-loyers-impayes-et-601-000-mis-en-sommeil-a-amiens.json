@@ -1,0 +1,39 @@
+{
+  "slug": "nouveau-seuil-de-450-pour-les-loyers-impayes-et-601-000-mis-en-sommeil-a-amiens",
+  "titre": "Nouveau seuil de 450 € pour les loyers impayés et 601 000 € mis en sommeil à Amiens",
+  "chapeau": "À compter de janvier 2027, un seuil de 450 € sera appliqué aux loyers impayés. Par ailleurs, Amiens Métropole a décidé de suspendre 601 000 € de loyers impayés liés à l’Amiens SC.",
+  "corps": "## Un seuil de 450 € pour les loyers impayés\n\nÀ partir de janvier 2027, le dispositif national prévoit l’entrée en vigueur d’un nouveau seuil de 450 € pour les loyers impayés. Ce critère servira à distinguer les situations de retard de paiement qui pourront bénéficier de mesures spécifiques, notamment en matière de procédures de recouvrement ou d’accompagnement social. Les locataires dont le montant du loyer impayé reste en dessous de ce seuil ne seront plus soumis aux mêmes exigences de suivi, tandis que ceux dont le retard dépasse 450 € resteront concernés par les actions habituelles des bailleurs.\n\nLes usagers souhaitant vérifier leur situation peuvent consulter les informations disponibles sur le site du service public (service-public.fr) ou prendre contact avec le service logement de leur mairie. Les organismes de bail, qu’ils soient publics ou privés, sont également tenus d’informer les locataires des nouvelles règles applicables.\n\n## Amiens Métropole suspend 601 000 € de loyers impayés\n\nDans le même temps, la collectivité territoriale d’Amiens Métropole a annoncé la mise en sommeil de 601 000 € de loyers impayés concernant l’Amiens SC. Cette décision, prise en décembre 2026, vise à alléger la pression financière sur le club tout en préservant les intérêts des bailleurs. La mise en sommeil signifie que le paiement de ces sommes sera différé, sans remise en cause de l’obligation de règlement.\n\nLes parties concernées – le club, les propriétaires des locaux et les éventuels garants – sont invitées à suivre les démarches indiquées par la métropole pour formaliser cette suspension. Les locataires et bailleurs peuvent obtenir des précisions supplémentaires auprès de la direction du logement d’Amiens Métropole ou consulter les publications officielles de la collectivité.\n\n## Quels impacts pour les ménages et les bailleurs ?\n\nL’instauration du seuil de 450 € et la suspension de loyers impayés à Amiens illustrent deux réponses différentes à la problématique des retards de paiement. Le seuil national crée une uniformisation du traitement des cas de petite envergure, tandis que la mesure locale montre comment une collectivité peut intervenir pour soutenir un acteur économique en difficulté.\n\nPour les locataires, le nouveau seuil peut alléger les procédures en cas de difficultés ponctuelles, à condition que le montant restant dû ne dépasse pas la limite fixée. Les bailleurs, quant à eux, devront ajuster leurs pratiques de suivi et de relance en fonction de ce critère. En cas de doute, il est recommandé de se référer aux informations diffusées par les services publics compétents ou de solliciter un conseil juridique auprès d’un point d’accès au droit.\n\nEn résumé, le paysage du logement locatif se prépare à un ajustement majeur dès le début de 2027, tandis que des initiatives locales comme celle d’Amiens Métropole montrent la diversité des réponses possibles aux impayés.",
+  "mots_cles": [
+    "loyers impayés",
+    "seuil 450 euros",
+    "Amiens Métropole",
+    "logement",
+    "location"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-21T15:13:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Amiens_France_Hotel-de-Ville-01.jpg/1280px-Amiens_France_Hotel-de-Ville-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CEphoto, Uwe Aranas",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amiens_France_Hotel-de-Ville-01.jpg",
+    "legende": "Amiens, France: Hôtel de ville",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Amiens France Hotel-de-Ville-01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Courrier picard",
+      "titre": "Amiens Métropole met en sommeil 601 000 euros de loyers « impayés » de l’Amiens SC",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVy04RVRHRUtybkJNUmkyTk1tOGVqOWl5dDZKNlZKUVlHZ1J4Z0JqRnFHbTc4YWV2bEJFM1IyczFYQ1djQWpLX29Mdk12dWRXMFJwODJYaDBWMUpOODF5eFpIZWw3Z2VLVXdzRUFKdHdzLXRkLXJwTVZxTWdHcDlyUnFBQVJaMVMySlV1WDZGOFJhRkN0aHZueHFXdjJGRE81NWRBNEFLeUNNOG9oLUpRVEFfTVplUTZSQ2xVa3RDZ2dZTU9GV3k0TVRTVkdGZi1CWnc?oc=5"
+    },
+    {
+      "media": "Économie Matin",
+      "titre": "Loyers impayés : le nouveau seuil de 450 euros entre en vigueur en janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BSXYtbWphRFFIcWhxNzFhOXdjcWtEOU5OSGRTU0hUVnhJRktrdHE4enpMSlpKUmRnNDlsYWh1a1FTanRFVjJQSUFrSzE3bmhLd3ZwbUJCd01iXzFUeHlfNHJDaTRoSm8zVVhiZ0lmTjR2YmVFaTVj?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
