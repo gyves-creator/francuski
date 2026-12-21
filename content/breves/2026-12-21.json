@@ -25,5 +25,25 @@
     "titres_sources": [
       "Immobilier à Paris : Louane baisse de 100 000 euros le prix de son appartement à Montmartre"
     ]
+  },
+  {
+    "titre": "Cumul AAH‑ASS maintenu jusqu’en 2027 pour 8 000 bénéficiaires",
+    "texte": "Le cumul des allocations adultes handicapés (AAH) et d’aide sociale (ASS) restera possible jusqu’au 31 décembre 2027. Cette mesure concerne environ huit mille allocataires.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-21T06:13:45+00:00",
+    "titres_sources": [
+      "Bonne nouvelle pour 8000 bénéficiaires - le cumul des allocations AAH et ASS maintenu jusqu'à fin 2027",
+      "Handicap : le cumul des allocations AAH et ASS maintenu jusqu'à fin 2027"
+    ]
+  },
+  {
+    "titre": "Seuil de loyers impayés relevé à 450 € dès janvier 2027",
+    "texte": "Le plafond des loyers impayés passe à 450 euros à compter du 1 janvier 2027. Cette mesure s’applique aux locataires en situation de défaut de paiement.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-21T06:13:45+00:00",
+    "titres_sources": [
+      "Hausse du prix des assurances, malus écologique, prix du timbre, loyers impayés : qu’est-ce qui change à partir du 1er janvier ?",
+      "Loyers impayés : le nouveau seuil de 450 euros entre en vigueur en janvier 2027"
+    ]
   }
 ]
