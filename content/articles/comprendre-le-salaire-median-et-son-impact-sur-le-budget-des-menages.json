@@ -1,0 +1,34 @@
+{
+  "slug": "comprendre-le-salaire-median-et-son-impact-sur-le-budget-des-menages",
+  "titre": "Comprendre le salaire médian et son impact sur le budget des ménages",
+  "chapeau": "Le salaire médian est souvent utilisé comme repère pour évaluer le niveau de vie moyen. Cet indicateur permet aux salariés d’appréhender leur position dans la distribution des revenus.",
+  "corps": "## Qu’est‑ce que le salaire médian ?\nLe salaire médian représente le revenu qui partage la population active en deux parties égales : 50 % des salariés gagnent moins et 50 % gagnent davantage. Contrairement à la moyenne, il n’est pas influencé par les très hauts salaires qui peuvent faire grimper la moyenne sans refléter la réalité de la majorité.\n\n## Pourquoi le salaire médian est‑il un repère budgétaire ?\nConnaître le salaire médian aide à situer son propre revenu dans le contexte national. Si le revenu perçu se situe en dessous du médian, les dépenses courantes (logement, alimentation, transport) peuvent représenter une part plus importante du budget, ce qui rend la gestion financière plus contraignante. À l’inverse, un revenu supérieur au médian offre généralement davantage de marge de manœuvre pour l’épargne ou les projets à moyen terme.\n\n## Où trouver les données officielles ?\nLes chiffres du salaire médian sont publiés chaque année par l’Institut national de la statistique et des études économiques (INSEE) dans le cadre de l’enquête Emploi. Les résultats sont accessibles sur le site officiel d’INSEE, ainsi que via le service public dédié aux statistiques du travail. Les salariés peuvent également consulter les bulletins de la Direction de l’emploi, du travail et de la formation professionnelle (DETRF) pour des informations actualisées.\n\n## Comment vérifier sa situation ?\nPour savoir si son salaire se situe autour du médian, il suffit de comparer son revenu net mensuel à la valeur publiée. En cas de doute, les services de la Caisse des Dépôts ou les points d’information de la Direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) peuvent orienter les usagers vers les données les plus récentes. Il est également possible de consulter les simulateurs de revenu disponibles sur le site service-public.fr, qui permettent d’estimer le revenu net à partir du brut déclaré.\n\n## Implications pour la planification financière\nLorsque le salaire se situe en dessous du médian, il peut être judicieux de prioriser les dépenses essentielles (logement, santé, alimentation) et de rechercher des aides éventuelles (allocations logement, prime d’activité). À l’inverse, un revenu supérieur au médian ouvre la porte à des stratégies d’épargne plus diversifiées, comme la constitution d’un fonds d’urgence ou la préparation d’un projet de retraite. Dans les deux cas, disposer d’une vision claire du positionnement salarial constitue une première étape indispensable pour établir un budget réaliste et durable.",
+  "mots_cles": [
+    "salaire médian",
+    "budget",
+    "revenu",
+    "INSEE",
+    "statistiques salariales"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-21T05:13:53+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Workers_in_the_office_bunkhouse%2C_Mill_Creek%2C_ca_1928_%28PICKETT_995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lee Pickett",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Workers_in_the_office_bunkhouse,_Mill_Creek,_ca_1928_(PICKETT_995).jpg",
+    "legende": "Construction of the Cascade Tunnel for the Great Northern Railway. Caption on image: Office bunkhouse, Mill Creek. Pickett. Index, Wn. 4165 Subjects (LCTGM): Office workers--Washington (State)--Mill C",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Workers in the office bunkhouse, Mill Creek, ca 1928 (PICKETT 995).jpg"
+  },
+  "sources": [
+    {
+      "media": "Rugbyrama",
+      "titre": "\"Le salaire médian doit être assez élevé\" : c'est une bonne situation, pilier droit ?",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzVuaFZSUzcxb3ItZkhpWmpfeDdoTTE5N2xkMklzM0hMUGZkc282SmJ0OWo2Y2hQYVFQMHdYMVY2MEd1Wjl3YWZUTmluT3RDaEw5R3JJZTI1U1lLbkxJTE52TkYzZUk4Z2hrSV9ZcmdZZlA5U25ObTFFbVJZalcxV3N5VFI5bk4wQ3RhVmRTQk5UakpuQUpSX3dqUzZyMFdEVUVNTlRQVkxPQXBPOGk0RlEzcUJwOXJXVUYwaWlSYkdSRTFvdEo3QUxoQ2pDRTlUZEJybFhB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

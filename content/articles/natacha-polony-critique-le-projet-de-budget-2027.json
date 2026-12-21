@@ -1,0 +1,39 @@
+{
+  "slug": "natacha-polony-critique-le-projet-de-budget-2027",
+  "titre": "Natacha Polony critique le projet de budget 2027",
+  "chapeau": "La candidate à l’élection présidentielle, Natacha Polony, a déclaré que le budget prévu pour 2027 « n’est pas bon ». Cette prise de position intervient alors que le texte budgétaire est en cours d’élaboration au Parlement.",
+  "corps": "## Une remarque politique sur le budget en cours\nNatacha Polony, qui se présente à la prochaine élection présidentielle, a exprimé son désaccord avec le projet de loi de finances pour 2027, le qualifiant de « pas bon ». Sans détailler les points précis qui la préoccupent, la candidate indique simplement que le texte ne répond pas à ses attentes. Cette prise de parole s’inscrit dans le débat parlementaire qui précède la validation finale du budget.\n\n## Le processus d’élaboration du budget 2027\nLe projet de loi de finances est d’abord préparé par le ministère de l’Économie et des Finances, puis transmis au Conseil des ministres avant d’être présenté à l’Assemblée nationale. À ce stade, les députés examinent le texte, proposent des amendements et débattent de chaque grande ligne de dépenses et de recettes. Le Sénat poursuit ensuite l’examen avant que les deux chambres ne s’accordent sur une version définitive. Le texte final doit être adopté avant le 31 décembre de l’année précédente pour être applicable à l’exercice suivant.\n\n## Réactions attendues des différents acteurs\nDans le cadre de la procédure parlementaire, les positions des partis politiques, des syndicats et des organisations patronales sont généralement exprimées lors des débats en commission ou en séance plénière. La critique de Polony rejoint ainsi d’autres voix qui peuvent soutenir ou contester les mesures fiscales, les plafonds de dépenses ou les priorités d’investissement. Les réponses officielles du gouvernement ou des groupes d’opposition n’ont pas encore été communiquées, ce qui laisse le débat ouvert.\n\n## Comment vérifier l’avancement du texte\nLes citoyens souhaitant suivre l’évolution du budget 2027 peuvent consulter le site officiel du ministère de l’Économie et des Finances, ainsi que la plateforme légifrance.gouv.fr où sont publiés les projets de loi, les amendements déposés et les comptes rendus des séances parlementaires. Les informations relatives aux échéances, aux points clés du texte et aux éventuels ajustements sont régulièrement mises à jour, permettant à chacun de se tenir informé des décisions qui impacterent le budget familial et les recettes publiques.",
+  "mots_cles": [
+    "budget 2027",
+    "Natacha Polony",
+    "critique fiscale",
+    "processus parlementaire",
+    "loi de finances"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-21T05:13:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Centre_Finances_Publiques_Livry_Gargan_3.jpg/1280px-Centre_Finances_Publiques_Livry_Gargan_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_Finances_Publiques_Livry_Gargan_3.jpg",
+    "legende": "Centre des finances publiques de Livry-Gargan.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre Finances Publiques Livry Gargan 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Orange Actualités",
+      "titre": "Budget 2027: pour Natacha Polony, candidate à l'élection présidentielle, \"il n'est pas bon\"",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNkxZWlctZndlTVJEcXdaZy03YmQyVWdpRFdWZDFITTJNcDFzNFNpX3hDU3h4eEtrOWJsSm5uOXl3X2FHZGNYYjV5N3BTeF9jNjhzcjJMZk5rQ3lTU2dLZmM5UEtmVGQ3RlJzQk5JSktjQUI4ZVJhN2pueHBuajh3SnBrOUxld3FHbzFIcFkzdmRhc0I0YnB2UFh4V0ZmTUxoT3lTWUE3QUtDYkZaZ19BMmJYak9GTkdMNXYzbThWbEEtOUxPRy1PeUR6T1lvbko3UzBZY3I1NjJIZVU?oc=5"
+    },
+    {
+      "media": "BFM",
+      "titre": "Budget 2027: pour Natacha Polony, candidate à l'élection présidentielle, \"il n'est pas bon\"",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOM0NNNU9UdmNJMUJjeGJSTXYyVHZ0N2RWcjRGdVZaVm5GSVJnbW9BSXJ4bDgzX09JSkcxMlM3MHdxaldjVERiaTg1aFdPVm96dXY3YjVNQ1pSNEhQaldya0RJdjRoNnc5SFc0R2FkZVNCS3BHNnRrM0NhRkNpU1BJTGhWQWVvSm4yM2lBOTNBRUtwZ3I5cXBCazJreUhYYTNwckxrSGdiNjJNRk1pQ01sbHJGd3E4aVFCdFQ1dHlVUENRYl9uVV9sQm5DNE01RGU0NGFDeWJ5OUk2WmZKbG8tSzRTU0xJempQcXBEOGlZbjhuUWNNZ2R4dEhwamMyQWs?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
