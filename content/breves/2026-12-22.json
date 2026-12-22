@@ -122,5 +122,25 @@
     "titres_sources": [
       "Le gouvernement demande aux distributeurs de poursuivre la baisse des prix à la pompe \"jusqu'à fin février\""
     ]
+  },
+  {
+    "titre": "Vol de 1 700 L de carburant dans le Hérault, suspect arrêté",
+    "texte": "Environ 1 700 litres de gazole auraient été volés dans des dépôts du Hérault. La police aurait arrêté un suspect grâce à la vidéosurveillance.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-22T09:43:42+00:00",
+    "titres_sources": [
+      "HÉRAULT 1 700 litres de carburant dérobés dans des dépôts de carburant",
+      "Hérault : près de 1700 litres de gazole dérobés, un suspect interpellé grâce à la vidéoprotection"
+    ]
+  },
+  {
+    "titre": "Trois départs à la retraite chez Chainearmor à Plélo",
+    "texte": "L’entreprise Chainearmor de Plélo aurait annoncé le départ à la retraite de trois salariés. Aucun détail supplémentaire n’a été fourni.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-22T09:43:42+00:00",
+    "titres_sources": [
+      "Plélo. Trois départs en retraite pour l’entreprise Chainearmor",
+      "Plélo. Trois départs en retraite pour l’entreprise Chainearmor"
+    ]
   }
 ]
