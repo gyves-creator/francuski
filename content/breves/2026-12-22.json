@@ -37,5 +37,24 @@
       "Échéances Urssaf auto-entrepreneur 2027 : toutes les dates",
       "Auto-entrepreneur : toutes les échéances Urssaf et impôts de 2027, mois par mois"
     ]
+  },
+  {
+    "titre": "Taux 2026 du Livret A et LDDS : 1,5 % et 1,7 %",
+    "texte": "Les taux d'intérêt applicables en 2026 sont de 1,5 % pour le Livret A et de 1,7 % pour le LDDS, selon le simulateur mis à disposition. Aucun changement fiscal n'est annoncé pour ces produits d'épargne.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-22T07:13:43+00:00",
+    "titres_sources": [
+      "Livret A, LDDS, LEP, fonds euros : quand sont versés les intérêts ?",
+      "Livret A : calculez vos intérêts 2026 avec notre simulateur, pour jongler avec les taux de 1,5% et 1,7%"
+    ]
+  },
+  {
+    "titre": "Budget primitif 2027 de Dole sans hausse d'impôts",
+    "texte": "La municipalité de Dole a présenté un budget primitif pour 2027 qui reste limité, tout en confirmant qu'aucune hausse d'imposition ne sera mise en œuvre. Cette décision maintient la pression fiscale stable pour les habitants.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-22T07:13:43+00:00",
+    "titres_sources": [
+      "Dole. Budget primitif 2027 contraint, sans hausse des impôts"
+    ]
   }
 ]
