@@ -1,0 +1,39 @@
+{
+  "slug": "bpifrance-mobilise-250-m-pour-la-transition-ecologique-des-pme-et-eti",
+  "titre": "Bpifrance mobilise 250 M€ pour la transition écologique des PME et ETI",
+  "chapeau": "Bpifrance a réuni un fonds de 250 millions d’euros destiné à soutenir les petites et moyennes entreprises ainsi que les entreprises de taille intermédiaire dans leurs projets de transition écologique. Ce dispositif vise à faciliter le financement d’initiatives visant à réduire l’impact environnemental des activités industrielles et commerciales.",
+  "corps": "## Un dispositif de financement dédié à la transition écologique\n\nLe groupe Bpifrance, acteur public d’appui à la création et au développement des entreprises, a annoncé la mise en place d’un capital de 250 millions d’euros dédié aux PME et aux ETI qui souhaitent entreprendre des actions en faveur de la transition écologique. Cette enveloppe financière a pour objectif de soutenir des projets tels que la modernisation des installations, l’adoption de technologies plus propres, ou encore le développement de produits et services à faible empreinte carbone.\n\n## Qui peut en bénéficier et comment s’informer\n\nLe dispositif s’adresse aux petites et moyennes entreprises (PME) ainsi qu’aux entreprises de taille intermédiaire (ETI) qui souhaitent financer des investissements liés à la réduction de leur impact environnemental. Les entreprises intéressées sont invitées à consulter le site officiel de Bpifrance ou à contacter le réseau d’agences locales afin d’obtenir des informations détaillées sur les critères d’éligibilité, les modalités de dépôt de dossier et les étapes d’accompagnement proposées. Les informations sont également disponibles sur le portail officiel du service public, qui répertorie les aides et financements dédiés à la transition écologique.\n\n## Contexte et portée du financement\n\nCe fonds s’inscrit dans le cadre des politiques publiques visant à encourager la décarbonation de l’économie française. En mobilisant des ressources financières importantes, Bpifrance cherche à répondre aux besoins de financement souvent rencontrés par les entreprises de taille moyenne, qui disposent de projets ambitieux mais manquent parfois d’accès aux capitaux nécessaires. Le dispositif complète ainsi d’autres mesures de soutien à la transition énergétique, en offrant une solution de financement adaptée aux spécificités des PME et ETI.\n\n## Suivi et perspectives\n\nLes entreprises qui bénéficieront de ce financement devront rendre compte de l’utilisation des fonds et des résultats obtenus en termes de performance environnementale. Ce suivi permettra d’évaluer l’impact du dispositif et d’ajuster, le cas échéant, les critères d’attribution pour les futures mobilisations de capitaux. Les acteurs économiques sont encouragés à se tenir informés des évolutions du dispositif via les canaux de communication de Bpifrance et les sites institutionnels dédiés aux aides publiques.",
+  "mots_cles": [
+    "Bpifrance",
+    "PME",
+    "transition écologique",
+    "financement",
+    "ETI"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-22T10:13:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/6_Haussmann.jpg/1280px-6_Haussmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:6_Haussmann.jpg",
+    "legende": "Building at 6, boulevard Haussmann, Paris, former headquarters of the Banque de l'Union Parisienne (BUP)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:6 Haussmann.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie Matin",
+      "titre": "Bpifrance réunit 250 millions d’euros pour les PME de la transition écologique",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5scnZHZElQaGFLMUIwak1sQm4tMlRrTjJ6ZTFFVU03aDg1QTlNMC16VE1rbVlEWExZbFdVbnBicGJXRWNremo0UnU0N1h0c0ZoRnpBZWRLaWFZN05qV0lESHI2NjdzX3F5YTc5Zjln?oc=5"
+    },
+    {
+      "media": "100 transitions",
+      "titre": "Climat : Bpifrance réunit 250 millions d'euros pour les PME et ETI d...",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaXpQX0JoaXQ5RmRNeGNwOVhCSVJIM0pNYzZkSWRLMmxZeVY2WmhhQXNvRFhyNmJoSWJmMXl0OFBTbW5OZTJrMHp0OHlhZ19EQ29BbFY3cWdOMzgyRzUxWlk1d3lOVi1HLThncktkRG1LZ0Z5RzZPX09QZmNvaEFZa2VXcVYxY3I2OUxjM2x6eTRqaVZLaVRRMTR2WGVqYk5Cd1R0X0lvZ3lhWE9SZkNaaENJb0psVFpqTGNKeUlndFRqVmlQS0dHN2pSRjQteW1a?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
