@@ -1,0 +1,34 @@
+{
+  "slug": "france-travail-prevoit-la-suppression-de-900-postes-en-2027",
+  "titre": "France Travail prévoit la suppression de 900 postes en 2027",
+  "chapeau": "L'agence publique France Travail annonce la suppression de 900 emplois pour l'année 2027. Selon les informations communiquées, il faudrait atteindre 1 900 départs pour réaliser les objectifs de réduction.",
+  "corps": "## Un plan de réduction d'effectifs annoncé\nFrance Travail, l'organisme public chargé de l'accompagnement des demandeurs d'emploi, a indiqué qu'elle envisagera de supprimer 900 postes en 2027. Cette décision s'inscrit dans le cadre d'un objectif plus large qui nécessiterait 1 900 départs au total, selon les données publiées.\n\n## Conséquences pour les agents et le service public\nLa suppression de ces postes implique une réorganisation interne et peut affecter la charge de travail des équipes restantes. Les agents concernés devront être informés des modalités de départ, qui peuvent inclure la retraite, la mobilité interne ou d'autres formes de rupture de contrat. Les usagers de France Travail pourraient percevoir des changements dans les délais de traitement ou la disponibilité des conseillers, même si l'organisme s'engage à maintenir la continuité du service.\n\n## Comment vérifier son éligibilité et ses droits\nLes salariés de France Travail souhaitant connaître leur situation peuvent consulter les informations disponibles sur le site du ministère du Travail ou sur service‑public.fr. Les procédures de départ, les indemnités éventuelles et les possibilités de reclassement sont détaillées dans les fiches pratiques publiées par l'administration. En cas de doute, il est recommandé de prendre contact avec le service des ressources humaines de l'agence ou de se rapprocher d'un représentant du personnel.\n\n## Le contexte de la réduction d'effectifs\nCette mesure s'inscrit dans un contexte de maîtrise des dépenses publiques, où plusieurs administrations sont appelées à rationaliser leurs effectifs. La réduction annoncée par France Travail reflète ainsi les orientations budgétaires actuelles, sans préciser si d'autres actions complémentaires seront envisagées pour compenser la perte de personnel. Les acteurs syndicaux et les organisations professionnelles sont susceptibles de réagir, mais aucune position n'est détaillée dans les informations communiquées.\n\nEn résumé, la suppression prévue de 900 postes en 2027 représente une étape importante pour France Travail, avec un objectif global de 1 900 départs. Les salariés concernés doivent suivre les procédures officielles pour vérifier leurs droits et les options qui s'offrent à eux.",
+  "mots_cles": [
+    "emploi",
+    "France Travail",
+    "réduction postes",
+    "fonction publique",
+    "budget"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-22T05:14:09+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Camionnette_CGT_%22Tout_augmente%2C_pas_mon_salaire%22_-_manifestation_du_1er_d%C3%A9cembre_2026_%C3%A0_Dijon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Haldu",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Camionnette_CGT_%22Tout_augmente,_pas_mon_salaire%22_-_manifestation_du_1er_d%C3%A9cembre_2026_%C3%A0_Dijon.jpg",
+    "legende": "Van belonging to the General Confederation of Labour (Confédération Générale du Travail - CGT) union, parked on Place de la Libération in front of Dijon City Hall (Côte-d'Or, Burgundy) during the Dece",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Camionnette CGT \"Tout augmente, pas mon salaire\" - manifestation du 1er décembre 2026 à Dijon.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie Matin",
+      "titre": "France Travail va perdre 900 postes en 2027, mais il faudrait 1 900 départs",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnVVTzlCckFON1B4ZHFCbXpDdkFHdVFVSTA4cnFRMzlLbUFYT2tFcDVjUHJjMXl0NFliM0M2Y0UxTlZUeFk2RkxrQUh0bEFFYzYxRlFTaGxVU2JibTdxWkR4cXF2YWZPclhEM2VVQjl3NjFKcFpkMmZNWkVRUnF6RkdiN3hNaGo1d053?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
