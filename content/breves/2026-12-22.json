@@ -250,5 +250,15 @@
     "titres_sources": [
       "Salaire. Combien gagne Quentin Merlin avec le Stade Rennais"
     ]
+  },
+  {
+    "titre": "Test : autonomie du chauffage d'une voiture électrique en neige",
+    "texte": "Un essai réalisé en Allemagne a mesuré la durée pendant laquelle le chauffage d’une voiture électrique fonctionne lorsqu’il est éteint dans la neige. Les résultats indiquent que le système tient plusieurs heures, ce qui précise les limites d’autonomie thermique.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-22T13:43:45+00:00",
+    "titres_sources": [
+      "Voiture électrique : combien nos lecteurs ont-ils vraiment économisé en 2026 ?",
+      "Voiture électrique bloquée dans la neige : ce test d'endurance allemand révèle combien d'heures le chauffage tient réellement à l'arrêt"
+    ]
   }
 ]
