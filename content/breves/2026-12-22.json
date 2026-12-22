@@ -331,5 +331,25 @@
       "800 salariés évacués après un départ de feu sur le site Amazon de Lauwin-Planque",
       "Huit cents salariés évacués après un incendie sur le site d’Amazon à Lauwin-Planque"
     ]
+  },
+  {
+    "titre": "DGFiP ouvrira une cellule de régularisation fiscale dès 1er janvier 2027",
+    "texte": "La Direction générale des finances publiques mettra en place, à compter du 1er janvier 2027, une cellule dédiée à la régularisation fiscale. Elle s’adressera aux contribuables dont la situation nécessite un ajustement avec l’administration.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-22T20:43:41+00:00",
+    "titres_sources": [
+      "Impôts : une cellule de régularisation fiscale ouverte dès le 1er janvier 2027",
+      "La DGFiP ouvre une \"cellule de régularisation fiscale\" le 1er janvier: qui sont les contribuables visés?"
+    ]
+  },
+  {
+    "titre": "Appel de la caisse retraite peut débloquer plusieurs centaines d’euros",
+    "texte": "Les retraités qui répondent à un appel de leur caisse d’assurance retraite pourraient recevoir un versement supplémentaire de plusieurs centaines d’euros. Cette mesure vise à régulariser des droits non perçus ou à ajuster les pensions.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-22T20:43:41+00:00",
+    "titres_sources": [
+      "Retraités, ne raccrochez pas : cet appel de votre caisse peut vous rapporter plusieurs centaines d’euros",
+      "Assurance retraite : cet appel inattendu peut débloquer des centaines d'euros sur votre pension"
+    ]
   }
 ]
