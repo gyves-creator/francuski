@@ -1,0 +1,34 @@
+{
+  "slug": "le-tribunal-rejette-la-demande-d-arret-d-abattage-d-arbres-pour-un-projet-au-man",
+  "titre": "Le tribunal rejette la demande d’arrêt d’abattage d’arbres pour un projet au Mans",
+  "chapeau": "Une association a saisi le juge des référés afin d’interrompre l’abattage d’arbres prévu dans le cadre d’un projet immobilier au Mans. Le recours a été rejeté, laissant le chantier poursuivre son cours.",
+  "corps": "## Un recours en référé\nL’association locale a introduit une procédure de référé, dispositif juridique permettant d’obtenir en urgence une mesure conservatoire lorsqu’un droit paraît menacé. Elle demandait que le juge suspendte les travaux d’abattage d’arbres liés à un projet de construction. Le juge a rendu sa décision en rejetant la demande, estimant que les conditions requises pour une suspension d’urgence n’étaient pas réunies. Aucun détail supplémentaire sur les arguments avancés par les parties n’a été communiqué dans le communiqué officiel.\n\n## Conséquences pour le projet immobilier\nLe refus du référé signifie que le projet immobilier peut continuer les opérations prévues, y compris la coupe des arbres. Cette décision ne porte pas atteinte aux autorisations d’urbanisme déjà accordées, mais elle peut influencer les débats publics autour de l’équilibre entre développement urbain et préservation du cadre naturel. Les riverains et les acteurs locaux restent vigilants quant aux impacts environnementaux et à la conformité des travaux avec les règles locales d’aménagement.\n\n## Suivre l’évolution du dossier\nLes personnes intéressées peuvent vérifier l’état du dossier en consultant le site du tribunal judiciaire compétent ou le portail service‑public.fr, où sont publiées les décisions de justice. La mairie du Mans met également à disposition, sur son site officiel, les documents d’urbanisme relatifs au projet, ainsi que les éventuelles réponses aux observations de l’association. En cas de nouvelles démarches, les recours restent possibles devant les juridictions administratives ou via les procédures de consultation publique prévues par le code de l’urbanisme.\n\n## Enjeux budgétaires pour les habitants\nBien que la décision ne comporte pas de montant financier explicite, la poursuite du chantier implique le maintien des dépenses prévues par le promoteur, qui peuvent se répercuter indirectement sur le budget communal, notamment en matière de voirie, d’éclairage ou de services publics associés à la nouvelle zone construite. Les contribuables peuvent suivre les dépenses d’investissement de la collectivité via les rapports d’activités publiés chaque année sur le site de la mairie ou sur data.gouv.fr.",
+  "mots_cles": [
+    "Mans",
+    "immobilier",
+    "arbres",
+    "référé",
+    "association"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-22T19:13:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Montage_du_Mans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Le Mans",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montage_du_Mans.jpg",
+    "legende": "Images, de haut en bas et de gauche à droite : 24 heures du Mans by night par Sander . Place des Jacobins et Palais de Justice par Trowa Barton. Rive gauche de la Sarthe par User:Le Mans Rue Gambetta ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Montage du Mans.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ouest-France",
+      "titre": "Projet immobilier au Mans : une association demandait d’interrompre l’abattage d’arbres, son recours en référé rejeté",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOU5yS3N4TEQzR1NaNkI2aWdkSGdrNk5mUHlOZkxNRjZYMmpwN0RUMHZLNVpPaFZOZ2hDZHpCSjlQUVVsdnhEZU9OdlZxa1NSVmxDa1NQY2pkRmVlbVBZZVRvb3hLb2g0WWNZc0dOVE9pbk0wRFpXSEU0anFkYVZhQ2Z6OTJYcHk3Y3ZNZzN1OGttdmRtOE5JVW1VeEhyTkhmS1NzdF85R2UwbE1fRGkwWHBnaWZ1OUtPaFJRYk14T2ZId2hxSDdjaUtmYURleV9XbFJkcjIwQVF0c2phX21KS3J6U0hQUzR4b3drakVNSXQwR2hidk9nNGE5YkRkVnhoZlY1OExLdjI0WnVnODk2ME9UYkE4bk14WTBFTVltcnpWdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
