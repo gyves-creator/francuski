@@ -173,5 +173,24 @@
       "1er janvier 2027 : gaz, timbres, retraites, DPE… tout ce qui change pour vous",
       "Hausse des retraites, nouveau chèque énergie... Ce qui change en janvier 2027 pour votre argent"
     ]
+  },
+  {
+    "titre": "Le CAC 40 progresse de plus d'1% pour la quatrième séance",
+    "texte": "Le principal indice français a clôturé en hausse de plus d’un pour cent, marquant sa quatrième hausse consécutive. Les sorties d’investisseurs sur les titres liés à l’intelligence artificielle n’ont pas affecté la progression.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-22T11:39:54+00:00",
+    "titres_sources": [
+      "Le Cac 40 en hausse pour une quatrième séance d'affilée, les dégagements sur les valeurs liées à l'IA sans grande incidence",
+      "Le Cac 40 veut son rally de fin d'année et gagne encore plus de 1%, les dégagements sur ses valeurs liées à l'IA sans incidence"
+    ]
+  },
+  {
+    "titre": "La commission approuve des incitations à Qlayaat dans le budget 2027",
+    "texte": "La commission chargée du budget a donné son accord aux mesures d’incitation destinées à Qlayaat pour l’exercice 2027. Cette validation intègre ces dispositifs dans le cadre budgétaire national.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-22T11:39:54+00:00",
+    "titres_sources": [
+      "Budget 2027 : la commission valide des incitations à Qlayaat"
+    ]
   }
 ]
