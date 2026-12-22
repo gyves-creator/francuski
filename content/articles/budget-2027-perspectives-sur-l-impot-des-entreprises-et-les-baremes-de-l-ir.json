@@ -1,0 +1,39 @@
+{
+  "slug": "budget-2027-perspectives-sur-l-impot-des-entreprises-et-les-baremes-de-l-ir",
+  "titre": "Budget 2027 : perspectives sur l’impôt des entreprises et les barèmes de l’IR",
+  "chapeau": "Le projet de loi de finances pour 2027 soulève des interrogations sur les évolutions fiscales attendues. Entreprises et contribuables devront suivre les publications officielles pour connaître les mesures définitives.",
+  "corps": "## Entreprises\nLe titre du premier volet indique que le budget 2027 abordera des changements pour les sociétés. Aucun détail n’est fourni sur la nature de ces mesures, leur portée ou leur calendrier d’application. Il s’agit donc d’une information préliminaire, annoncée dans le cadre du processus budgétaire habituel, qui devra être confirmée par le texte officiel publié par le ministère de l’Économie et des Finances. Les dirigeants d’entreprise sont invités à consulter régulièrement le site service-public.fr ou impots.gouv.fr afin de vérifier si des nouvelles obligations ou allègements sont introduits.\n\n## Particuliers\nLe second titre signale que les barèmes de l’impôt sur le revenu seront également revus pour l’année 2027. Là encore, aucun chiffre, taux ou seuil n’est précisé dans les dépêches. La réforme éventuelle pourrait concerner les tranches d’imposition, les plafonds de certaines réductions ou les modalités de calcul, mais ces éléments restent à confirmer. Les contribuables peuvent se tenir informés en suivant les communications de la Direction générale des finances publiques et en utilisant les simulateurs disponibles sur impots.gouv.fr dès la publication du projet de loi.\n\n## Le cadre budgétaire\nEn France, le projet de loi de finances est présenté chaque automne par le gouvernement, puis examiné successivement par l’Assemblée nationale et le Sénat. Les discussions parlementaires permettent d’ajuster les propositions avant l’adoption définitive. Ainsi, les changements évoqués pour les entreprises et pour les barèmes de l’IR sont pour l’instant au stade de projet. Ils pourront être modifiés, reportés ou abandonnés au cours du processus législatif.\n\n## Suivi et vérification\nPour connaître la situation exacte, les acteurs économiques et les particuliers doivent se référer aux textes publiés au Journal officiel et aux notices explicatives diffusées par les services fiscaux. Les sites officiels offrent également la possibilité de poser des questions précises ou de télécharger les bulletins officiels d’impôt. En l’absence de données chiffrées, il est recommandé de rester attentif aux annonces officielles avant de planifier toute adaptation budgétaire.",
+  "mots_cles": [
+    "budget 2027",
+    "impôt sur le revenu",
+    "entreprises",
+    "fiscalité",
+    "loi de finances"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-22T15:13:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Vogueo_-_Escale_Austerlitz_02.jpg/1280px-Vogueo_-_Escale_Austerlitz_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Clicsouris",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vogueo_-_Escale_Austerlitz_02.jpg",
+    "legende": "Austerlitz pier, river shuttle Voguéo, on the river Seine in Paris, France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vogueo - Escale Austerlitz 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "lanouvellerepublique.fr",
+      "titre": "Budget 2027 : quels changements pour les entreprises ?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0h1NUJkb0VhaGdqQnBOckI3OEVXa3J3OVZPOGRrRE14cUoySXA0TktfZzNlQTBLQUZtd3VkX2tvYlNOUkZqdkZPSGQyRWlNY0E1TzRHX3RGMnVlcjc2UDJSa05RNDJkNk5EWVZ4NFFHSXF1dVh0SUd3dXRxX1J1bFhzTUJnVVo5dUE0YUlVZlQtVl9lVGNNQ0xUc1pEZEtLYWdpUWpUQVZDdw?oc=5"
+    },
+    {
+      "media": "Investir Les Echos",
+      "titre": "Impôt sur le revenu : quels changements pour les barèmes 2027 ?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0FRSnRNQWtJaXFBVmltenpzVVo3cmtYb2RzNFRGclBYYkFHM2MxYXpVVFhibHVRR0VHeFdZSFg5Y0JJSEJxZVlXZDlfelpvbzI0NnJaRElGS2VFYV8ya1BiQTRGMFhiWG5JazQ5Y0pOalJKYURpLXlOOGowaEJWNjRMY2MwNnFsR25kbEh0TmJoQVg2UGpEbXRIaER2R0p6bHN6emNzNVAyUmFqN3VaeEV1R0g?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
