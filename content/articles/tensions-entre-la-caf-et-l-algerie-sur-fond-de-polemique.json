@@ -1,0 +1,44 @@
+{
+  "slug": "tensions-entre-la-caf-et-l-algerie-sur-fond-de-polemique",
+  "titre": "Tensions entre la CAF et l'Algérie sur fond de polémique",
+  "chapeau": "La Confédération africaine de football fait l'objet de nouvelles critiques de la part de l'Algérie. Cette situation relance le débat sur les relations institutionnelles entre l'instance dirigeante et les fédérations nationales.",
+  "corps": "## Une nouvelle friction institutionnelle\n\nDes tensions réapparaissent entre la Confédération africaine de football (CAF) et les autorités algériennes. Selon les informations disponibles, une récente décision ou une prise de position de l'instance continentale a provoqué une vive réaction de la part de l'Algérie. Cette dernière qualifie l'attitude de la CAF de maladroite, ce qui a conduit à une nouvelle polémique publique. Ce nouvel épisode s'inscrit dans un contexte de relations parfois tendues entre l'organisation continentale et certaines fédérations membres.\n\n## Un climat de mécontentement persistant\n\nIl semble que ce ne soit pas la première fois que l'Algérie exprime son mécontentement à l'égard de la CAF. L'expression « encore fait des siennes » suggère une accumulation de griefs ou de malentendus récurrents. Si les détails précis de la dernière controverse ne sont pas explicitement détaillés dans les sources courtes, l'ampleur des réactions indique que l'incident est perçu comme significatif par les parties concernées. Ces tensions peuvent toucher à des questions de gouvernance, de répartition des ressources ou d'organisation des compétitions, sujets fréquemment débattus dans le football africain.\n\n## Impacts et perspectives\n\nCes désaccords institutionnels ont généralement peu d'impact direct sur le budget des particuliers, mais ils peuvent influencer l'organisation des événements sportifs majeurs ou la gestion des fonds alloués au développement du football sur le continent. Pour le grand public, la principale conséquence reste l'incertitude autour des compétitions et la médiatisation des conflits internes du sport. Les observateurs attendent désormais des clarifications de la part des deux parties pour apaiser le climat et éviter une escalade qui pourrait nuire à l'image du football africain à l'international.",
+  "mots_cles": [
+    "CAF",
+    "Algérie",
+    "football",
+    "polémique",
+    "sport"
+  ],
+  "rubrique": "aides-social",
+  "publie_le": "2026-12-22T16:15:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Patrice_Motsepe_and_Gianni_Infantino_at_the_Confederation_of_African_Football_%28CAF%29_2026_Awards%2C_Lagos.jpg/1280px-Patrice_Motsepe_and_Gianni_Infantino_at_the_Confederation_of_African_Football_%28CAF%29_2026_Awards%2C_Lagos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ei'eke",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patrice_Motsepe_and_Gianni_Infantino_at_the_Confederation_of_African_Football_(CAF)_2026_Awards,_Lagos.jpg",
+    "legende": "Patrice Motsepe and Gianni Infantino at the Confederation of African Football (CAF) 2026 Awards, Lagos",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Patrice Motsepe and Gianni Infantino at the Confederation of African Football (CAF) 2026 Awards, Lagos.jpg"
+  },
+  "sources": [
+    {
+      "media": "Football365",
+      "titre": "Algérie : la CAF a encore fait des siennes",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1RIc1VJUExpcVZpNjNyRF9Hclc5dVd1ZDF4QjJWSUI5R3Y0X09aTHk3MVhLY0FMa296SXctUWtPUEV1QWJpNl93RE1zaHVhajRMaVJ4OE5rbXB5R25pSVh4NmRxVDNRVENGbzJlT293MDRTRmp1STBOekdJZ1JqcFl2Vm1lQWMt?oc=5"
+    },
+    {
+      "media": "Just-InfoDZ",
+      "titre": "La CAF provoque une nouvelle fois l’Algérie !",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pcTFGUHlodW1aTEpOSlNOTHhjNWJvUUZpeWpYdnJVYXQ0UGFwaVB2eGkwYlFWemFJMXk5LUtsbXEwaGR4S2J5dUExak1BMlZibEM4RzU2dGdFbnlUOTdHT0YtM0owUWNLeHlaSWRzRGdyY3NxU1pn?oc=5"
+    },
+    {
+      "media": "Afrik-Foot",
+      "titre": "Algérie : une nouvelle maladresse de la CAF fait polémique",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjV3cElTcmt6UEQ4NjRSQTBrNmdwejBJU1lTUDhLUk41UEFVcEpuSU1qVFFnb3luMlVLRng2Tnk0QVEwdmxESEE3UHhST1VmakNZWGhMdDUyelpTQno4QnhMbTFxU1hnTmxfbTdCaDd2X0FzSGNQSEthUzhZQU9iUm1xUndDeVpvSkg4?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b",
+  "importance": 3
+}
