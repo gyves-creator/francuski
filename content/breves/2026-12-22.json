@@ -56,5 +56,25 @@
     "titres_sources": [
       "Dole. Budget primitif 2027 contraint, sans hausse des impôts"
     ]
+  },
+  {
+    "titre": "Retraite de la commandante Flore Vicainne, centre de secours de Dinan",
+    "texte": "La commandante Flore Vicainne quitte son poste à la tête du centre de secours de Dinan après dix ans de service. Sa retraite sera effective prochainement.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-22T07:43:40+00:00",
+    "titres_sources": [
+      "« Ce quotidien va me manquer » : après dix ans à la tête du centre de secours de Dinan, la commandante Flore Vicainne part à la retraite",
+      "« Ce quotidien va me manquer » : après dix ans à la tête du centre de secours de Dinan, la commandante Flore Vicainne part à la retraite"
+    ]
+  },
+  {
+    "titre": "Polémique autour de Bibus au conseil de Brest métropole",
+    "texte": "Le conseil de Brest métropole a débattu d’une polémique concernant Bibus, au sujet de la santé des salariés dans le contrat public. Les élus ont rappelé que la protection des employés doit rester une priorité.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-22T07:43:40+00:00",
+    "titres_sources": [
+      "Polémique Bibus au conseil de Brest métropole : « La santé des salariés est au cœur du contrat public",
+      "Polémique Bibus au conseil de Brest métropole : « La santé des salariés est au cœur du contrat public »"
+    ]
   }
 ]
