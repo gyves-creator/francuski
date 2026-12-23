@@ -1,0 +1,39 @@
+{
+  "slug": "projet-de-76-logements-bloque-en-meurthe-et-moselle-pour-salamandres",
+  "titre": "Projet de 76 logements bloqué en Meurthe-et-Moselle pour salamandres",
+  "chapeau": "Le Conseil d’État a confirmé le droit d’une association de protection de l’environnement à bloquer la construction de 76 logements à cause de la présence de salamandres tachetées dans la zone arborée. Le projet, porté par le bailleur social Batigère en Meurthe-et-Moselle, est donc suspendu jusqu’à ce que les exigences de préservation soient levées.",
+  "corps": "## Décision du Conseil d’État\nLe haut tribunal administratif a donné raison à une association de défense de l’environnement qui réclamait la protection des salamandres tachetées présentes sur le terrain visé par le programme immobilier. Cette décision implique la suspension du projet de construction de 76 logements prévu par le bailleur social Batigère dans le département de Meurthe-et-Moselle.\n\n## Pourquoi les salamandres bloquent le chantier\nLes salamandres tachetées sont une espèce protégée au regard de la législation française sur la biodiversité. Leur présence dans une zone arborée rend obligatoire la réalisation d’études d’impact environnemental et, le cas échéant, la mise en place de mesures de sauvegarde. L’association a démontré que le terrain concerné abrite un habitat essentiel pour ces amphibiens, ce qui a conduit le Conseil d’État à valider son recours.\n\n## Conséquences pour le projet immobilier\nLe bailleur social Batigère doit désormais revoir le dossier de permis de construire. Selon les procédures habituelles, il pourra proposer des aménagements compensatoires, modifier l’implantation du bâtiment ou, le cas échéant, abandonner le projet si les exigences de préservation ne peuvent être satisfaites. La suspension impacte le nombre de logements prévus, ce qui peut retarder l’offre de logements sociaux dans la zone.\n\n## Quels recours pour les parties concernées ?\nLes porteurs de projet peuvent saisir la commission départementale d’aménagement et de développement durable (CDADD) pour obtenir un avis technique sur les mesures à prendre. Les citoyens souhaitant suivre l’évolution du dossier peuvent consulter le site service-public.fr ou le portail du ministère de la Transition écologique, où les décisions du Conseil d’État sont publiées. Les associations environnementales, quant à elles, peuvent déposer de nouveaux recours si les mesures proposées ne garantissent pas la protection de l’espèce.\n\n## Enjeux pour les futurs acquéreurs et locataires\nL’arrêt du chantier signifie que les futurs habitants devront attendre davantage avant de pouvoir accéder à un logement dans ce programme. Cette situation illustre la nécessité d’intégrer dès la phase de conception les contraintes environnementales, afin d’éviter des blocages qui peuvent allonger les délais de mise à disposition du parc immobilier.\n\nEn résumé, la décision du Conseil d’État place la protection de la biodiversité au premier plan du processus d’urbanisme, rappelant aux promoteurs et aux bailleurs sociaux l’importance de concilier développement de logements et préservation des espèces protégées.",
+  "mots_cles": [
+    "salamandres",
+    "logements",
+    "Meurthe-et-Moselle",
+    "bailleur social",
+    "environnement"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-23T06:13:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ch%C3%A2teau_de_Fl%C3%A9ville_%28Meurthe-et-Moselle%29.jpg/1280px-Ch%C3%A2teau_de_Fl%C3%A9ville_%28Meurthe-et-Moselle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gzen92",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Fl%C3%A9ville_(Meurthe-et-Moselle).jpg",
+    "legende": "Fleville Castle in Fléville-devant-Nancy (Meurthe-et-Moselle, France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Château de Fléville (Meurthe-et-Moselle).jpg"
+  },
+  "sources": [
+    {
+      "media": "Figaro Immobilier",
+      "titre": "Des salamandres tachetées ont bloqué un projet immobilier de 76 logements",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVBPSEpLUXg2TEJFODRGcHljaW1CTkhEdEx2cnA3RUVtUHl1bTJKOGRQamkxWTVBRHpOeVZfNjgzcXVWTG9TNTc2YWtkZFpSenozd2p0ZFp0M2tjd3h1eUZhWXAxWnRKMFdTbTl4UlhiNEpFRHFXdTdIT0dIUDZaMEdjdnhKcVYwYXR5ZzNxb09QZjNQMmEweHllNi1pbFBRWUZEckZoVTlRVmE0dnUyVjdEYTNrSVcybmRKeUVR?oc=5"
+    },
+    {
+      "media": "Le Figaro - Gestion de patrimoine immobilier : Actualité et conseils pour la gestion de patrimoine immobilier : défiscalisation, location meublée",
+      "titre": "Des salamandres tachetées ont bloqué un projet immobilier de 76 logements",
+      "url": "https://immobilier.lefigaro.fr/article/des-salamandres-tachetees-ont-bloque-un-projet-immobilier-de-76-logements-20261223"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
