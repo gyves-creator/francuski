@@ -1,0 +1,32 @@
+{
+  "slug": "un-boucher-de-55-ans-veut-que-le-salaire-brut-devienne-net",
+  "titre": "Un boucher de 55 ans veut que le salaire brut devienne net",
+  "chapeau": "Thierry, boucher de 55 ans, affirme que le vote est un devoir citoyen. Il espère que les réformes fiscales permettront que le salaire brut corresponde au salaire net perçu.",
+  "corps": "## Le principe du salaire brut et du salaire net\nLe salaire brut représente la rémunération avant déduction des cotisations sociales et des impôts. Le salaire net, lui, correspond à ce qui reste réellement sur le compte du salarié après ces prélèvements. Cette différence varie selon le statut (salarié du secteur privé, fonctionnaire, travailleur indépendant) et selon le niveau de revenu. Comprendre cette distinction est indispensable pour évaluer le pouvoir d’achat et préparer son budget mensuel.\n\n## Les attentes exprimées par les salariés\nDans le cadre du prochain scrutin, Thierry, boucher de 55 ans, a déclaré que « le salaire brut devienne le net ». Cette revendication reflète le souhait de nombreux travailleurs de voir leurs revenus disponibles augmenter sans que les charges ne grèvent davantage le montant brut. L’idée sous‑jacente est de simplifier la fiscalité et de rendre la rémunération plus transparente pour les ménages. Aucun texte de loi ou mesure précise n’est encore présenté, la proposition restant pour l’instant au stade d’une aspiration citoyenne.\n\n## Vérifier l’impact sur son propre budget\nPour chaque salarié, il est possible de comparer le brut et le net en consultant le bulletin de paie ou en utilisant les simulateurs disponibles sur les sites officiels (service-public.fr, impots.gouv.fr). Ces outils permettent d’identifier les cotisations sociales, les contributions d’assurance chômage, la CSG/CRDS et l’impôt sur le revenu prélevé à la source. En cas de doute, le service des ressources humaines ou le centre des impôts peut fournir des explications détaillées.\n\n## Que faire en attendant les éventuelles réformes\nEn attendant que des mesures législatives concrètes soient adoptées, les ménages peuvent optimiser leur budget en révisant leurs dépenses fixes, en recherchant des aides auxquelles ils pourraient avoir droit (ex. : prime d’activité, aides au logement) et en suivant régulièrement l’évolution de leur salaire net. La consultation des sites gouvernementaux et des points d’information locaux reste le moyen le plus fiable pour rester informé des changements éventuels.\n\nCette volonté exprimée lors du débat électoral illustre la préoccupation des salariés quant à la part réellement disponible de leurs revenus. Elle rappelle l’importance d’une information claire et d’un suivi personnalisé de sa situation financière.",
+  "mots_cles": [
+    "salaire brut",
+    "salaire net",
+    "budget ménage"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-23T05:13:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Communications_Workers_Union_Office%2C_Wimbledon.jpg/1280px-Communications_Workers_Union_Office%2C_Wimbledon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tim Sheerman-Chase",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Communications_Workers_Union_Office,_Wimbledon.jpg",
+    "legende": "Communications Workers Union Office, Wimbledon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Communications Workers Union Office, Wimbledon.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Thierry, 55 ans. Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcVRXcEk5aVAtR0ZzbUljcENGakZhOHJwTzAwQ3F3b2E0MWJjMlJYa3NwNElrb3hER1BfTlRhRHJKdnpTNjQzallZQXZvNzZFQklFSm9TdHcyVUg4cklZOFhURzZTNjl4eVJMRlByT0laU083dlEzWU1FN1RIS25xTUhEbFBpMWMwMEZXQVYwTmRESF9uZkhPUnQxUk80UDNOYW91cld0UWQ4bUh4N0k5TTRKVWlpeHZHVjl0UjQ5VFdwelV2T3c4UnZvVktXMDdRc25Fa29zRnNYQ1dTOUtlNmFBLUMxaTNjcHNWT3M4c1FITXpvTzFzMFZjcVV6VEE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

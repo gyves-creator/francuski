@@ -1,0 +1,39 @@
+{
+  "slug": "la-lituanie-adopte-une-taxe-sur-les-superprofits-petroliers-pour-financer-la-def",
+  "titre": "La Lituanie adopte une taxe sur les superprofits pétroliers pour financer la défense",
+  "chapeau": "Le parlement lituanien a voté l’instauration d’une taxe ciblant les superprofits de la société pétrolière Orlen. Cette mesure vise à renforcer le financement de la défense nationale.",
+  "corps": "## Une décision parlementaire\nLe Seimas a approuvé, lors de sa séance du 22 décembre 2026, un dispositif fiscal qui imposera les bénéfices exceptionnels réalisés par la société pétrolière Orlen. L’objectif déclaré est de mobiliser des ressources supplémentaires pour le budget de la défense, dans un contexte de renforcement des dépenses militaires. Aucun taux, plafond ou seuil précis n’est mentionné dans les informations disponibles, la mesure restant à préciser avant son entrée en vigueur.\n\n## Cadre juridique et mise en œuvre\nL’adoption parlementaire constitue la première étape d’un processus législatif. Le texte devra encore être promulgué par le président de la République et publié au Journal officiel pour devenir applicable. Les contribuables et les entreprises concernées pourront suivre l’avancement du projet sur le site du Seimas ou sur le portail du ministère des Finances, où les textes consolidés sont régulièrement mis à jour.\n\n## Qui est concerné et quelles implications ?\nLa taxe vise spécifiquement les « superprofits », c’est‑à‑dire les marges supérieures à un niveau considéré comme anormalement élevé. Elle s’appliquera donc à Orlen, acteur majeur du secteur énergétique en Europe, et potentiellement à d’autres entreprises du même secteur si la législation prévoit une extension. Les recettes attendues seront affectées au financement de programmes de défense, sans que les montants alloués ne soient encore précisés.\n\n## Points de vigilance pour les lecteurs\nLes ménages et les entreprises peuvent vérifier la mise en œuvre de la mesure en consultant les sites officiels : service-public.fr pour les démarches administratives, impots.gouv.fr pour les informations fiscales, et le site du ministère de la Défense pour les orientations budgétaires. En cas de doute sur l’impact éventuel sur les prix de l’énergie ou sur la fiscalité applicable, il est recommandé de se référer aux publications du Seimas ou aux bulletins d’information du ministère des Finances.\n\nCette initiative s’inscrit dans une tendance européenne où plusieurs États cherchent à exploiter les marges exceptionnelles du secteur énergétique afin de financer des priorités de sécurité nationale. Le débat public reste ouvert quant à l’efficacité et aux conséquences économiques de ce type de taxation.",
+  "mots_cles": [
+    "taxe",
+    "superprofits",
+    "défense",
+    "Lituanie",
+    "Orlen"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-23T05:13:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Vilnius_Modern_Skyline_At_Dusk%2C_Lithuania_-_Diliff.jpg/1280px-Vilnius_Modern_Skyline_At_Dusk%2C_Lithuania_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diliff",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius_Modern_Skyline_At_Dusk,_Lithuania_-_Diliff.jpg",
+    "legende": "The modern skyline of Vilnius, Lithuania, as viewed at dusk from Gediminas' Tower looking north-west.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vilnius Modern Skyline At Dusk, Lithuania - Diliff.jpg"
+  },
+  "sources": [
+    {
+      "media": "energynews.pro",
+      "titre": "La Lituanie vote une taxe sur Orlen pour financer sa défense",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjlSRjViZ19lNW1UNXFNUHBLLTJlMDhCdVZLWTJ5cDJ5WVIzcHZLMjBPUUMwYnRObWVkZWNlWVJtZHAxcUZjTVctcVdrUzdKTUs2SG5OZXZxUDZZQzNTcER0akE1RGpiODhKV1lXV3l5REl4b3BHWFZpQnR1NTgwMEVCVmkyeW5ORWZDblJSWQ?oc=5"
+    },
+    {
+      "media": "La Voix du Nord",
+      "titre": "Ce petit pays d’Europe adopte une taxe sur les superprofits pétroliers pour financer sa défense",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWNzZDA4RU9fSXZ4STFpMkt4S0pwN2RmaFBydmdEVW1udFhORUNpMkwxQVNQZXo2ZC1sNy03a2YxZzJKeDdvSTBWVU9nUnB1TldzY1hQMnl3bWpaQWZhWEJWRW83ZEpBN3lTLUF0OTM0RDN0aUYzTUxFWnl5MUxkbURVMHZZcTFTVU1lMHhRN0hudUdmS0hjS3gwaUc5elg4UDM3ZFFfbENSTURDcTVTZVVMbGlRMXNRYWFLQTR3OGtjbDFWcUhsdUF3?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
