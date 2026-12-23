@@ -1,0 +1,34 @@
+{
+  "slug": "decembre-2026-le-marche-immobilier-de-l-ille-et-vilaine-affiche-des-ecarts-marqu",
+  "titre": "Décembre 2026 : le marché immobilier de l’Ille-et-Vilaine affiche des écarts marqués",
+  "chapeau": "En décembre 2026, les prix de l’immobilier varient fortement d’une commune à l’autre dans le département d’Ille-et-Vilaine. Certaines villes affichent des baisses de prix, tandis que d’autres restent nettement au‑dessus de la moyenne départementale.",
+  "corps": "## Des baisses de prix visibles dans plusieurs communes\nLe mois de décembre 2026 révèle une tendance à la baisse dans plusieurs localités du département. À Janzé, les prix ont reculé de 1,8 % sur les trois derniers mois, selon les dernières données publiées. Betton observe la même évolution pour les appartements, avec une diminution de 1,8 % sur la même période. Ces chiffres traduisent un ralentissement de la dynamique haussière qui caractérisait le marché il y a quelques années.\n\n## Des villes nettement moins chères que la moyenne départementale\nD’autres communes affichent des écarts importants par rapport au prix moyen du département. Liffré se situe 14,1 % en dessous de cette moyenne, tandis que Vitré propose des biens 21,1 % moins chers. Châteaugiron, quant à elle, se place 17,5 % sous la moyenne départementale. Ces disparités peuvent résulter de facteurs locaux tels que la demande, l’offre de logements neufs ou la proximité des services publics.\n\n## Une commune qui reste au‑dessus de la moyenne\nÀ l’inverse, Cesson‑Sévigné se démarque en affichant des prix 12 % supérieurs à la moyenne du département. Cette surcote reflète probablement l’attractivité du secteur, notamment la proximité de Rennes, la présence d’écoles réputées et un tissu économique dynamique.\n\n## Que retenir pour les acquéreurs et les locataires ?\nCes variations régionales invitent les ménages à comparer attentivement les prix locaux avant de se lancer dans un projet d’achat ou de location. Les notaires, les sites d’annonces immobilières et les services publics tels que le portail officiel du gouvernement offrent des outils de suivi des prix au mètre carré. Il est également possible de consulter les bases de données de la Chambre des notaires d’Ille-et-Vilaine pour vérifier l’évolution des transactions récentes dans chaque commune.\n\nEn résumé, le tableau du marché immobilier en Ille-et-Vilaine pour décembre 2026 est hétérogène : des baisses modestes dans certaines villes, des écarts de prix importants par rapport à la moyenne départementale, et une commune qui reste plus chère que le reste du territoire. Les futurs acquéreurs devront donc adapter leur recherche en fonction de leurs priorités budgétaires et géographiques.",
+  "mots_cles": [
+    "immobilier",
+    "prix",
+    "Ille-et-Vilaine",
+    "logement",
+    "marché"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-23T11:13:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Isolation_thermique_par_l%E2%80%99ext%C3%A9rieur_%28ITE%29_d%E2%80%99une_maison_individuelle.jpg/1280px-Isolation_thermique_par_l%E2%80%99ext%C3%A9rieur_%28ITE%29_d%E2%80%99une_maison_individuelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nicoleon",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Isolation_thermique_par_l%E2%80%99ext%C3%A9rieur_(ITE)_d%E2%80%99une_maison_individuelle.jpg",
+    "legende": "Chantier d’isolation thermique par l’extérieur (ITE) d’une maison individuelle",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Isolation thermique par l’extérieur (ITE) d’une maison individuelle.jpg"
+  },
+  "sources": [
+    {
+      "media": "SeLoger",
+      "titre": "Marché immobilier à Janzé en décembre 2026 : les prix cèdent 1,8 % en trois mois",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzc0cExFeDhGWjl2d3ZrNlFOY1FyczVQTGxDTUlGVHhTS1ppUmlYMEpKbDVncG1ya25nR2ItUFpqN2dWTTd1RnE5bmZnd1k0SF9xc3JQRUNmdFJidU1KXzlMcXZIWWRYemJ2amNrYzBXbGVSb1VWenBYYWFDWjJkV1JHMVcxa05JQ2pUOWpVSTB4b3piTmcxVHZRN2hXRFVoa2ZTV0dreVpWYWoyVXowZVJWTm15aVIycUdpWFRn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
