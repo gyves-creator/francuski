@@ -1,0 +1,39 @@
+{
+  "slug": "facture-de-rattrapages-a-avignon-un-poids-pour-les-menages-avant-noel",
+  "titre": "Facture de rattrapages à Avignon : un poids pour les ménages avant Noël",
+  "chapeau": "Des habitants d'Avignon ont signalé que les factures de rattrapage des routes dépassent leurs revenus, alors que les fêtes de fin d'année approchent. Cette situation soulève des interrogations sur la prise en charge des travaux publics et leurs répercussions sur le budget des ménages.",
+  "corps": "## Un contexte de travaux urgents\nLes résidents d'Avignon ont indiqué que des opérations de rattrapage sur le réseau routier ont généré des factures jugées excessives. Ces travaux, souvent déclenchés par des dégradations liées aux intempéries ou à l'usure, sont financés par les collectivités locales, mais les coûts peuvent être répercutés sous forme de contributions directes aux usagers, notamment lorsqu’ils concernent des voiries privées ou des zones résidentielles.\n\n## Conséquences pour le budget des foyers\nLorsque les montants facturés excèdent le revenu disponible, les ménages se retrouvent en difficulté pour honorer leurs dépenses courantes, notamment l’alimentation, le logement ou les cadeaux de Noël. L’impact se fait sentir plus fortement chez les foyers modestes, pour qui chaque euro compte. Cette situation rappelle que les dépenses imprévues liées aux infrastructures publiques peuvent rapidement devenir un poste de charge non anticipé dans le budget familial.\n\n## Comment vérifier et réagir\nLes contribuables concernés peuvent consulter le détail de la facture auprès de la mairie ou du service des voiries, accessible souvent via le site officiel de la commune. En cas de doute sur la légitimité ou le calcul du montant, il est recommandé de prendre contact avec le service des finances locales, ou de se rendre sur le portail service-public.fr pour connaître les procédures de contestation. Les associations de consommateurs locales peuvent également apporter un soutien et des informations sur les droits des usagers face à des facturations jugées disproportionnées.\n\nDans l’attente d’éventuelles réponses des autorités municipales, les habitants restent vigilants quant à l’évolution de leurs dépenses et cherchent à faire valoir leurs droits pour éviter que des coûts de travaux publics ne compromettent leur équilibre budgétaire pendant la période des fêtes.",
+  "mots_cles": [
+    "Avignon",
+    "rattrapages",
+    "facture",
+    "ménage",
+    "budget"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-23T15:13:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Vue_a%C3%A9rienne_2_JP_Campomar.jpg/1280px-Vue_a%C3%A9rienne_2_JP_Campomar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "OT Avignon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_2_JP_Campomar.jpg",
+    "legende": "Vue aérienne Avignon",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vue aérienne 2 JP Campomar.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "'Des rattrapages qui dépassent le salaire' : à Avignon, des habitants dénoncent une facture exorbitante juste avant Noël",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTcxRVZTYVYxY2xWNEdhLTVoMlJ6RC1ma2tCeDlpcEVPQVVia1JjNjJVZUUxNzBHZ1JzYVhpS3Ribk9tdW8tVjdpbW1hS2lOdjdSd0l0NHR2SVpvemktRVQ1MDJpT2I4anp3c2xXNWl1TGFJWVp3cHk4NEF3Yi1zenk3b3I2bENEdl9MN1l4MHJhZzh5Rld4SC13?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Commentez sur l'article \"Actu Vaucluse - \"Des rattrapages qui dépassent le salaire\" : à Avignon, des habitants dénoncent une facture exorbitante juste avant Noël\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUVhHQWw2V3BFdHVSY0FfOGRHUnM4NXZQZWpHM19tek0wd0hVVjNnbUFFdlltRmJmT0dpUGw3dVpXYUdLUHh0eVV6c2JjZWJCbUxsNG44cE16ZjJ1UWN0cw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
