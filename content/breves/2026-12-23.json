@@ -16,5 +16,24 @@
     "titres_sources": [
       "300 000 € exonérés d'impôts : comment aider ses enfants à acheter un logement avant la fin du dispositif ?"
     ]
+  },
+  {
+    "titre": "Stations-service les moins chères à Paris et en Essonne le 23 décembre",
+    "texte": "Une sélection des stations-service les moins chères en carburant a été publiée pour le 23 décembre 2026 à Paris et dans l’Essonne. Ces informations permettent aux automobilistes de choisir les points de vente les plus économiques dans la région parisienne.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-23T05:43:57+00:00",
+    "titres_sources": [
+      "Prix du carburant à Paris le 23 décembre 2026 : les stations les moins chères",
+      "Prix des carburants en Essonne : voici les stations les moins chères ce mercredi 23 décembre"
+    ]
+  },
+  {
+    "titre": "146 radars du Grand Paris insuffisants pour freiner les excès de vitesse",
+    "texte": "Le Grand Paris compte 146 radars automatiques destinés à contrôler la vitesse. Cependant, les conducteurs parisiens continuent de dépasser les limites, contrecarrant les prévisions des autorités.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-23T05:43:57+00:00",
+    "titres_sources": [
+      "Excès de vitesse : malgré les 146 radars du Grand Paris, les automobilistes parisiens déjouent les pronostics"
+    ]
   }
 ]
