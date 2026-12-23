@@ -55,5 +55,26 @@
       "RSA, APL, prime d’activité, allocations familiales : voici la date de versement de la CAF en décembre",
       "CAF : une décision attendue avant le 31 décembre pourrait changer l'accès aux allocations familiales et aux APL"
     ]
+  },
+  {
+    "titre": "Un locataire doit plus de 70 000 € à cinq propriétaires",
+    "texte": "Le locataire aurait accumulé plus de 70 000 € de loyers impayés sur six ans, affectant cinq bailleurs, selon les autorités. Cette situation est qualifiée de cauchemar pour les propriétaires.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-23T07:13:40+00:00",
+    "titres_sources": [
+      "Plus de 70 000 euros de loyers impayés, cinq bailleurs floués en six ans : ce locataire est devenu le pire cauchemar des propriétaires",
+      "Plus de 70 000 euros de loyers impayés, cinq bailleurs floués en six ans : ce locataire est devenu le pire cauchemar des propriétaires",
+      "Plus de 70 000 euros de loyers impayés, cinq bailleurs floués en six ans : ce locataire est devenu le pire cauchemar des propriétaires"
+    ]
+  },
+  {
+    "titre": "Toulouse : suspension des loyers dans un immeuble de neuf logements",
+    "texte": "Les loyers seront suspendus dans un bâtiment de neuf appartements à Toulouse, les propriétaires disposant d’un an pour effectuer les travaux requis. Cette mesure vise à accélérer la mise en conformité du logement.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-23T07:13:40+00:00",
+    "titres_sources": [
+      "À Toulouse, les loyers vont être suspendus dans cet immeuble de neuf logements, les propriétaires ont un an pour réaliser les travaux",
+      "À Toulouse, les loyers vont être suspendus dans cet immeuble de neuf logements, les propriétaires ont un an pour réaliser les travaux"
+    ]
   }
 ]
