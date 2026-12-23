@@ -106,5 +106,16 @@
       "CAC 40: La Bourse de Paris s'inscrit en hausse avant l'inflation PCE aux Etats-Unis",
       "CAC 40 : La Bourse de Paris est attendue en hausse avant l'inflation PCE aux Etats-Unis"
     ]
+  },
+  {
+    "titre": "Retraits du Livret A dépassent dépôts pour 3e mois consécutif",
+    "texte": "Les retraits sur le Livret A ont dépassé les dépôts pour le troisième mois consécutif, signe d’un désengagement des épargnants. Une hausse du taux d’intérêt est attendue en février, ce qui pourrait freiner cette tendance.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-23T09:13:42+00:00",
+    "titres_sources": [
+      "France : les retraits sur le Livret A dépassent les dépôts pour le troisième mois consécutif",
+      "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A",
+      "Les Français continuent de se détourner du livret A, une hausse du taux attendue en février"
+    ]
   }
 ]
