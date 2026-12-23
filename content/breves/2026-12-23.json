@@ -158,5 +158,26 @@
       "Le Livret A toujours boudé en novembre malgré son taux à 1,7 %",
       "La fuite des dépôts sur le Livret A s'est poursuivie en novembre"
     ]
+  },
+  {
+    "titre": "Livret A : net retrait de 590 M€ en novembre",
+    "texte": "En novembre, les épargnants ont retiré 590 millions d’euros de plus qu’ils n’en ont versés sur le Livret A, poursuivant une tendance de désaffection. Ce flux net négatif se confirme chaque mois pour ce produit d’épargne réglementée.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-23T10:43:41+00:00",
+    "titres_sources": [
+      "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+      "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+      "Livret A : les retraits se poursuivent en novembre, confirmant la désaffection des Français"
+    ]
+  },
+  {
+    "titre": "PME aéronautique investit 600 k€ dans le Gers",
+    "texte": "Une petite entreprise du secteur aéronautique a annoncé un investissement de 600 000 euros pour reprendre ses activités dans le Gers. Cette opération vise à relancer la production locale de tubes destinés à Renault et Safran.",
+    "rubrique": "entreprise",
+    "publie_le": "2026-12-23T10:43:41+00:00",
+    "titres_sources": [
+      "Contrôle de tubes pour Renault et Safran : 'On a sauté le pas...' Cette PME de l'aéronautique revient dans le Gers avec 600 000 euros investis",
+      "Contrôle de tubes pour Renault et Safran : \"On a sauté le pas...\" Cette PME de l'aéronautique revient dans le Gers avec 600 000 euros investis"
+    ]
   }
 ]
