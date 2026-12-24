@@ -220,5 +220,15 @@
       "Impôts : 450 € en moyenne, attention à ce prélèvement qui sera débité juste après Noël",
       "Impôts : attention à ce prélèvement fiscal qui pourrait tomber sur votre compte bancaire juste après Noël"
     ]
+  },
+  {
+    "titre": "Débits d'impôts prévus le 28 décembre pour certains contribuables",
+    "texte": "Des prélèvements d'impôt pourraient être débités le lundi 28 décembre pour les contribuables répondant à deux critères précis. Les personnes concernées sont invitées à vérifier leur solde avant la date.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-24T13:13:38+00:00",
+    "titres_sources": [
+      "Impôts : votre compte sera débité lundi 28 décembre si vous êtes dans l'un de ces deux cas, vérifiez votre solde",
+      "Impôts : deux prélèvements peuvent tomber le lundi 28 décembre, serez-vous débité ?"
+    ]
   }
 ]
