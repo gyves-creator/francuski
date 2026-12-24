@@ -230,5 +230,15 @@
       "Impôts : votre compte sera débité lundi 28 décembre si vous êtes dans l'un de ces deux cas, vérifiez votre solde",
       "Impôts : deux prélèvements peuvent tomber le lundi 28 décembre, serez-vous débité ?"
     ]
+  },
+  {
+    "titre": "Montant de l’allocation CAF pour un célibataire sans emploi",
+    "texte": "Un célibataire sans emploi toucherait 873 € de la CAF. Le SMIC s’élève à 1 673 €, montrant un écart important entre allocation et salaire minimum.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-24T15:13:53+00:00",
+    "titres_sources": [
+      "Un célibataire sans emploi touche 873 euros via la CAF, contre 1 673 euros au Smic",
+      "Aides CAF : combien touche réellement une famille sans emploi comparé à une famille au Smic ?"
+    ]
   }
 ]
