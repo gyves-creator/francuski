@@ -37,5 +37,23 @@
       "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
       "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris"
     ]
+  },
+  {
+    "titre": "Interdiction feux d'artifice et carburant à Nantes et Saint-Nazaire",
+    "texte": "Les municipalités de Nantes et Saint‑Nazaire ont annoncé l’interdiction des feux d’artifice et de la vente de carburant de loisir jusqu’au 2 janvier. Cette mesure vise à prévenir les risques d’incendie durant la période des fêtes.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-24T06:13:55+00:00",
+    "titres_sources": [
+      "Feux d’artifice, carburant : ce qui est interdit à Nantes et Saint-Nazaire jusqu’au 2 janvier"
+    ]
+  },
+  {
+    "titre": "Escroquerie contre parents isolés bénéficiaires du RSA et de la CAF",
+    "texte": "Il semblerait qu’une escroquerie cible les parents isolés percevant le RSA ou des aides de la CAF. Les victimes pourraient voir leurs prestations compromises, les autorités étant invitées à renforcer les contrôles.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-24T06:13:55+00:00",
+    "titres_sources": [
+      "RSA, CAF, avantages… L’escroquerie au parent isolé…"
+    ]
   }
 ]
