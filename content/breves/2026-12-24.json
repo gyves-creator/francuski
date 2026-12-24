@@ -55,5 +55,24 @@
     "titres_sources": [
       "RSA, CAF, avantages… L’escroquerie au parent isolé…"
     ]
+  },
+  {
+    "titre": "Immobilier : prix 14,1 % et 21,1 % sous la moyenne à Liffré, Vitré",
+    "texte": "À Liffré, les prix de l'immobilier sont 14,1 % en dessous de la moyenne du département, tandis qu'à Vitré, ils affichent une décote de 21,1 %. Ces écarts soulignent une attractivité locale accrue.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-24T06:43:36+00:00",
+    "titres_sources": [
+      "Immobilier à Liffré : des prix inférieurs de 14,1 % au département",
+      "Immobilier à Vitré : des prix inférieurs de 21,1 % au département"
+    ]
+  },
+  {
+    "titre": "Collecte solidaire de jouets mobilise les entreprises du Calvados",
+    "texte": "Des salariés d'entreprises calvadosiennes participent à une collecte de jouets, exprimant leur satisfaction à contribuer. L'initiative vise à redistribuer les dons aux enfants nécessiteux.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-24T06:43:36+00:00",
+    "titres_sources": [
+      "\"Les salariés sont heureux de donner\" : une collecte de jouets solidaire fédère ces entreprises du Calvados"
+    ]
   }
 ]
