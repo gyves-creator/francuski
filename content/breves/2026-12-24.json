@@ -160,5 +160,25 @@
       "Retraite Agirc-Arrco : attention aux arnaques ciblant les retraités",
       "Retraite : gare aux arnaques Agirc-Arrco, voici les 4 réflexes express pour sauver votre compte"
     ]
+  },
+  {
+    "titre": "Intempéries : l'Observatoire conseille la vigilance des automobilistes",
+    "texte": "L'Observatoire national de la sécurité routière recommande aux automobilistes d'adopter une conduite prudente face aux intempéries. Il invite à réduire la vitesse et à augmenter la distance de sécurité.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-24T10:13:56+00:00",
+    "titres_sources": [
+      "Intempéries : l'Observatoire national de la sécurité routière appelle les automobilistes à la vigilance",
+      "Intempéries : les automobilistes appelés à la vigilance"
+    ]
+  },
+  {
+    "titre": "Signy-le-Petit : incertitude généralisée parmi les salariés de l'Ehpad",
+    "texte": "Les salariés de l'Ehpad Marie‑Blaise à Signy-le-Petit font état d'une incertitude totale concernant leur situation professionnelle. Aucune précision n'a été fournie sur les raisons de cette incertitude.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-24T10:13:56+00:00",
+    "titres_sources": [
+      "Signy-le-Petit : l'incertitude des salariés de l'Ehpad Marie-Blaise",
+      "Signy-le-Petit : les salariés de l'Ehpad dans l'incertitude totale"
+    ]
   }
 ]
