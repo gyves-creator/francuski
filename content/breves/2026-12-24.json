@@ -16,5 +16,26 @@
     "titres_sources": [
       "Ce qui change pour les salariés qui recevront une prime de partage de la valeur en 2027 (ou prime Macron)"
     ]
+  },
+  {
+    "titre": "Budget 2027 : hausse de la taxe foncière et PTZ élargi",
+    "texte": "Le projet de loi de finances 2027 prévoit une hausse de la taxe foncière pour les propriétaires. Le dispositif du prêt à taux zéro sera également élargi, affectant le secteur de l’immobilier locatif.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-24T05:43:37+00:00",
+    "titres_sources": [
+      "Le projet de budget 2027 prévoit une hausse de la taxe foncière",
+      "PTZ élargi, hausse de la taxe foncière, immobilier locatif... Ce qui change en 2027 pour les propriétaires"
+    ]
+  },
+  {
+    "titre": "Cours des actions Air France-KLM, Pernod Ricard, Vallourec",
+    "texte": "Les titres d'Air France-KLM, Pernod Ricard et Vallourec sont cotés sur Euronext Paris. Aucun détail de variation n’a été communiqué.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-24T05:43:37+00:00",
+    "titres_sources": [
+      "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
+      "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris"
+    ]
   }
 ]
