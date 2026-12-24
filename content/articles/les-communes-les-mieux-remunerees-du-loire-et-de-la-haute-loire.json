@@ -1,0 +1,34 @@
+{
+  "slug": "les-communes-les-mieux-remunerees-du-loire-et-de-la-haute-loire",
+  "titre": "Les communes les mieux rémunérées du Loire et de la Haute‑Loire",
+  "chapeau": "Un panorama récent recense les communes où le salaire moyen est le plus élevé dans les départements du Loire et de la Haute‑Loire. Cette information permet aux habitants d’appréhender les écarts de pouvoir d’achat au niveau local.",
+  "corps": "## Un aperçu des zones à revenu moyen élevé\nUn tableau publié recense les communes du Loire et de la Haute‑Loire où le salaire moyen se situe parmi les plus élevés. L’étude classe les localités selon le revenu moyen déclaré, sans préciser les montants exacts. Elle met en lumière les disparités intra‑régionales, avec des villes où les salaires dépassent la moyenne départementale.\n\n## Pourquoi le salaire moyen d’une commune intéresse les ménages\nLe salaire moyen d’une commune donne une indication du niveau de vie global et influence le coût du logement, les services publics et les dépenses de consommation. Dans les zones où le revenu moyen est supérieur, les prix de l’immobilier et les loyers tendent à être plus élevés, ce qui peut impacter le budget des nouveaux arrivants ou des locataires. À l’inverse, les collectivités affichant un salaire moyen plus bas peuvent bénéficier de dispositifs d’aide au logement ou de subventions locales.\n\n## Comment vérifier sa situation et celle de sa commune\nLes données de salaire moyen sont généralement publiées par l’INSEE dans ses bases de données publiques. Les habitants peuvent consulter le site officiel de l’INSEE ou le portail data.gouv.fr pour accéder aux indicateurs de revenu par commune. Les services publics locaux, comme les mairies, diffusent parfois des fiches d’information sur le pouvoir d’achat et les aides disponibles. Pour connaître les seuils d’éligibilité à certaines aides (logement social, aides familiales, etc.), il convient de se rendre sur les sites service-public.fr ou caf.fr et d’y entrer le code postal de la commune concernée.\n\n## Enjeux pour les acteurs locaux\nLes collectivités territoriales utilisent ces repères de revenu moyen pour orienter leurs politiques d’aménagement, d’attractivité économique et de soutien social. Un salaire moyen élevé peut justifier des investissements dans les transports ou les services culturels, tandis qu’un niveau plus bas peut inciter à renforcer les dispositifs d’accompagnement des ménages modestes. Les entreprises locales, quant à elles, tiennent compte du pouvoir d’achat local pour adapter leurs offres salariales et leurs stratégies de recrutement.",
+  "mots_cles": [
+    "salaire moyen",
+    "commune",
+    "Loire",
+    "Haute-Loire",
+    "pouvoir d'achat"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-24T05:13:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Transport_and_General_Workers%27_Union_office%2C_Bristol.jpg/1280px-Transport_and_General_Workers%27_Union_office%2C_Bristol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rwendland",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Transport_and_General_Workers%27_Union_office,_Bristol.jpg",
+    "legende": "Transport and General Workers' Union office, Transport House, Victoria Street, Bristol BS1 6AY.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Transport and General Workers' Union office, Bristol.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Loire et Haute-Loire. Où vivent les riches ? Panorama des communes où le salaire moyen est le plus élevé",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnpYYy16bVRhakhIbnRFSnVXbEtRNk5HQ3ZLaEVfbjZUUkYtSmdyMVJKQzAzLVJ1bFhBMHdiaE9EeHRCeTdLa0ZYRnBrc1Y1UU5EbS1oeDhwT3Y5WEhYTHlLSGlrVFVuMXl1cU9WRDVXM3RnVkVCQm1aQ0FoZXJMX1BKNFRzNWFtZUQ5S25kc1JCN2JiOEJncVVmV3dQU2dfZWZLbUFEY3EzX2t5TlhOSzhpMUQzTWdNSjlDelZRSC1hT0p6blNCREg5WThzZ3dx?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

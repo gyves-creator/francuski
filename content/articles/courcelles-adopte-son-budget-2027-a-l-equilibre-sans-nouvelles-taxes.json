@@ -1,0 +1,38 @@
+{
+  "slug": "courcelles-adopte-son-budget-2027-a-l-equilibre-sans-nouvelles-taxes",
+  "titre": "Courcelles adopte son budget 2027 à l’équilibre, sans nouvelles taxes",
+  "chapeau": "Le conseil municipal a validé le budget prévisionnel pour 2027 en maintenant l’équilibre des comptes. Aucun impôt supplémentaire n’est prévu, même si la commune prévoit l’achat de deux châteaux.",
+  "corps": "## Un budget équilibré sans hausse d’impôt\nLe conseil municipal de Courcelles a approuvé le budget de l’exercice 2027 en maintenant les recettes à leur niveau actuel et en maîtrisant les dépenses. Selon les informations communiquées, aucune nouvelle taxe n’est introduite pour financer les projets de la collectivité. Cette décision répond aux attentes des habitants qui redoutaient une pression fiscale supplémentaire face à la hausse des dépenses publiques.\n\n## Des acquisitions immobilières au programme\nParmi les postes de dépenses, le budget prévoit l’acquisition de deux châteaux. Les raisons de ces achats n’ont pas été détaillées, mais ils sont inscrits dans le cadre des investissements de la commune. Cette opération s’inscrit dans la politique d’investissement immobilier de la collectivité, qui vise à valoriser le patrimoine local et à créer de nouvelles sources de revenus ou d’activités publiques.\n\n## Implications pour les administrés\nL’absence de nouvelle taxe signifie que les contribuables de Courcelles ne verront pas leur imposition locale augmenter en 2027. Les ménages peuvent donc anticiper la même charge fiscale que l’an passé, sous réserve de la stabilité des autres paramètres budgétaires (taxe d’habitation, taxe foncière, contribution économique territoriale). Pour vérifier l’impact précis sur leur situation, les contribuables peuvent consulter le site officiel de la collectivité ou le portail service-public.fr, où les détails du budget sont publiés chaque année.\n\n## Suivi et contrôle du budget\nLe budget adopté doit être exécuté sous le contrôle du conseil municipal et du préfet, conformément aux règles de la comptabilité publique. Tout dépassement ou modification substantielle devra être soumis à l’approbation du conseil. Les habitants peuvent suivre l’évolution de la mise en œuvre du budget via les comptes rendus du conseil municipal, accessibles en ligne ou à la mairie.\n\nEn résumé, le budget 2027 de Courcelles se caractérise par son équilibre financier et l’absence de nouvelles impositions, tout en intégrant des projets d’investissement immobilier majeurs. Les résidents sont invités à consulter les documents officiels pour confirmer les détails et anticiper les éventuelles conséquences sur leurs finances locales.",
+  "mots_cles": [
+    "budget municipal",
+    "impôt local",
+    "investissement immobilier",
+    "Courcelles"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-24T05:13:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Courcelles-en-Bass%C3%A9e_mairie.jpg/1280px-Courcelles-en-Bass%C3%A9e_mairie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thor19",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Courcelles-en-Bass%C3%A9e_mairie.jpg",
+    "legende": "Mairie de Courcelles-en-Bassée. (Seine-et-Marne, région Île-de-France).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Courcelles-en-Bassée mairie.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Avenir",
+      "titre": "Courcelles adopte son budget 2027 sans nouvelles taxes malgré la hausse des dépenses",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRzVwTkkwb0N6dmhFMndfa1hiTTBiY2JZMGQ0c1NrUEd4QWdKUlYza0Z5ZEtURzhxYmVxc2gwU3FxbnhTUnp6a3ZiNlVmRlFzMjhva0dzdzdKNm0tRFRKN3Ytc0Z6RUktT3JmWE9uU1pDUU5VVjlsVnhOSldmc0pENW5sSm1pOVZaS1h3YXNLS09vdHZWQWQ1blBrMXRwa1JqWlV6aERXWWJQcEpjWFVDOVBvWS1uUWFXbGZ2elNpdnFBdkU2MlZwbWtVSmRiemJSRFpva2ZWZVNWNXFrVFNsZkxqRWpXWlJZWjNjdWkzZ0lhX25DaEtDV1YyVWNhenNXbkJKV05Paw?oc=5"
+    },
+    {
+      "media": "DHnet",
+      "titre": "Le budget 2027 de Courcelles adopté à l'équilibre, tout en achetant deux châteaux",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSTJlVGNLWHV2aF9YLUJwRm9USXVINGt0OXk0RHZ0YlZJV3IyeHZ4eEZNc3FXblBuUk9aTlpQWmJPa1JLNkN2X1YxenA4MzhBdXVJZWVfRTlaVDNvcnFLdHR3SmZJcS1mWkhPdUZ6UnVQU0FMVTJaWVpJaGdXYklzaWdDek15UHAxRkV6UWFCUFBGa09sc2VtRDBacnhkRWhScUdwR3ZDVWRHMzQ3Q3BTVHBPYm9aSFNWUWlpODlVMndEeXh4RWozejZGdGNjZkM0WXVjV3JTNDQtQWpHVTV5ZXFJTE1QdHlNdEF2enFR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
