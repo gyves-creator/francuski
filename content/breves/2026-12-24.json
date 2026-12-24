@@ -190,5 +190,25 @@
       "Nexity : Affaibli par la crise de l'immobilier, le promoteur Nexity veut céder ses résidences étudiantes pour se désendetter, le marché apprécie",
       "Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority"
     ]
+  },
+  {
+    "titre": "Nouveau taux du Plan épargne logement à 2,5 % dès 2027",
+    "texte": "Le taux du Plan épargne logement passe à 2,50 % pour les comptes ouverts à compter du 1er janvier 2027. Les PEL souscrits en 2026 conservent un taux de 2 %.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-24T12:13:38+00:00",
+    "titres_sources": [
+      "Plan épargne logement : 2,50 % pour tout PEL ouvert à partir du 1er janvier, 2 % pour ceux ouverts en 2026",
+      "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027"
+    ]
+  },
+  {
+    "titre": "Loi pérennisant l’usage des tickets-restaurant en supermarché",
+    "texte": "Une loi vient d’être promulguée, maintenant l’utilisation des tickets-restaurant dans les supermarchés. Cette mesure assure aux salariés la continuité de ce moyen de paiement pour leurs courses alimentaires.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-24T12:13:38+00:00",
+    "titres_sources": [
+      "Tickets-restaurant au supermarché : la loi est promulguée, voici ce qui va changer pour les salariés",
+      "Tickets-resto : la loi pérennisant leur utilisation au supermarché est promulguée, ce qui change pour les salariés"
+    ]
   }
 ]
