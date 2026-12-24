@@ -1,0 +1,39 @@
+{
+  "slug": "nexity-cede-ses-residences-etudiantes-studea-a-valority",
+  "titre": "Nexity cède ses résidences étudiantes Studéa à Valority",
+  "chapeau": "Le groupe Nexity, confronté à la crise du secteur immobilier, a annoncé la cession de son parc Studéa à l’opérateur Valoriy. Cette opération vise à alléger son endettement tout en assurant la continuité de l’offre de logement étudiant.",
+  "corps": "## Un contexte de tension sur le marché immobilier\nLe secteur de l’immobilier français traverse une période de difficultés, marquée par une baisse de la demande et des tensions de financement. Les promoteurs, dont Nexex, cherchent à ajuster leurs bilans pour faire face à ces pressions. Dans ce cadre, la décision de céder le portefeuille Studéa s’inscrit comme une mesure de désendettement.\n\n## La transaction entre Nexity et Valority\nNexity a indiqué son intention de transférer la totalité de ses résidences étudiantes, commercialisées sous la marque Studéa, à Valority. L’opération, annoncée le 24 décembre 2026, n’a pas encore fait l’objet de précisions chiffrées publiques. Valority, acteur spécialisé dans la gestion de logements étudiants, prendra en charge la gestion locative et la maintenance des sites concernés.\n\n## Conséquences pour les locataires et le marché\nPour les étudiants résidant déjà dans les bâtiments Studéa, le changement de gestion ne devrait pas entraîner de modification immédiate des loyers ou des conditions de bail, mais ils sont invités à se rapprocher de leur agence de gestion pour toute question. Au niveau du marché, la cession pourrait contribuer à stabiliser l’offre de logements étudiants, en maintenant la capacité d’accueil sous la responsabilité d’un opérateur dédié.\n\n## Comment vérifier son statut et ses droits\nLes locataires concernés peuvent consulter le site officiel du service public (service-public.fr) pour connaître leurs droits en matière de bail et de changement de gestionnaire. Les informations relatives aux aides au logement étudiant restent accessibles sur le site du Centre national du logement (cnaf.fr) et sur le portail du ministère du Logement. En cas de doute, il est recommandé de contacter le service client de la nouvelle entité gestionnaire ou de se rendre dans une agence locale du ministère chargé du logement.",
+  "mots_cles": [
+    "Nexity",
+    "Valority",
+    "logement étudiant",
+    "immobilier",
+    "désendettement"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-24T16:13:53+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Projet_immobilier_des_triangles-2026-a.jpg/1280px-Projet_immobilier_des_triangles-2026-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MHM55",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Projet_immobilier_des_triangles-2026-a.jpg",
+    "legende": "Bâtiments au Petit-Lancy, en cours de démolition, dans le cadre du projet immobilier dit des « triangles ».",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Projet immobilier des triangles-2026-a.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFM Bourse",
+      "titre": "Nexity : Affaibli par la crise de l'immobilier, le promoteur Nexity veut céder ses résidences étudiantes pour se désendetter, le marché apprécie",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQWlnV0gzdU91MXdUYS1EcGdDYlJ0eEI4cnNLRnV0T1FVVlJWVWVCZ0NTNTNINWRCdFVvY2liajZvNk5iTGVUQVdpai10akluS002RUgwNTJQWV9zZ0hwUmtIYnItWFpjTHlfQzJCNnpmY3FLR3NCUUJESmJ5VFlXNFN5TE40ajVYT2F6NzJDa2FHVEFHa2dxWnptM193ZFhJWHl4Y0JYXzkzdjI1MTdHc0lnS2pucXV3Um5tbXpYRUJxOUdxTFJqN2NHTklUM2lndWx0bjVYQXg1RTNsbTNEbUF1Z0lvYlIxeUxEUENDTS02c3UtUlNqdFljbDlIZ2Nud1ZQM1BGQUZtVGZRQW1VRHRsSEtSS0ZKa0MwUTB5WUlCY1RtUHBFRzJBNTBqMHZrakJlWTVB?oc=5"
+    },
+    {
+      "media": "MySweetImmo",
+      "titre": "Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGhRSVA3czR0QXFvTFdGZVBPb0JfMnFybV9QckR3NFRjSzM0V3lfN2t3RmstcmRnTWd5Y0NfdlJQVlQ0QlJHY0pHV1R2SGNpOVpybXVwN0VhUTZObEpXY1FEa0ZFYzNvRmdqbURmM3NQVEFBdjI0cEpnWUJFZE9PaG82cmtBVzRwUkRLVEF5Q3k1ZTZsVXFN?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
