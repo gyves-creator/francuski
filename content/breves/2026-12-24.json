@@ -120,5 +120,25 @@
     "titres_sources": [
       "Bientôt retraité? La récente hausse du Smic pourrait avoir un impact (positif) sur votre pension en janvier"
     ]
+  },
+  {
+    "titre": "Le CAC 40 soutenu par la trêve commerciale sino‑américaine",
+    "texte": "Le CAC 40 pourrait ouvrir en hausse, la prolongation de la trêve commerciale sino‑américaine soutenant un possible sixième jour consécutif de progression, dans le cadre du rallye de fin d’année. Ce contexte pourrait renforcer l’optimisme des investisseurs pendant la période des fêtes.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-24T09:13:42+00:00",
+    "titres_sources": [
+      "CAC 40 : à l'ouverture, Paris profite de la trêve commerciale sino-américaine prolongée",
+      "Le Cac 40 en lice pour une sixième séance de hausse, la trêve commerciale sino-américaine encourage le rally de Noël"
+    ]
+  },
+  {
+    "titre": "Un bailleur condamné en application de l'encadrement des loyers",
+    "texte": "Le bailleur pourrait interroger le jugement rendu au titre de l’encadrement des loyers, demander son appel et la réévaluation du montant à rembourser. Il solliciterait également la suspension du jugement pendant l’appel et la limitation de l’astreinte imposée pour les travaux.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-24T09:13:42+00:00",
+    "titres_sources": [
+      "Bailleur condamné au titre de l'encadrement des loyers : faire appel du jugement et faire recalculer la somme à rembourser",
+      "Bailleur condamné à faire des travaux sous astreinte : suspendre le jugement pendant l'appel et limiter l'astreinte"
+    ]
   }
 ]
