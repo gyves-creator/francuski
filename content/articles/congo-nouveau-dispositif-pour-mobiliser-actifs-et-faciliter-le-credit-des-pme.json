@@ -1,0 +1,39 @@
+{
+  "slug": "congo-nouveau-dispositif-pour-mobiliser-actifs-et-faciliter-le-credit-des-pme",
+  "titre": "Congo : nouveau dispositif pour mobiliser actifs et faciliter le crédit des PME",
+  "chapeau": "Le gouvernement congolais a présenté un mécanisme visant à rendre les machines, les stocks et les créances mobilisables pour les petites et moyennes entreprises. Cette initiative a pour objectif d’améliorer l’accès au financement bancaire pour les PME du pays.",
+  "corps": "## Un cadre destiné à libérer des garanties\nLe dispositif annoncé prévoit que les actifs matériels – notamment les machines – ainsi que les stocks et les créances commerciales puissent être mis en garantie auprès des établissements bancaires. En rendant ces éléments mobilisables, les petites et moyennes entreprises peuvent offrir aux prêteurs des garanties tangibles, ce qui devrait alléger les exigences de cautionnement habituel.\n\n## Pourquoi les PME congolaises ont besoin de ce mécanisme\nDans le contexte économique du Congo, les petites structures rencontrent souvent des difficultés à obtenir des prêts en raison d’un manque de garanties reconnues. Les banques, soucieuses de maîtriser le risque de crédit, exigent généralement des garanties réelles ou des garanties de l’État, ce qui exclut de nombreuses entreprises disposant d’actifs productifs mais peu de liquidités. En autorisant la mobilisation des machines, des stocks et des créances, le nouveau mécanisme vise à combler ce fossé entre les besoins de financement des PME et les exigences des prêteurs.\n\n## Modalités d’accès et démarches à suivre\nLes entreprises intéressées devront se rapprocher de leur établissement bancaire ou du ministère chargé de l’industrie pour connaître les conditions précises de mise en œuvre. Les procédures de valorisation des actifs, ainsi que les critères d’éligibilité, seront détaillés dans les textes réglementaires qui accompagneront le dispositif. Les PME peuvent également consulter les sites officiels tels que service-public.gouv.cg (ou l’équivalent congolais) pour vérifier les formalités à accomplir.\n\n## Perspectives et suivi du dispositif\nLe succès de cette mesure dépendra de son adoption par les banques et de la capacité des entreprises à présenter des actifs correctement évalués. Les autorités ont indiqué que le dispositif sera suivi de près afin d’ajuster les modalités en fonction des retours du terrain. Les acteurs du secteur économique, y compris les organisations patronales et les syndicats, seront invités à contribuer à l’évaluation de l’impact du mécanisme sur le financement des PME.",
+  "mots_cles": [
+    "PME",
+    "crédit bancaire",
+    "actifs mobilisables",
+    "Congo",
+    "financement"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-24T19:13:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/R%C3%A9publique_Populaire_du_Congo._%E2%80%94_Missionnaire_baptisant.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "René Desclée, (°Tournai 1868 - †Tournai 1953). Voir Base AUTOR : base biographique. → http://www2.culture.gouv.fr/public",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9publique_Populaire_du_Congo._%E2%80%94_Missionnaire_baptisant.png",
+    "legende": "République du Congo. — Légende du cliché : « Missionnaire au Congo Belge, baptisant (Albert Bufkens)». le 2 août 1925",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:République Populaire du Congo. — Missionnaire baptisant.png"
+  },
+  "sources": [
+    {
+      "media": "Sika Finance",
+      "titre": "Congo : machines, stocks et créances désormais mobilisables pour faciliter l’accès des PME au crédit",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnI2ZENnUUJiMFBHUk5Eb0JlWTFNMEdfNU9wS21YbDRRSVdsZUw1bkZCclRuRDhOUDVmNzlfMkFMZnJ0T05tTkswdjZpeUtCVE1qVlpWZ3JJeDdYaWFyczltOHRJeGdMZmtsRm0yeUdNbFl6bzNSemozem1jTkxUVzU2Y0JhLUotRjhfUUU4YWxtUVd6V3RWSXFYV05CWGNYUW1uN1pldWFxX0hsc2pNQTlwMGdjeFZBa3I4Q2tyRWlZWlVjYzNXdktEMGUyUXY4NWtFbQ?oc=5"
+    },
+    {
+      "media": "AGENCE ECOFIN",
+      "titre": "Le Congo lance un nouveau mécanisme pour faciliter l'accès des PME au crédit bancaire",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnJ6dHBCUEk3ZzFaTXc1YnBjMUh3UHFzR2RjdmxGSTlidk9aSWpKM0hOczBwOW1WZU05TFVSUzNjZkszZ2c5R1hDa2I5WkRCS05pWHBPVTVSRW5lQ3l1OGFLSTJlR3A5UHNSMmZ6MjBqLWdxbDdlLTQ0T2lLcVluYVFXLTFYek8tcXZGNHdoZ1NpQU9rNEUwcG1ja0NlUXRYcWI3cUtIczNDa2Q1V2VfbjJ2ai1QRnVVYkNUNUt6YS1obG9QX2dhZEJEbEtWVWJEbFE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

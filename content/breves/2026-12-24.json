@@ -300,5 +300,23 @@
       "'Roulez plus vite, il reste de la place au cimetière ', le message a destination des automobilistes d'un village",
       "\"Roulez plus vite, il reste de la place au cimetière \", le message a destination des automobilistes d'un village"
     ]
+  },
+  {
+    "titre": "Fonds solidaire pour réaffecter la 13e rente des retraités aisés",
+    "texte": "Selon les promoteurs, un fonds solidaire serait mis en place pour transférer la 13e rente des retraités aisés vers les jeunes confrontés aux effets de l'intelligence artificielle sur l'emploi. Cette mesure viserait à compenser les pertes de revenus de cette catégorie.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-24T19:13:46+00:00",
+    "titres_sources": [
+      "Un fonds solidaire pour reverser la 13e rente des retraités aisés aux jeunes pénalisés par l'IA sur le marché du travail"
+    ]
+  },
+  {
+    "titre": "Deux retraités s'installent au Maroc, leurs pensions les rendent riches",
+    "texte": "Deux seniors, âgés de 70 et 65 ans, ont quitté la France pour s'établir au Maroc, estimant que leurs pensions françaises les placent dans une situation de richesse locale. Leur départ illustre une tendance de retraités recherchant un coût de vie plus bas.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-24T19:13:46+00:00",
+    "titres_sources": [
+      "Agnès et Thierry, 70 et 65 ans, ont quitté la France pour s'installer au Maroc : \"Avec nos retraites françaises, ici on est considérés comme riches\""
+    ]
   }
 ]
