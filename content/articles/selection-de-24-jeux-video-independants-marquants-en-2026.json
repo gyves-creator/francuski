@@ -1,0 +1,39 @@
+{
+  "slug": "selection-de-24-jeux-video-independants-marquants-en-2026",
+  "titre": "Sélection de 24 jeux vidéo indépendants marquants en 2026",
+  "chapeau": "Deux listes récentes mettent en avant vingt‑quatre titres indépendants à ne pas manquer cette année. Elles offrent aux joueurs un aperçu des nouveautés à petit budget du secteur vidéoludique.",
+  "corps": "## Un panorama de l’offre indie en 2026\nDeux publications récentes ont recensé chacune vingt‑quatre jeux vidéo indépendants jugés incontournables pour 2026. Les deux sélections, publiées le 25 décembre, se recoupent sur le même nombre d’œuvres et visent à guider les joueurs vers des productions souvent plus modestes en termes de budget de développement, mais riches en créativité.\n\n## Pourquoi les jeux indépendants sont souvent plus accessibles financièrement\nLes titres issus du secteur indépendant sont généralement commercialisés à des prix inférieurs à ceux des productions majeures, du fait de coûts de production et de promotion plus limités. Cette différence de tarif permet aux consommateurs de diversifier leurs achats sans alourdir leur budget de loisirs. Pour vérifier le prix exact d’un jeu, il suffit de consulter les boutiques numériques officielles (Steam, Epic Games Store, GOG) ou les sites des éditeurs, où les tarifs sont affichés clairement et peuvent varier selon les promotions en cours.\n\n## Comment profiter de ces sélections sans dépasser son budget\nLes joueurs souhaitant explorer les jeux listés peuvent suivre plusieurs démarches simples :\n- Créer un compte sur les plateformes de distribution mentionnées et activer les alertes de réduction afin d’être informé des baisses de prix temporaires.\n- Consulter les pages d’information de chaque titre pour connaître les éventuelles éditions « démo » ou « early‑access », souvent proposées à un coût réduit.\n- Vérifier les offres groupées ou les bundles thématiques qui regroupent plusieurs jeux indépendants à un tarif global avantageux.\n\nEn s’appuyant sur ces outils, chaque consommateur peut adapter ses achats à ses possibilités financières tout en découvrant la diversité créative du secteur indépendant.\n\n## Où trouver des informations complémentaires\nPour obtenir des renseignements détaillés sur les jeux cités, les joueurs peuvent se rendre sur les sites officiels des éditeurs ou consulter les fiches produit des plateformes de distribution. Les forums de joueurs et les sites d’actualités spécialisés offrent également des analyses et des retours d’expérience utiles pour décider d’un achat en fonction de son budget.",
+  "mots_cles": [
+    "jeux vidéo indépendants",
+    "budget loisirs",
+    "prix jeux vidéo",
+    "sélection 2026",
+    "plateformes numériques"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-25T10:13:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/ArcadeGames.jpg/1280px-ArcadeGames.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "George Hotelling",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ArcadeGames.jpg",
+    "legende": "All that was missing was Fry's two liter bottle of Shasta and all rush mix tape. An arcade of several video game machines from the 1980's",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:ArcadeGames.jpg"
+  },
+  "sources": [
+    {
+      "media": "Big N",
+      "titre": "Les 24 jeux indépendants marquants de 2026 : notre sélection",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BdEY0ZEJVMzRUR1JQeGY1bU53eFNxVmxPVUNFXzNBWWtGX2V1NE4tbG5RVGIxaTFEOU1raVY3amhKeGJOaWxaZkZIcW41QkV2b29HdnRBcW54TVptRjh0ZzVaRWJrNnBUYXdHbWNXX0VlQWVONWdn?oc=5"
+    },
+    {
+      "media": "ActuGaming",
+      "titre": "Ces 24 jeux indépendants qu’il ne fallait pas manquer en 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXlDUlBHS2w4TFY2NnFtNTNOZzdvMGl2VFl0VkpUZnlhbTdCbmZmZHBZYzdfR2dOaElQVTExNkdaNmVaZmJ6c2ZPX1NMRDNPT1JjbGFiNFNBS3ZiNkgwV25zdnNPY21WTmM0b2cxNXg2enprS1pSSlBTeWkyNG91Tw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
