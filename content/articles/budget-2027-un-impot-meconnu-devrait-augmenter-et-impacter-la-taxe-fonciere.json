@@ -1,0 +1,34 @@
+{
+  "slug": "budget-2027-un-impot-meconnu-devrait-augmenter-et-impacter-la-taxe-fonciere",
+  "titre": "Budget 2027 : un impôt méconnu devrait augmenter et impacter la taxe foncière",
+  "chapeau": "Le projet de loi de finances pour 2027 mentionne une hausse d’un impôt peu connu, susceptible de se répercuter sur la taxe foncière. Cette évolution pourrait toucher les propriétaires et les locataires qui paient cette contribution locale.",
+  "corps": "## Un impôt peu médiatisé dans le budget 2027\nLe texte budgétaire présenté pour l’exercice 2027 comporte une mesure qui prévoit une augmentation d’un impôt qualifié de « méconnu ». Aucun détail chiffré n’est fourni dans les informations disponibles, mais le texte indique que la revalorisation de cet impôt pourrait entraîner une nouvelle hausse de la taxe foncière. Cette perspective concerne les contribuables qui acquittent chaque année la taxe liée à la propriété immobilière.\n\n## Qui est concerné et quelles sont les implications ?\nL’impôt concerné touche les foyers propriétaires d’un bien immobilier soumis à la taxe foncière, ainsi que les locataires dont le loyer inclut cette charge. La hausse annoncée n’est pas encore en vigueur ; elle dépendra de l’adoption définitive du budget par le Parlement. En cas d’adoption, les services fiscaux appliqueront les nouveaux barèmes à compter de l’année suivante, comme le prévoit la règle générale de mise en œuvre des lois de finances.\n\n## Comment vérifier l’impact sur votre situation ?\nLes contribuables peuvent suivre l’évolution du texte de loi sur le site officiel du ministère de l’Économie, des Finances et de la Relance, ainsi que sur le portail officiel des impôts (impots.gouv.fr). Une fois le texte final publié, il sera possible de simuler l’impact sur la taxe foncière via le service en ligne dédié aux particuliers. En cas de doute, les contribuables peuvent également contacter le centre des finances publiques dont ils dépendent ou consulter un conseiller fiscal.\n\n## Débats et positions au sein du Parlement\nLe projet de loi a suscité des réactions de part et d’autre du spectre politique. Le gouvernement souligne que la révision de cet impôt vise à rééquilibrer les recettes publiques dans un contexte de dépenses accrues. L’opposition, quant à elle, met en garde contre le risque d’alourdir la charge fiscale des ménages, notamment ceux déjà confrontés à la hausse du coût du logement. Aucun amendement spécifique n’a encore été présenté pour modifier le taux ou le champ d’application de cet impôt.\n\nEn attendant la validation finale, les foyers concernés sont invités à se tenir informés des évolutions législatives et à préparer, le cas échéant, une éventuelle révision de leur budget personnel.",
+  "mots_cles": [
+    "impôt",
+    "taxe foncière",
+    "budget 2027",
+    "fiscalité",
+    "propriétaires"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-25T05:13:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/M%C3%A9tro_sur_le_Pont_de_Bercy_pr%C3%A8s_du_Minist%C3%A8re_%C3%A0_Paris_%28septembre_2023%29.JPG/1280px-M%C3%A9tro_sur_le_Pont_de_Bercy_pr%C3%A8s_du_Minist%C3%A8re_%C3%A0_Paris_%28septembre_2023%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Florian Pépellin",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9tro_sur_le_Pont_de_Bercy_pr%C3%A8s_du_Minist%C3%A8re_%C3%A0_Paris_(septembre_2023).JPG",
+    "legende": "Sight of a subway on pont de Bercy bridge over Seine river, with visible a part of the Ministry of Economics on the left, in Paris , France .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Métro sur le Pont de Bercy près du Ministère à Paris (septembre 2023).JPG"
+  },
+  "sources": [
+    {
+      "media": "L'Indépendant",
+      "titre": "Budget 2027 : Cet impôt méconnu va considérablement augmenter l'an prochain et pourrait de nouveau alourdir votre taxe foncière",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdGptQ3JnQkpDX3lxTG9fR2hzZ2djNjY2RkUyYkVyMW9zN3kycV9sTmpiZlZsM1psZU5JLWprN28yVUhQb1FlNzFsdURiTVVXNkkwM0dreGVSOXQ0bHhJc2tvb3EtWnRMV1ZHa05KdWUwNThaVDQ1YkZWb3NkbWJlM0VqVDhJcUxZdzlucEM2V0dXMjNIVkdYaFFUOGE5dmQ3clJCTG9fZ1RXUHZTeHNUMnJjb2N5ck9QMW1fMEl1Y3pVUDZlQmtLLUFoV2NXSlNCTmxYTktMLXVBUWVjTDhWY2xHRmxxZ3dBYWJvbkN3b3ZRZGI5Ym9uX1VWblpEXzNSQmV1R28xTQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

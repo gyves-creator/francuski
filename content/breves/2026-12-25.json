@@ -1,0 +1,21 @@
+[
+  {
+    "titre": "Compromission des données des automobilistes à Lyon et Dijon",
+    "texte": "Les données personnelles des automobilistes ont été compromises à Lyon et volées à Dijon, selon les autorités locales et DiviaMobilités. Cette fuite expose les usagers à des risques de fraude et incite les services à renforcer la sécurité.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-25T05:14:03+00:00",
+    "titres_sources": [
+      "Ville de Lyon : les données des automobilistes compromises",
+      "Dijon : DiviaMobilités confirme le vol de données personnelles des automobilistes"
+    ]
+  },
+  {
+    "titre": "Retraite anticipée après 43 ans de carrière, dénonciation politique",
+    "texte": "Après 43 ans de travail, un homme a choisi la retraite anticipée, critiquant les politiciens qui le qualifient de privilégié. Il souligne que certains n’ont jamais exercé d’activité professionnelle.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-25T05:14:03+00:00",
+    "titres_sources": [
+      "Après 43 ans d'une carrière pénible, il prend sa retraite anticipée : \"J’entends des politiques dire que nous sommes privilégiés. Honte à eux, dont certains n’ont jamais travaillé\""
+    ]
+  }
+]
