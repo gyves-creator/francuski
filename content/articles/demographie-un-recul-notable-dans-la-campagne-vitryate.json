@@ -1,0 +1,34 @@
+{
+  "slug": "demographie-un-recul-notable-dans-la-campagne-vitryate",
+  "titre": "Démographie : un recul notable dans la campagne vitryate",
+  "chapeau": "Les données récentes mettent en évidence une baisse de la population dans les zones rurales de la région de Vitry. Cette tendance démographique s'inscrit dans un mouvement plus large touchant l'espace rural.",
+  "corps": "## Une tendance à la baisse\n\nL'analyse des indicateurs démographiques révèle une érosion de la population dans la campagne environnant Vitry. Ce phénomène, qualifié d'érosion démographique, touche spécifiquement les communes rurales de ce territoire. Bien que les chiffres exacts ne soient pas détaillés dans les informations disponibles, la direction de la courbe est clairement orientée vers une diminution du nombre d'habitants.\n\nCette évolution n'est pas isolée. Elle s'inscrit dans un contexte plus vaste où de nombreuses zones rurales françaises font face à des défis similaires. Le vieillissement de la population et le départ des jeunes vers les centres urbains sont des facteurs souvent associés à ce type de dynamique, bien que les causes précises propres à la région vitryate nécessiteraient une étude plus approfondie pour être déterminées avec certitude.\n\n## Les enjeux pour le territoire\n\nLa baisse de la population a des répercussions directes sur les services publics et l'économie locale. Moins d'habitants peuvent signifier une réduction de la base fiscale, ce qui impacte la capacité des collectivités à maintenir les équipements et les services essentiels. De plus, la demande locale pour les commerces et les services de proximité peut diminuer, modifiant le tissu économique de la campagne.\n\nPour les habitants, cette évolution démographique peut se traduire par une modification du paysage social et des interactions communautaires. Les autorités locales sont généralement amenées à adapter leurs politiques pour faire face à ces changements, qu'il s'agisse de l'urbanisme, des transports ou de l'offre de services.",
+  "mots_cles": [
+    "démographie",
+    "campagne",
+    "Vitry",
+    "population",
+    "ruralité"
+  ],
+  "rubrique": "placements",
+  "publie_le": "2026-12-25T15:17:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Vitry_Parc_de_l%27h%C3%B4tel_de_ville_%2816%29.JPG/1280px-Vitry_Parc_de_l%27h%C3%B4tel_de_ville_%2816%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Prosopee",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitry_Parc_de_l%27h%C3%B4tel_de_ville_(16).JPG",
+    "legende": "Vitry-le-François (51300 - FRANCE) : photographies Vitry-le-François (51300 - FRANCE) : Hôtel de ville (vue du parc et bassin)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vitry Parc de l'hôtel de ville (16).JPG"
+  },
+  "sources": [
+    {
+      "media": "L'Union",
+      "titre": "L’érosion démographique n’épargne pas la campagne vitryate",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR20zMlQyaUpkS2h1c3V0aF85dlhrdHNITTlUa1I0NlR5NUlaaHJTMHJuWVJ1S0hlaGdyUXpFOUtFMWVpdzJFcXB2NGJpRHljcFJKWjVKV2FwNVUzZDhfMi1KU2ZtckVfeXZwaUlDT3A3WXdUd1Bsd01ITTBfN3dpdzdDeUMzQ3VPRW9Jbktfc25JNmZhNGJZX01uZjluOTl4SThvb2FvZkx3Zw?oc=5"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b",
+  "importance": 1
+}
