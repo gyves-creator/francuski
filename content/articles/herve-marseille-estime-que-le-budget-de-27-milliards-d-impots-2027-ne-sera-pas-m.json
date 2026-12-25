@@ -1,0 +1,39 @@
+{
+  "slug": "herve-marseille-estime-que-le-budget-de-27-milliards-d-impots-2027-ne-sera-pas-m",
+  "titre": "Hervé Marseille estime que le budget de 27 milliards d’impôts 2027 ne sera pas mis en œuvre",
+  "chapeau": "Le député centriste Hervé Marseille a affirmé que le budget prévoyant 27 milliards d’euros d’impôts et taxes pour 2027 ne sera jamais appliqué. Cette déclaration intervient alors que le texte de finances n’est pas encore adopté par le Parlement.",
+  "corps": "## Une prévision politique\nHervé Marseille, député identifié comme centriste, a déclaré que le budget qui prévoit **27 milliards d’euros d’impôts et taxes pour l’année 2027** « ne sera jamais appliqué ». Cette affirmation constitue une prévision et non une mesure déjà en vigueur. Aucun texte officiel n’a confirmé que le montant serait retiré ou modifié, et le projet de loi de finances reste en cours d’examen.\n\n## Le processus d’adoption du budget\nEn France, le projet de loi de finances est présenté chaque année par le gouvernement, puis examiné successivement par l’Assemblée nationale et le Sénat. Ce n’est qu’après le vote définitif que les recettes et les dépenses prévues deviennent obligatoires. Jusqu’à ce stade, les chiffres annoncés restent des hypothèses soumises à débat parlementaire.\n\n## Implications pour les contribuables\nSi le budget était maintenu, les 27 milliards d’impôts et taxes annoncés affecteraient l’ensemble des contribuables, que ce soit via l’impôt sur le revenu, la TVA ou d’autres prélèvements. En cas de modification, les ménages pourraient voir leurs charges fiscales évoluer en fonction des décisions prises lors du vote final. Les contribuables souhaitant suivre l’évolution du texte peuvent consulter le site officiel du ministère des Finances ou le portail **service‑public.fr**, où sont publiés les projets de loi, leurs amendements et les résultats des votes.\n\n## Vérifier sa situation fiscale\nPour connaître l’impact éventuel d’un tel budget sur leur situation personnelle, les contribuables peuvent se rendre sur **impots.gouv.fr**, où sont détaillées les barèmes en vigueur, ainsi que les simulateurs de calcul d’impôt. En cas de doute, il est possible de contacter le centre des finances publiques le plus proche ou de prendre rendez‑vous avec un conseiller fiscal via les services en ligne du site officiel.\n\nCette prévision de Hervé Marseille souligne l’incertitude qui entoure encore le texte de finances 2027. Les débats parlementaires et les éventuels amendements détermineront finalement si les 27 milliards d’impôts et taxes seront effectivement mis en œuvre.",
+  "mots_cles": [
+    "impôts",
+    "budget 2027",
+    "taxes",
+    "prévision",
+    "Hervé Marseille"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-25T11:13:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Herve_Marseille-IMG_4096.jpg/1280px-Herve_Marseille-IMG_4096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rama",
+    "licence": "CC BY-SA 2.0 fr",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Herve_Marseille-IMG_4096.jpg",
+    "legende": "Hervé Marseille (SEDIF) at the 6th World Water Forum",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Herve Marseille-IMG 4096.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "27 milliards d'impôts et taxes en 2027 : ce budget «ne sera jamais appliqué», prédit le centriste Hervé Marseille",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTWU4QlE0ZUcxbXkxX3NmdGdIcFV6WC05SGtydWhUNHRKMHk1MWJYZXExS3JFbjV2LThzb1RUR2VuY041OVFfYVlIa3BielM2a3VXZjFqQXpyUXJROHFKX1JHOG8zS3QtaUVWTDZPV1FXSkloWmxCZ19DblI2TG1DYU9rRks5SjBBWHBOcTU0OUZaNklwcUVlLXdVQk4?oc=5"
+    },
+    {
+      "media": "Capital.fr",
+      "titre": "27 milliards d'impôts et taxes en 2027 : ce budget «ne sera jamais appliqué», prédit le centriste Hervé Marseille",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU2tpUExvQ3BwSGttR2N2eERMQ1lWc0FPc2ZHMmxHNHJvaWlXWWExZ19YbWEtVnJ3bVlnUVBpSHNpem1IY1U3SVN3VGhvVG9KN2ZRZ2E4V0VVam1WeDRvbjh0amRINDczbkg0UVdGYXpDck43Vm40Y3FQbU5xVDhHWlhvb0ZpUkk1VHFuOWxPS3owZGo2dEh3bG1ZQXVNaWI4QlNWanZwaWhhYk4zaEFqWF92R01kNVNHSTJKd2FHQzA5bWdZX0tra1UxZml0N29MQXRmbkhQTTJ0ak9OWUZBT190SmpFNnY5UGZmQ2Fpaw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
