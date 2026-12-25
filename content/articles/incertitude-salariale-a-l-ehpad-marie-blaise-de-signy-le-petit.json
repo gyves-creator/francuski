@@ -1,0 +1,34 @@
+{
+  "slug": "incertitude-salariale-a-l-ehpad-marie-blaise-de-signy-le-petit",
+  "titre": "Incertitude salariale à l’Ehpad Marie‑Blaise de Signy‑le‑Petit",
+  "chapeau": "Deux dépêches font état d’une incertitude généralisée parmi les salariés de l’Ehpad Marie‑Blaise à Signy‑le‑Petit. Aucun détail précis n’est fourni sur les causes ou les conséquences de cette situation.",
+  "corps": "## Une situation signalée sans précision\nDes informations publiées le 25 décembre 2026 indiquent que les employés de l’Ehpad Marie‑Blaise, situé à Signy‑le‑Petit, vivent une période d’incertitude totale concernant leur situation professionnelle. Les deux titres consultés se limitent à souligner ce climat d’inquiétude, sans préciser les raisons sous‑jacentes, ni les mesures envisagées par l’établissement ou les autorités locales.\n\n## Contexte général du secteur\nDans le secteur des établissements d’hébergement pour personnes âgées dépendantes (Ehpads), les salariés peuvent être confrontés à différents facteurs d’incertitude : renouvellement de contrats à durée déterminée, évolution des conventions collectives, réorganisations internes ou contraintes budgétaires. Ces éléments, bien que fréquents, varient d’un établissement à l’autre et dépendent des décisions de la direction, des collectivités locales et parfois des accords syndicaux.\n\n## Quels recours pour les salariés ?\nFace à une situation où les informations restent floues, les agents peuvent vérifier leur statut et leurs droits en consultant plusieurs sources officielles. Le site service‑public.fr propose des fiches pratiques sur les contrats de travail, les modalités de renouvellement et les démarches en cas de doute. Le ministère du Travail met à disposition un espace dédié aux salariés du secteur médico‑social, où il est possible de trouver les contacts des représentants du personnel et des syndicats. Enfin, la caisse de retraite complémentaire et les caisses d’allocations familiales peuvent fournir des renseignements sur les droits à la retraite ou aux aides sociales éventuelles.\n\n## Suivi de l’évolution\nAucun élément ne permet d’affirmer si des négociations sont en cours, si des mesures d’urgence ont été prises ou si une décision officielle a été annoncée. Les salariés concernés sont invités à rester attentifs aux communications internes de l’Ehpad, aux réunions d’information organisées par la direction ou les représentants du personnel, et à se rapprocher de leurs représentants syndicaux pour obtenir des précisions.\n\nEn l’absence de données chiffrées ou de dates d’application, il est recommandé de suivre les annonces officielles diffusées par la mairie de Signy‑le‑Petit ou le conseil départemental, qui sont les instances susceptibles de publier des informations complémentaires sur la situation des agents de l’établissement.",
+  "mots_cles": [
+    "Ehpad",
+    "salariés",
+    "incertitude",
+    "contrat",
+    "service-public"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-25T06:13:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Monument_aux_morts_Signy_le_Petit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Tinodela",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_aux_morts_Signy_le_Petit.JPG",
+    "legende": "Monument aux morts de Signy-le-Petit",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Monument aux morts Signy le Petit.JPG"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "Signy-le-Petit : l'incertitude des salariés de l'Ehpad Marie-Blaise",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYlc3Q0xORTZaU1hqbnpjZkY3Q1ZEMlpLY2hQaW1DX1Zjb2xyRFlQdkVsMVpnNDYxQ3VHMXVwelpGY25LSm94VnpvOHZhZEpmNFJSdWtCQ0JGeHQ4dlRHbnBERFpqVzJicTRzTVdtUDdUUFc0cHE3TE5JTHpKTHFjT0tYdVZXbEtiMUtKOUg5TXFERHM?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
