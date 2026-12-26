@@ -1,0 +1,38 @@
+{
+  "slug": "taxe-sur-les-logements-vacants-lyon-passe-a-30-puis-60-en-2027-deauville-appliqu",
+  "titre": "Taxe sur les logements vacants : Lyon passe à 30 % puis 60 % en 2027, Deauville applique le taux maximal",
+  "chapeau": "Deux municipalités françaises annoncent des mesures fiscales pour inciter à la remise en location des biens inoccupés. Lyon introduit une taxe progressive, tandis que Deauville opte pour le taux le plus élevé prévu par la loi.",
+  "corps": "## Une taxe progressive à Lyon\nLa mairie de Lyon a présenté une nouvelle imposition destinée aux logements inoccupés. Le dispositif prévoit un taux de 30 % appliqué dès l'année en cours, qui sera porté à 60 % à compter de 2027. Cette mesure s'inscrit dans la politique locale de lutte contre la vacance immobilière et vise à encourager les propriétaires à remettre leurs biens sur le marché locatif. Les contribuables concernés sont les détenteurs de logements déclarés vacants au registre municipal.\n\n## Deauville mise sur le taux maximal autorisé\nDans la même veine, la municipalité de Deauville a décidé de taxer les logements vacants au « taux maximum autorisé par la loi ». Aucun pourcentage précis n’est indiqué dans les informations disponibles, mais la décision implique l’application du plafond légal en vigueur pour ce type de prélèvement. Comme à Lyon, la cible de la mesure sont les propriétaires dont les biens restent inoccupés.\n\n## Conséquences pour les propriétaires\nCes deux initiatives modifient le cadre fiscal auquel les propriétaires de logements inoccupés doivent se conformer. En pratique, la taxe s’ajoute aux impôts locaux habituels et est calculée sur la valeur locative cadastrale du bien. Les contribuables concernés peuvent vérifier leur situation et les modalités de paiement sur les sites officiels tels que service-public.fr ou le portail de la mairie concernée. Il est également possible de se rapprocher du centre des impôts ou du service de la fiscalité locale pour obtenir des précisions sur les critères de vacance et les éventuelles exonérations.\n\n## Le débat local et les perspectives\nLes deux communes justifient leurs décisions par la nécessité de réduire le nombre de logements inoccupés, phénomène qui alourdit la pression sur le parc locatif et contribue à la hausse des loyers. Aucun retour d’opposition ou de contestation n’est mentionné dans les informations communiquées. Les mesures restent à appliquer selon les calendriers annoncés, avec la hausse du taux à Lyon prévue pour 2027. Les propriétaires devront donc anticiper l’évolution de leur charge fiscale et envisager, le cas échéant, la remise en location ou la vente de leurs biens vacants.",
+  "mots_cles": [
+    "taxe logement vacant",
+    "Lyon",
+    "Deauville",
+    "fiscalité locale"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-26T05:13:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mairie_du_5e_arrondissement_de_Lyon_%28juin_2019%29.jpg/1280px-Mairie_du_5e_arrondissement_de_Lyon_%28juin_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mairie_du_5e_arrondissement_de_Lyon_(juin_2019).jpg",
+    "legende": "Mairie du 5e arrondissement de Lyon (juin 2019).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mairie du 5e arrondissement de Lyon (juin 2019).jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie Matin",
+      "titre": "Logements vacants à Lyon : la mairie annonce une taxe aux taux de 30 % puis 60 % en 2027",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YZThuaWNEUl9rNTZVc1k5eE5fcTJCcElWaXd6ZVM2OXFHbHZhbnRxZHBNRDQ5S3c2THpMTHREanVKSzF4bWJDNUZ2cWl5cHZzN0l1V0lZSXZ5UEoyN0QzdlhNeG55UkNxUzBkR0NKNVhLd3pPRF94ZGZmLXQ?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Pour lutter contre les logements vacants, la mairie de Deauville a décidé de les taxer « au taux maximum autorisé par la loi »",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUGtjYmpaN3A0a2NLZmh6dmNsV1B5VHdld2FaTlJvMHY4eXlYZEpGU3I2ZEZtRE16VDd4cVJZNVV1NUhJSDhOWEpfV0tiTmQtNEFCbzdleDVBNTVCQ3I3czdSTUsyTnl3N1RicHNBQ0NBT21WQzd0S2VmS05vOHpIamc1ZTVweHo1R1VCTTg1LUQ2OGg1bjJzbXRoYmxVLWFfX05lWEJpV1Zmc2V5V0RibVAtRkRxWVB2WFlaSHBjV2c1M2dqOGFwa2hJamltVEM0ekZNMFB4b2xQd2FBSnNXeXR3RjcydWxJVFg5aW9jRFZtaS1pUGFTOVQtNUo4bGV2YlZadnBvOEpISkkxTHdQNUFtRnlXa3NwaHNTNkZXb1RaaW1ub0V3Y3VMRjcyT3ZpVm50M1dtbw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
