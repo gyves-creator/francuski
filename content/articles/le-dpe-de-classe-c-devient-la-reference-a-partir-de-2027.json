@@ -1,0 +1,38 @@
+{
+  "slug": "le-dpe-de-classe-c-devient-la-reference-a-partir-de-2027",
+  "titre": "Le DPE de classe C devient la référence à partir de 2027",
+  "chapeau": "À compter du 1er janvier 2027, le diagnostic de performance énergétique (DPE) de classe C sera la norme minimale pour des millions de logements. Cette évolution ne garantit pas automatiquement une consommation énergétique plus faible.",
+  "corps": "## Une nouvelle référence énergétique dès 2027\nLe 1er janvier 2027 marque l’entrée en vigueur d’une règle qui imposera la classe C du DPE comme seuil minimal pour les logements mis en vente. Cette mesure concerne plusieurs millions de biens immobiliers à travers le pays. Le DPE, qui classe les logements de A (très performant) à G (très énergivore), devra donc afficher au moins la mention C pour les transactions immobilières futures.\n\n## Implications pour les acquéreurs\nPour les personnes souhaitant acheter, la simple présence d’une étiquette C ne suffit pas à assurer que le logement consomme moins d’énergie. Le DPE reste un indicateur qui repose sur des estimations et des hypothèses de consommation, et il ne reflète pas toujours la réalité des factures. Les acquéreurs sont donc invités à rester vigilants et à vérifier les informations détaillées du diagnostic, notamment les consommations estimées en kWh/m² et les recommandations d’amélioration. Il est possible de consulter le DPE complet auprès du notaire ou du vendeur, et de croiser ces données avec les factures d’énergie déjà disponibles.\n\n## Comment s’assurer de la pertinence du DPE\nLes futurs propriétaires peuvent se rendre sur des sites publics comme service‑public.fr ou le portail officiel du ministère de la Transition écologique pour connaître les exigences légales du DPE. En cas de doute, il est recommandé de demander un audit énergétique complémentaire réalisé par un professionnel certifié. Cette démarche permet d’obtenir une vision plus précise de la performance réelle du logement et d’identifier d’éventuels travaux d’isolation ou d’amélioration des systèmes de chauffage qui ne seraient pas visibles dans le DPE de base.\n\n## Perspective globale\nCette évolution du DPE s’inscrit dans une politique plus large de réduction de la consommation énergétique du parc immobilier français. En fixant la classe C comme niveau plancher, les autorités visent à pousser progressivement le marché vers des logements plus performants, tout en laissant aux acquéreurs la responsabilité de vérifier la conformité entre l’étiquette et la consommation effective. La vigilance reste donc de mise pour éviter toute surprise sur les coûts d’énergie après l’achat.",
+  "mots_cles": [
+    "DPE",
+    "classe C",
+    "immobilier",
+    "consommation énergétique"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-26T11:13:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Paris_-_Immeubles_Agar_%282%29.jpg/1280px-Paris_-_Immeubles_Agar_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Davitof",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Immeubles_Agar_(2).jpg",
+    "legende": "Paris - Immeubles Agar, 19 rue Jean-de-La-Fontaine &amp; 9 rue Agar.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris - Immeubles Agar (2).jpg"
+  },
+  "sources": [
+    {
+      "media": "Figaro Immobilier",
+      "titre": "«Ils ont cassé le thermomètre» : pourquoi les DPE de classe C vont devenir la norme, même sans travaux dans les logements",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1JiRDFuRTR6US14WkdZSkxTZ2NfZkZyWGMwRVdDUlJnSHJ6b0poa2tEWm1yalVXVG9NN3cxb2NWTG5CZlNPWnNXbGVIUzVmQjdzbW1tRTA4d3lWRXZlRUREQzRFeUpJQW5YaWxrZHltZDA4VWVGcWZXT1RwS0Y4ZDFjUFJseTJsNmJOQVF2V3VEcmQ3em5BUG9OejZWT0tMOE5ZSVZjVGVzdmFtTUZKaVVYTmZONmFPclhHcHVEN3B3RkVkeEZCWlJGT3JacEpHWHFZVDYzbk9ranhZMVI3R2Y4U3RqQ3I1STd4THhtaHJVMFlKMmh3?oc=5"
+    },
+    {
+      "media": "Le Figaro - Gestion de patrimoine immobilier : Actualité et conseils pour la gestion de patrimoine immobilier : défiscalisation, location meublée",
+      "titre": "«Ils ont cassé le thermomètre» : pourquoi les DPE de classe C vont devenir la norme, même sans travaux dans les logements",
+      "url": "https://immobilier.lefigaro.fr/article/ils-ont-casse-le-thermometre-pourquoi-les-dpe-de-classe-c-vont-devenir-la-norme-meme-sans-travaux-dans-les-logements-20261226"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
