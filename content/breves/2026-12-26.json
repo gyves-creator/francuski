@@ -295,5 +295,26 @@
       "Immobilier en Loire-Atlantique : devenir propriétaire en payant moins cher un logement, c'est possible",
       "Immobilier en Loire-Atlantique : devenir propriétaire en payant moins cher un logement, c'est possible"
     ]
+  },
+  {
+    "titre": "Nouveau Code général des impôts rejeté en commission à l'Assemblée",
+    "texte": "Le texte visant à réformer le Code général des impôts a été écarté par la commission des finances de l'Assemblée nationale. Cette décision reporte l'examen du projet au vote en séance publique.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-26T19:43:44+00:00",
+    "titres_sources": [
+      "Assemblée nationale : le projet de nouveau Code général des impôts rejeté en commission",
+      "Nouveau Code général des impôts : le projet de loi rejeté en commission à l’Assemblée nationale",
+      "Code général des impôts : Le projet rejeté en commission"
+    ]
+  },
+  {
+    "titre": "Collectif 'Citoyens engagés pour le juste prix' alerte sur hausse du carburant",
+    "texte": "Le collectif citoyen a mis en garde contre une possible augmentation du prix du carburant, estimant qu'elle accentuerait la détresse financière des ménages. Il appelle à des mesures de régulation pour protéger le pouvoir d'achat.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-26T19:43:44+00:00",
+    "titres_sources": [
+      "Le collectif « Citoyens engagés pour le juste prix » alerte sur les risques d’une hausse du carburant",
+      "Pouvoir d’achat, carburant, budget : Le « Collectif Citoyens engagés pour le juste prix » alerte sur la détresse des ménages"
+    ]
   }
 ]
