@@ -93,5 +93,14 @@
     "titres_sources": [
       "Jean-Pierre touche 2000 euros de retraite mais dort à la rue faute de garant"
     ]
+  },
+  {
+    "titre": "CAC 40 progresse de 2,79 % pendant la semaine de Noël",
+    "texte": "Le CAC 40 aurait progressé de 2,79 % pendant la semaine de Noël. Anthropic aurait atteint un nouveau record sur ce marché.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-26T08:43:35+00:00",
+    "titres_sources": [
+      "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic"
+    ]
   }
 ]
