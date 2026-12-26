@@ -1,0 +1,39 @@
+{
+  "slug": "salaire-de-ludovic-ajorque-au-stade-brestois-ce-que-l-on-sait",
+  "titre": "Salaire de Ludovic Ajorque au Stade Brestois : ce que l’on sait",
+  "chapeau": "Le montant de la rémunération de Ludovic Ajorque, attaquant du Stade Brestois, fait l’objet de plusieurs récents dépêches. Aucun chiffre officiel n’a été publié et les modalités du contrat restent confidentielles.",
+  "corps": "## Un joueur sous les projecteurs\nDeux dépêches publiées le 26 décembre 2026 portent sur la rémunération de Ludovic Ajorque au sein du Stade Brestois. Les titres indiquent que le salaire du footballeur suscite l’intérêt des médias, mais aucun détail chiffré n’est fourni dans les résumés disponibles. Cette situation illustre la difficulté d’obtenir des informations précises sur les salaires individuels dans le football professionnel français, où les clubs ne sont pas tenus de communiquer publiquement les montants versés à leurs joueurs.\n\n## Transparence des salaires dans le football français\nEn France, les clubs de Ligue 1 et de Ligue 2 doivent déposer chaque année leurs comptes auprès de la Direction nationale du contrôle de gestion (DNCG). Ces documents comprennent les dépenses salariales globales, mais ils ne détaillent pas les rémunérations individuelles. Ainsi, le salaire d’un joueur comme Ajorque ne peut être connu que par le biais d’enquêtes journalistiques, de fuites ou d’annonces officielles de la part du club ou du joueur. Les syndicats de joueurs et les instances du football soulignent régulièrement le besoin d’une plus grande transparence afin de lutter contre les écarts de rémunération et de garantir l’équité salariale.\n\n## Comment vérifier les informations\nPour les lecteurs souhaitant s’assurer de la véracité d’éventuelles rumeurs ou chiffres publiés, plusieurs sources peuvent être consultées :\n- Le site officiel du Stade Brestois, qui publie parfois des communiqués de presse relatifs aux signatures de contrats.\n- Le site de la Ligue de Football Professionnel (LFP) et les rapports annuels du DNCG, accessibles via les plateformes gouvernementales.\n- Les bases de données publiques comme le registre du commerce ou les déclarations fiscales, qui peuvent contenir des informations agrégées sur les dépenses salariales du club.\nEn l’absence d’une annonce officielle, il convient de rester prudent face aux estimations diffusées dans la presse.\n\n## Perspectives pour les supporters\nLes supporters du Stade Brestois, tout comme les observateurs du marché des transferts, restent attentifs aux évolutions contractuelles de leurs joueurs. La visibilité sur les salaires peut influencer les attentes en termes de performances et de fidélité. Dans l’attente d’une éventuelle communication du club, le sujet continuera probablement d’alimenter les débats médiatiques autour de la gestion financière des clubs de football français.",
+  "mots_cles": [
+    "Ludovic Ajorque",
+    "Stade Brestois",
+    "salaire",
+    "football",
+    "transparence"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-26T16:13:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Classement_Stade_Brestois_29.png/1280px-Classement_Stade_Brestois_29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MFaolan",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Classement_Stade_Brestois_29.png",
+    "legende": "Tableau du classement par saison du stade brestois 29 en Ligue 1 et en Ligue 2 depuis son retour dans le monde professionnel en 2004",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Classement Stade Brestois 29.png"
+  },
+  "sources": [
+    {
+      "media": "Dosya Haber",
+      "titre": "Stade Brestois : le salaire de Ludovic Ajorque au cœur des",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFRSMllMYjl3cXlqT3ZhU215VjE1QVNzUVRqRVZHWnR2cXR4OGFpNTVpR2t5bXM2UHBpV1A5VHMzV2NpdDdPSXpIbmxKeVg2NmlRX3huYThKSmh1TUdhV3lvQi1PRnJoMjNQa3JuTktmUXVtbWNhSWZZSGxnV1MyckhFTjBOV0xnSVE1WFV6TkJHSnp1ZGNMT3RVNHdDcWc4RlE?oc=5"
+    },
+    {
+      "media": "Sportune",
+      "titre": "Salaire. Combien gagne Ludovic Ajorque avec le Stade Brestois",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmo3NG1zNUZ3di13aG9IR0FNdmJmcjZNOUx3RklTM25nLUlpcHJqZGY1MlByemJaWGdUVGZKMzI3SWpPNHp4VHB2aGlpTVo4Ymxsc0ZKQnFselRZTGpiQzRzLUloVy12a1E2T2pJMmhHdDJ3eFIzb3QwbERoVkZvOGFhX3RLVjNpNzM4QXQ5NzdtQjhGV0R2U0ttV2tlbjV5Zk81SW4yWmg2aUd1b0c0Nng4cHhCYnhCQjllWGlB?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
