@@ -1,0 +1,34 @@
+{
+  "slug": "immobilier-2026-plus-d-offres-prix-en-baisse-ventes-en-recul",
+  "titre": "Immobilier 2026 : plus d'offres, prix en baisse, ventes en recul",
+  "chapeau": "Laforêt signale une hausse de l'offre de biens immobiliers en 2026, accompagnée d’une baisse des prix et d’une diminution du nombre de transactions. Ces trois évolutions, qualifiées de paradoxes, soulèvent des interrogations pour les acquéreurs, les vendeurs et les professionnels du secteur.",
+  "corps": "## Une offre accrue face à une demande plus timide\nL’analyse publiée par le réseau d’agences Laforêt indique que le nombre de biens mis en vente a augmenté en 2026. Cette hausse de l’inventaire se traduit par une plus grande variété de logements disponibles, tant en ville que dans les zones périurbaines. Pour les acheteurs, la multiplication des annonces peut élargir les possibilités de recherche, mais elle s’accompagne d’un phénomène moins attendu : les prix affichés tendent à reculer.\n\n## Des prix à la baisse dans un contexte incertain\nLe même constat souligne une diminution des prix de vente. Cette évolution s’observe sur l’ensemble du marché, sans distinction précise de type de bien ou de localisation dans le texte fourni. Une baisse généralisée peut résulter de plusieurs facteurs macro‑économiques, tels que la contraction du crédit immobilier ou une évolution du pouvoir d’achat, même si ces éléments ne sont pas détaillés dans la source. Les acquéreurs potentiels peuvent ainsi rencontrer des opportunités de négociation, tandis que les vendeurs doivent ajuster leurs attentes.\n\n## Un ralentissement des transactions\nParadoxalement, malgré l’abondance de l’offre et la réduction des prix, le volume des ventes a diminué. Cette tendance suggère que la dynamique du marché ne se traduit pas automatiquement par une activité accrue. Les raisons de ce ralentissement ne sont pas explicitées, mais il est possible que les ménages attendent davantage de stabilité avant de s’engager, ou que les conditions de financement restent restrictives. Les professionnels de l’immobilier, dont les agents Laforêt, observent donc un environnement où la mise en relation entre vendeurs et acheteurs se fait plus difficile.\n\n## Que retenir pour son budget logement ?\nPour les particuliers, ces trois indicateurs – offre en hausse, prix en baisse, ventes en recul – invitent à une analyse prudente de leur projet immobilier. Il est recommandé de vérifier les prix pratiqués dans la zone envisagée via les sites publics d’information immobilière ou en sollicitant directement une agence. De même, les vendeurs souhaitant mettre leur bien sur le marché peuvent se renseigner sur les critères de valorisation actuels auprès des services d’information du ministère du Logement ou des chambres consulaires.\n\nEn résumé, le marché immobilier de 2026 se caractérise par un déséquilibre apparent entre l’abondance de l’offre, la tendance à la baisse des prix et la contraction du nombre de ventes, un ensemble de paramètres que chaque acteur doit prendre en compte dans la planification de son budget logement.",
+  "mots_cles": [
+    "immobilier",
+    "prix",
+    "offre",
+    "ventes",
+    "marché"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-26T19:14:18+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Maison_individuelle_en_panneau_sandwich_isolant.JPG/1280px-Maison_individuelle_en_panneau_sandwich_isolant.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arnaud 25",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maison_individuelle_en_panneau_sandwich_isolant.JPG",
+    "legende": "Exemple de maison individuelle d'architecte en panneau sandwich isolant",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Maison individuelle en panneau sandwich isolant.JPG"
+  },
+  "sources": [
+    {
+      "media": "Toute la Franchise",
+      "titre": "Plus de biens, des prix en baisse, mais moins de ventes… Laforêt décrypte les paradoxes du marché immobilier en 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLVZnWFBLT1hRQzNObUMwMUVKY3kyRG5Jb0tIQzU0NFp2dW9tc0oxN0Roa2VVc1RoXzZkc3VQVzBsU2ZuZUpVenlNZmliTVRCV2VWWnNHVUU0LUw0ZzVjYncyeDdkXzFGVkZjelVaOEo4LUxzMWpVUV9VOTBYOFNLVVBEX0ZkckU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
