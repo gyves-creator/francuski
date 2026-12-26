@@ -44,5 +44,17 @@
     "titres_sources": [
       "Mauvaise nouvelle pour les contribuables : un prélèvement fiscal tombe le 28 décembre, et beaucoup ignorent encore s'ils sont concernés"
     ]
+  },
+  {
+    "titre": "Cours des actions AXA, Alstom, Danone, Air France‑KLM et Airbus à la Bourse",
+    "texte": "Les cours des actions d’AXA, Alstom, Danone, Air France‑KLM et Airbus ont été publiés sur Euronext Paris. Ces cotations reflètent les dernières variations du marché boursier français.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-26T07:13:46+00:00",
+    "titres_sources": [
+      "AXA Cours Action CS, Cotation Bourse Euronext Paris",
+      "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "DANONE Cours Action BN, Cotation Bourse Euronext Paris",
+      "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris"
+    ]
   }
 ]
