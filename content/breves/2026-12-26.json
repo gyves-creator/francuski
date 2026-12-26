@@ -56,5 +56,23 @@
       "DANONE Cours Action BN, Cotation Bourse Euronext Paris",
       "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris"
     ]
+  },
+  {
+    "titre": "Classement des prix de l'immobilier dans 71 stations de ski alpines",
+    "texte": "Une étude a établi le classement des prix immobiliers dans 71 stations de ski des Alpes, indiquant les stations les plus onéreuses et celles où le coût du logement reste le plus abordable.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-26T07:43:38+00:00",
+    "titres_sources": [
+      "Immobilier à la montagne : Le classement des prix dans 71 stations de ski des Alpes"
+    ]
+  },
+  {
+    "titre": "Soirée cuisine au Isken Grill de Flers axée sur fraîcheur et service",
+    "texte": "Le restaurant Isken Grill de Flers a organisé une soirée dédiée à la qualité des aliments frais, au sourire du personnel et à la rapidité du service, afin de valoriser l’expérience client en cuisine.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-26T07:43:38+00:00",
+    "titres_sources": [
+      "« Aliments frais », « sourire des salariés », « rapidité du service » : une soirée dans la cuisine du restaurant Isken grill à Flers"
+    ]
   }
 ]
