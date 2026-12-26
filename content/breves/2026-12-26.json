@@ -102,5 +102,25 @@
     "titres_sources": [
       "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic"
     ]
+  },
+  {
+    "titre": "Épargne : évolution du Livret A, LEP et LDDS",
+    "texte": "Des informations circulent sur le recent changement d’orientation des livrets d’épargne. Les banques sont interpellées sur les dates de versement des intérêts du Livret A, du LEP et du LDDS.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-26T09:13:50+00:00",
+    "titres_sources": [
+      "Livret A, LDDS, assurance vie : pourquoi l’épargne change de cap",
+      "Livret A, LEP, LDDS... À quelle date mes intérêts seront-ils versés par ma banque?"
+    ]
+  },
+  {
+    "titre": "Retraités CFDT d'Alpes-de-Haute-Provence contre l’extrême droite",
+    "texte": "Les retraités affiliés à la CFDT dans les Alpes-de-Haute-Provence ont organisé une mobilisation contre la parole d’extrême droite. La manifestation vise à dénoncer les discours jugés radicalisés.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-26T09:13:50+00:00",
+    "titres_sources": [
+      "Les retraités de la CFDT des Alpes-de-Haute-Provence se mobilisent 'contre la parole d’extrême droite'",
+      "Les retraités de la CFDT des Alpes-de-Haute-Provence se mobilisent \"contre la parole d’extrême droite\""
+    ]
   }
 ]
