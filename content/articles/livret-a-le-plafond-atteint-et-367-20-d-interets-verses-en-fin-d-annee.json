@@ -1,0 +1,39 @@
+{
+  "slug": "livret-a-le-plafond-atteint-et-367-20-d-interets-verses-en-fin-d-annee",
+  "titre": "Livret A : le plafond atteint et 367,20 € d’intérêts versés en fin d’année",
+  "chapeau": "Le plafond du Livret A a été atteint, ce qui a entraîné le versement de 367,20 € d’intérêts entre le 31 décembre et le 6 janvier. Les épargnants sont invités à vérifier leur situation et à envisager d’autres solutions d’épargne si nécessaire.",
+  "corps": "## Le plafond du Livret A et le versement d’intérêts\nLe Livret A, produit d’épargne réglementé, possède un plafond de dépôt fixé par les autorités. Lorsque ce plafond est atteint, aucun nouveau versement n’est possible, mais les intérêts continuent de s’accumuler sur le capital déjà présent. Entre le 31 décembre et le 6 janvier, les titulaires dont le compte était au plafond ont reçu un total de **367,20 € d’intérêts**.\n\n## Conséquences pour les épargnants\nAtteindre le plafond signifie que les dépôts supplémentaires sont bloqués tant que le solde ne diminue pas. Les intérêts perçus restent soumis au taux en vigueur, mais ils ne sont pas réinvestis dans le Livret A tant que le plafond n’est pas libéré. Les épargnants souhaitant placer de nouvelles sommes doivent donc se tourner vers d’autres dispositifs d’épargne ou attendre que le solde du Livret A diminue, par exemple suite à un retrait ou à l’écoulement des intérêts.\n\n## Vérifier sa situation et les alternatives possibles\nIl est recommandé de consulter le relevé de compte ou d’accéder à son espace client en ligne pour confirmer que le plafond a bien été atteint. En cas de doute, les services publics tels que **service-public.fr** ou **info-retraite.fr** proposent des informations détaillées sur les règles du Livret A et les alternatives d’épargne disponibles (plan d’épargne logement, comptes à terme, etc.). Les épargnants peuvent également contacter leur agence bancaire pour obtenir des précisions sur les modalités de retrait ou de transfert de fonds.\n\n## Le débat autour du plafond du Livret A\nLe fait que le plafond ait été atteint suscite des discussions sur l’opportunité d’ajuster ce seuil. Certains acteurs évoquent la nécessité de le réviser afin de répondre aux besoins d’épargne des ménages, tandis que d’autres soulignent le rôle du plafond comme instrument de régulation. Aucun changement n’a encore été officiellement annoncé ; les propositions restent à l’étude.\n\nEn attendant d’éventuelles évolutions législatives, les titulaires du Livret A doivent simplement s’assurer que leurs comptes sont en conformité avec le plafond actuel et envisager, le cas échéant, d’autres placements adaptés à leur profil d’épargne.",
+  "mots_cles": [
+    "Livret A",
+    "plafond",
+    "intérêts",
+    "épargne",
+    "placement"
+  ],
+  "rubrique": "placements",
+  "publie_le": "2026-12-26T15:13:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Modele_livret_individuel_1906_02.jpg/1280px-Modele_livret_individuel_1906_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "France. Ministère de la guerre",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Modele_livret_individuel_1906_02.jpg",
+    "legende": "Modèle n°26 de livret individuel d'homme de troupe, défini par les dispositions générales du règlement du 20 mars 1906 sur l'administration des corps de troupe.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Modele livret individuel 1906 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "Hausse du plafond du Livret A : faut-il tout miser sur l'épargne ?",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeXpGeHVaeTNEZW9nSWNUSFpUWHhla3NScExuSFFlQ3dwUnZkYkRmRS02VE0wdWdYUWR6MTB5bFNmMTd1R2gyckhlV3pPbm9wSzNLV3EzMGVFMF9Zdl90SEJCQVJpNDZzSEZVbGVKM3BZUnJQVkZ1cnp4TDZmOVFHcGJWalVxa1hpNTF0Z0dzTlV5UWdpYUhDS2t1aXBhT3BfVnRjYXByTzR0bWxUeE1oVjcwZ2NtWlBLc2lvZm9XQU50d0NVRUZUMFktM2MxdzZ4WHRpZEJGWQ?oc=5"
+    },
+    {
+      "media": "stephanelarue.com",
+      "titre": "Livret A au plafond : 367,20 € d’intérêts tombent entre le 31 décembre et le 6 janvier",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFloN0lFZndfOUgzVC03bmFlVUY5c1BwRHQyUVE1Mk1lZGEweEd0LUJKakpGTVNYZzJZaFF0TURsR1cxTzh6a3FBNnhHU3UwWFZDcW5PUFVPeGdZa3BaUDExZ1dkMEZCUzRCREJlRlNlaWpxcXZvR3dqazhxWF91dmkwNTZNMG9JdXJjREpDNlQ3SnB6UEJBN3otQ2xfNnN4V1pBc0l1UWNhSDRaNmc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
