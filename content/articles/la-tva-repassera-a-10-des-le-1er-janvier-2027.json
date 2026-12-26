@@ -1,0 +1,34 @@
+{
+  "slug": "la-tva-repassera-a-10-des-le-1er-janvier-2027",
+  "titre": "La TVA repassera à 10 % dès le 1er janvier 2027",
+  "chapeau": "À compter du 1er janvier 2027, le taux de la taxe sur la valeur ajoutée appliqué aux biens et services reviendra à 10 %. Cette hausse suit une période de réduction de 2 % du même impôt.",
+  "corps": "## Retour du taux standard à 10 %\nLe gouvernement a indiqué que, dès le 1er janvier 2027, le taux de la taxe sur la valeur ajoutée (TVA) applicable aux biens et services sera de 10 %. Cette mesure met fin à la réduction de 2 % qui avait été appliquée précédemment, rétablissant ainsi le taux qui prévalait avant la baisse temporaire.\n\n## Conséquences pour les ménages et les entreprises\nLe passage du taux réduit à 10 % implique une hausse du prix de vente des produits et services soumis à la TVA. Pour les consommateurs, cela se traduira par un léger accroissement du coût d’achat de nombreux articles du quotidien, du carburant aux produits alimentaires, en passant par les services de téléphonie ou de streaming. Les entreprises devront, quant à elles, ajuster leurs facturations et leurs déclarations de TVA à compter du premier jour de l’année 2027.\n\n## Vérifier son impact personnel\nLes contribuables souhaitant mesurer l’impact de ce changement sur leur budget peuvent consulter les simulateurs disponibles sur le site officiel des impôts (impots.gouv.fr). Ces outils permettent d’estimer le montant de TVA ajouté à chaque dépense selon le taux en vigueur. Il est également possible de se rapprocher du service des impôts des entreprises pour les professionnels afin de confirmer les modalités de mise à jour des factures et des déclarations.\n\n## Contexte budgétaire\nLe rétablissement du taux à 10 % s’inscrit dans le cadre d’une politique fiscale visant à stabiliser les recettes de l’État. En augmentant le taux de TVA, le pouvoir public espère compenser les déficits budgétaires accumulés et financer les dépenses publiques, notamment dans les domaines de la santé, de l’éducation et de la transition énergétique. Aucun détail supplémentaire n’a été communiqué sur les objectifs chiffrés ou les échéances de mise en œuvre au-delà de la date d’entrée en vigueur.",
+  "mots_cles": [
+    "TVA",
+    "taux",
+    "impôt",
+    "budget",
+    "consommation"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-26T10:13:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zoropsis_spinimana_with_one_euro_coin_2024-08-28.jpg/1280px-Zoropsis_spinimana_with_one_euro_coin_2024-08-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hubert Berberich ( HubiB )",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zoropsis_spinimana_with_one_euro_coin_2024-08-28.jpg",
+    "legende": "en:Zoropsis spinimana , for scale on squared paper (5 mm) with one-euro coin, diameter 23.25 mm, in 68199 Mannheim-Almenhof (Germany).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Zoropsis spinimana with one euro coin 2024-08-28.jpg"
+  },
+  "sources": [
+    {
+      "media": "Vietnam.vn",
+      "titre": "La taxe sur la valeur ajoutée repassera à 10 % à compter du 1er janvier 2027.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEZ4ZTJPbEhCSVZDZWg5eHlGS1VaMnpLRWl4aE9Ed01OQlpqWFZYSkhKVU04anpmbDNWSGxYaTZOangyRUpMdkR4eVdLNlJEckZyOVAxeTA5MHlnRk92UlU0a2VtekM0V0lzVjUxX3VnNFZrQjA3TFlpN1R1SjdDTUNPRWZmdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "calendrier-des-prochains-matchs-de-la-caf-champions-league",
+  "titre": "Calendrier des prochains matchs de la CAF Champions League",
+  "chapeau": "Une série de confrontations a été annoncée pour la prochaine étape de la CAF Champions League. Les clubs africains Simba, Renaissance Berkane, Nouadhibou, Wiliete, Horoya, Maghreb Fès, MC Alger, Young Africans et Al Hilal Omdurman sont concernés.",
+  "corps": "## Des rencontres à l’échelle du continent\n\nLes cinq duels publiés font partie du calendrier officiel de la CAF Champions League, la compétition phare des clubs de football en Afrique. Chaque rencontre opposera deux équipes provenant de pays différents, reflétant la diversité géographique du tournoi. Les clubs mentionnés sont :\n\n- Simba contre Renaissance Berkane\n- Nouadhibou contre Wiliete\n- Horoya contre Maghreb Fès\n- MC Alger contre Young Africans\n- Horoya contre Al Hilal Omdurman\n\nCes matchs s’inscrivent dans le cadre de la phase éliminatoire qui suit la phase de groupes, selon le format habituel de la compétition. Aucun résultat n’a encore été communiqué, les rencontres étant encore à venir.\n\n## Implications pour les clubs et leurs supporters\n\nParticiper à la CAF Champions League représente à la fois un enjeu sportif et économique pour les clubs. La qualification permet d’accéder à des primes attribuées par la Confédération africaine de football, ainsi qu’à une visibilité accrue auprès des sponsors et des médias. Les supporters, quant à eux, attendent ces confrontations comme des moments forts de la saison, souvent accompagnés de déplacements à l’étranger ou de retransmissions télévisées.\n\nLes clubs doivent également se préparer aux exigences logistiques liées aux voyages inter‑nationaux, aux exigences de sécurité et aux normes de stade imposées par la CAF. Les instances nationales de football, ainsi que les fédérations locales, sont généralement chargées d’assurer le respect de ces exigences.\n\n## Où suivre les rencontres\n\nLes informations détaillées sur les dates, les heures et les lieux exacts des matchs sont publiées par la Confédération africaine de football et peuvent être consultées sur le site officiel de la CAF ou via les fédérations nationales concernées. Les supporters souhaitant vérifier la programmation ou connaître les modalités d’accès aux stades sont invités à se rendre sur les plateformes officielles, telles que le site de la CAF ou les sites des fédérations de football respectives.\n\nEn attendant les résultats, les clubs et leurs supporters se préparent à vivre une nouvelle étape de la compétition, qui continuera de mettre en avant le talent et la passion du football à travers le continent africain.",
+  "mots_cles": [
+    "CAF Champions League",
+    "football",
+    "clubs africains",
+    "matchs",
+    "compétition"
+  ],
+  "rubrique": "aides-social",
+  "publie_le": "2026-12-26T10:13:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Confederation_of_African_Football_%28CAF%29_Awards_2026_National_Team_of_the_Year_Trophy.jpg/1280px-Confederation_of_African_Football_%28CAF%29_Awards_2026_National_Team_of_the_Year_Trophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ei'eke",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Confederation_of_African_Football_(CAF)_Awards_2026_National_Team_of_the_Year_Trophy.jpg",
+    "legende": "CAF Award 2026 National Team of the Year Trophy on display",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Confederation of African Football (CAF) Awards 2026 National Team of the Year Trophy.jpg"
+  },
+  "sources": [
+    {
+      "media": "Méga Sports",
+      "titre": "Simba vs Renaissance Berkane : CAF Champions League",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oeVFGYnVhVFB5S1RnbS1KUWF4ZU1JdkhQNlNpNXU0bjAxZm5IR1E5TWhtUVI5U1hVRDA5RHBhbE9vX25mb0l6Z09HLUhLUmRvYVRLUWdrZ0JBRzJ1SjVKWUJ4MG4xVkF2V2o1bXNSYVBlbm9uRVlBZg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

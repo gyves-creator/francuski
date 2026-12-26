@@ -132,5 +132,25 @@
       "Agirc-Arrco : votre pension de janvier n'arrivera pas le 1er, la date du virement et le calendrier complet de 2027",
       "Agirc-Arrco : votre pension de janvier n'arrivera pas le 1er, la date du virement et le calendrier complet de 2027"
     ]
+  },
+  {
+    "titre": "RSA maintenu à 651,69 € et aucune hausse pour APL, AAH au 5 janvier 2027",
+    "texte": "Le montant du RSA reste fixé à 651,69 € à compter du 5 janvier 2027. Aucun ajustement n’est prévu pour les allocations logement, le RSA ni l’allocation aux adultes handicapés, la CAF affichant 12 dates de versement pour l’année.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-26T10:13:53+00:00",
+    "titres_sources": [
+      "Le RSA reste à 651,69 euros au 5 janvier 2027, les 12 dates de versement Caf",
+      "APL, RSA, AAH : le 5 janvier n’apporte aucune hausse, les 12 dates CAF de 2027"
+    ]
+  },
+  {
+    "titre": "Intérêts de 367,20 € générés sur le Livret A du 31 déc. au 6 janv",
+    "texte": "Le Livret A a produit 367,20 € d’intérêts entre le 31 décembre et le 6 janvier. Cette somme reflète le rendement du produit d’épargne avant toute éventuelle modification du plafond.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-26T10:13:53+00:00",
+    "titres_sources": [
+      "Hausse du plafond du Livret A : faut-il tout miser sur l'épargne ?",
+      "Livret A au plafond : 367,20 € d’intérêts tombent entre le 31 décembre et le 6 janvier"
+    ]
   }
 ]
