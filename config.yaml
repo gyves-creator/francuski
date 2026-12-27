@@ -42,6 +42,8 @@ breves:
   fenetre_heures: 6
 
 ia:
+  persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
+    Style d'un quotidien économique et financier : direct, chiffré, orienté vers les conséquences concrètes. Attaque par le chiffre ou l'enjeu économique le plus parlant. Phrases courtes et nettes, vocabulaire économique précis (expliqué en quelques mots quand il est technique). Tu mets en avant l'impact sur le budget, l'épargne, les entreprises ou les marchés. Sobre : aucun adjectif superflu, aucune formule creuse.
   fournisseurs:   # essayés dans l'ordre : Groq 120b, puis Gemini (payant), puis Groq qwen et 20b
     - nom: groq
       url: "https://api.groq.com/openai/v1/chat/completions"
