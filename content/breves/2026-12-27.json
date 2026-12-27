@@ -179,5 +179,23 @@
     "titres_sources": [
       "Dès janvier, le salaire net augmentera, mais tous les ménages n’en bénéficieront pas à la même échelle"
     ]
+  },
+  {
+    "titre": "Gardanne : une éleveuse de poules prolonge la vie de ses animaux",
+    "texte": "À Gardanne, une éleveuse de poules a décidé de donner une seconde vie à ses volailles en les réaffectant plutôt que de les abattre. Cette initiative locale n'entraîne pas de changement budgétaire notable.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-27T14:13:38+00:00",
+    "titres_sources": [
+      "\"Une retraite bien méritée\" : à Gardanne, une éleveuse de poules offre une seconde vie à ses animaux"
+    ]
+  },
+  {
+    "titre": "Safran mise sur un moteur économisant plus de 20 % de carburant",
+    "texte": "Safran affirme que son futur moteur d’avion réduira la consommation de carburant de plus de vingt pour cent, ce qui devrait diminuer les coûts d’exploitation des compagnies aériennes. Le concurrent allemand MTU conteste la portée réelle de cet avantage.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-27T14:13:38+00:00",
+    "titres_sources": [
+      "Le futur moteur d’avion de Safran promet plus de 20 % d’économie de carburant mais son concurrent allemand MTU doute de son avantage réel"
+    ]
   }
 ]
