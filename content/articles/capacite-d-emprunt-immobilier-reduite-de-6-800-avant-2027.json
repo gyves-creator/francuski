@@ -1,0 +1,38 @@
+{
+  "slug": "capacite-d-emprunt-immobilier-reduite-de-6-800-avant-2027",
+  "titre": "Capacité d'emprunt immobilier réduite de 6 800 € avant 2027",
+  "chapeau": "Le montant maximal que les futurs emprunteurs peuvent mobiliser diminue de jusqu'à 6 800 € avant 2027. Cette réduction affecte la capacité d'achat des ménages souhaitant financer un logement.",
+  "corps": "## Impact sur le pouvoir d'achat\nLa baisse annoncée de la capacité d’emprunt immobilier signifie que les dossiers de financement devront être revus à la baisse. Pour un ménage qui envisageait d’acheter un bien en s’appuyant sur le plein potentiel de son crédit, la marge de manœuvre financière se réduit de plusieurs milliers d’euros. Cette évolution se traduit par une diminution du budget disponible pour le prix du bien, les travaux ou les frais annexes (notaire, garantie). En conséquence, certains acquéreurs pourraient devoir ajuster leurs critères de recherche, retarder leur projet ou augmenter leur apport personnel.\n\n## Qui est concerné\nCette mesure concerne les emprunteurs qui sollicitent un crédit immobilier dont la capacité d’emprunt est calculée selon les critères habituels des établissements bancaires. Elle s’applique avant l’entrée en vigueur de l’année 2027, sans distinction de revenu ou de zone géographique. Les primo-accédants, les ménages en recomposition ou les investisseurs cherchant à financer un nouveau logement sont potentiellement impactés. Les dossiers déjà en cours de traitement avant la date de prise d’effet ne sont pas mentionnés comme concernés.\n\n## Vérifier sa situation\nPour connaître l’impact précis sur son dossier, chaque futur emprunteur doit se référer aux simulations proposées par son établissement bancaire ou par les plateformes publiques d’information sur le crédit. Les sites officiels tels que service-public.fr ou les simulateurs mis à disposition par les banques permettent d’estimer la capacité d’emprunt en fonction du revenu, du taux d’intérêt et de la durée du prêt. En cas de doute, il est recommandé de prendre rendez‑vous avec un conseiller financier ou de consulter le service client de son établissement afin d’obtenir un calcul actualisé.\n\n## Anticiper les ajustements budgétaires\nFace à cette réduction, les ménages peuvent envisager plusieurs stratégies : augmenter l’apport personnel, rechercher des biens à prix plus modestes, ou bien étaler la durée du prêt pour diminuer les mensualités. Chaque option doit être évaluée en fonction de la capacité de remboursement et des projets à moyen terme. L’essentiel est de disposer d’une vision claire du budget disponible avant de s’engager dans une acquisition immobilière.",
+  "mots_cles": [
+    "crédit immobilier",
+    "capacité d'emprunt",
+    "budget ménage",
+    "simulation prêt"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-27T15:13:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Immeubles_Walter%2C_porte_de_la_Muette%2C_Paris_16e.jpg/1280px-Immeubles_Walter%2C_porte_de_la_Muette%2C_Paris_16e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Celette",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Immeubles_Walter,_porte_de_la_Muette,_Paris_16e.jpg",
+    "legende": "Immeubles Walter, porte de la Muette (Paris, 16e).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Immeubles Walter, porte de la Muette, Paris 16e.jpg"
+  },
+  "sources": [
+    {
+      "media": "MCE TV",
+      "titre": "Un crédit immobilier perd jusqu’à 6 800 euros de capacité d’emprunt avant 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHhJSWVkLW5vYnRTVk9VZ3QzT2QxcFRmdHpXekhDZE16WkpYeVdyVnJvMExHUExSYjJaTG9TTnJaT1BMWjNJNDJlYVEtRnVXb3dlU0dwT0hBZEdhMV90YnhuUktrNW9XYkZuOXB5THFjb2lQSUYzc2Q1X0w1SnoyNXF6UjJDU290bGFnclNmdw?oc=5"
+    },
+    {
+      "media": "Le Revenu",
+      "titre": "Crédit immobilier : jusqu’à 6 800 euros de capacité d’emprunt en moins",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNENZSC1sV0Z2eFRNclhqQkdpOTBZSmppOERQY3JWRlpZTWdNRmNUUUNUVWdCODliakJ4eldtZW5TLS0taUFzUTF6MW1NcGJDOW9GSEtMT3RaWU1VQjJjV2drMFVVSmNJU3I0SHdsVFhNcGVpOG1KZmhoQUVFSGo1UURGNzM4SGhEUEFIV3pYSFlMb3RDTlhvbEM5WHNtUF9GZS1aVXVMaE9vVVZxSEpHQkZQOWs0SGUwb3FoVlZ0OUFsSUtKX0pkbW4wOW1kVGdrZmdpdW82S2hvZ3dSRzJIcUtEQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

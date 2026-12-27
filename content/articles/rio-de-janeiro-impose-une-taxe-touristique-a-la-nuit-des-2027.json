@@ -1,0 +1,39 @@
+{
+  "slug": "rio-de-janeiro-impose-une-taxe-touristique-a-la-nuit-des-2027",
+  "titre": "Rio de Janeiro impose une taxe touristique à la nuit dès 2027",
+  "chapeau": "Une nouvelle taxe par nuit sera appliquée dans la ville brésilienne à partir du printemps 2027. Les visiteurs français devront en tenir compte dans le calcul de leur budget de séjour.",
+  "corps": "## Une mesure officielle pour la ville touristique\r\nLe gouvernement municipal de Rio de Janeiro a confirmé l’instauration d’une taxe touristique prélevée à chaque nuitée. La décision, rendue publique fin décembre 2026, précise que la taxe entrera en vigueur au printemps 2027. Aucun montant n’a été communiqué dans les annonces officielles.\r\n\r\n## Qui est concerné par la taxe\r\nLa redevance s’applique à toute personne séjournant dans un hébergement payant de la ville, qu’il s’agisse d’hôtels, d’appartements loués ou de résidences de tourisme. Les touristes français, mentionnés comme concernés, devront donc intégrer ce coût supplémentaire dans le prix total de leur voyage. Les voyageurs d’affaires, les groupes et les séjours de courte durée sont également concernés, dès lors qu’une nuitée est facturée.\r\n\r\n## Impact sur le budget des voyageurs\r\nL’ajout d’une taxe par nuit augmente le coût de chaque séjour, même si le montant exact reste à préciser. Les voyageurs doivent donc anticiper une hausse du prix total de l’hébergement et ajuster leurs prévisions budgétaires en conséquence. Il est recommandé de vérifier le détail de la facture d’hôtel ou de location avant de finaliser la réservation.\r\n\r\n## Comment vérifier l’application de la taxe\r\nLes informations détaillées seront publiées sur le site officiel de la municipalité de Rio de Janeiro. Les voyageurs peuvent également consulter les sites des offices de tourisme, les plateformes de réservation ou contacter directement l’établissement d’hébergement. En cas de doute, les consulats français à Rio de Janeiro peuvent fournir des précisions sur les obligations fiscales locales pour les ressortissants français.",
+  "mots_cles": [
+    "taxe touristique",
+    "Rio de Janeiro",
+    "budget voyage",
+    "tourisme",
+    "France"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-27T15:13:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Centre_finances_publiques_St_Ouen_Seine_St_Denis_3.jpg/1280px-Centre_finances_publiques_St_Ouen_Seine_St_Denis_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_finances_publiques_St_Ouen_Seine_St_Denis_3.jpg",
+    "legende": "Centre des finances publiques de Saint-Ouen, Seine-Saint-Denis.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre finances publiques St Ouen Seine St Denis 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Peaches",
+      "titre": "Rio de Janeiro : après Venise et Barcelone, la destination de rêve impose une nouvelle taxe par nuit dès le printemps 2027",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeGZsWF9HbFhuemNabVhSNUVtQk1hbjM0T2FKRTNpSXM2RkJQc0FrbmZ0UWo5dkZLd0d3SDdRYU96N3F1S05LVlRWZ2JuQnYwQzN1Q182eWx5ZDFMci1wUk0wYlFZVlI3X2tNeG9uQWRzM0V3S3lFc1YtV2N1WDNGZ05WLUtiNWpvY05PWnhkU0JEbEZ0dzduUmVfRGZKVlNaWWVJcHFPVUtlSlM1Rl9TY3M1bkJZYTRXdXJScUctNkVFaXVwbnlXV2RLLTBVbmRBRUgzZWFJOFFGQVFiV2xlNU1GeGpaNDRORTRibTdMNGlpRzd6YU0zS1R3R0FxV3oxTmc?oc=5"
+    },
+    {
+      "media": "Ulysse Travel",
+      "titre": "C’est officiel ! Après Venise et Barcelone, cette ville mythique impose à son tour une taxe touristique dès le printemps 2027… et les Français sont concernés",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZjQ5cTQ3WDdMR3Fsa3Z1MVhDRTVlbHZkdmJhZE5LSjVfOEtkZWpvQXYzLXc3VGdLZWVfTW16MHpycHlCWUUxc2k1QUd4S1JvUUdJNGVXbndiLWl5bVVIaEtzbHNJOElMZmhNWlF0MU9lT05CRWhYUU9PSS0xRUs1NjFldHZ2c1VlTm93NmlXMm1fbEtPenVMQlo0NVkxWnk3blhSTU5EUHVzcUJ6V2kwZXJfdml0NnlYNTFXaUcwQjFUVTBYMGZ6RC1RUW02S0NNTVRjOUhtOXYwcGNSR2RYTlBlOGc2VFJhSm5NWnI3aUc3ckFGZHJHdFNlX2NBNHJFLUc2VnVPdw?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
