@@ -1,0 +1,39 @@
+{
+  "slug": "aucune-nouveaute-annoncee-par-la-caf-dans-les-depeches-du-27-decembre-2026",
+  "titre": "Aucune nouveauté annoncée par la CAF dans les dépêches du 27 décembre 2026",
+  "chapeau": "Les deux dépêches du 27 décembre 2026 ne contiennent que les titres d’une compétition sportive. Aucun détail relatif aux aides sociales ou à la Caisse d’allocations familiales n’est fourni.",
+  "corps": "## Absence de précisions dans les dépêches\nLes informations transmises se limitent à deux titres : « Coupe de la CAF : Le CRB se refait une santé » et « Coupe de la CAF 1998 ». Aucun résumé, aucun chiffre, aucune indication de mesures, de plafonds ou de dates d’entrée en vigueur n’est présent. En l’état, il n’est pas possible d’identifier une évolution des prestations sociales, ni un impact budgétaire pour les ménages.\n\n## Rappel du rôle de la CAF et des dispositifs en vigueur\nLa Caisse d’allocations familiales (CAF) reste l’organisme public chargé de la gestion des prestations familiales, du logement, du revenu de solidarité active (RSA) et de diverses aides au quotidien. Les principales allocations comprennent l’allocation de base familiale, la prestation d’accueil du jeune enfant, l’aide personnalisée au logement (APL) et le complément familial. Ces aides sont attribuées selon des critères de ressources, de composition du foyer et de situation de logement. Les montants, plafonds et conditions d’éligibilité sont publiés chaque année dans le cadre du budget de l’État et restent accessibles sur le site officiel service‑public.fr ou sur le portail de la CAF.\n\n## Comment vérifier d’éventuelles nouveautés\nEn l’absence d’annonce explicite, les usagers souhaitant s’assurer de la continuité ou de la modification de leurs droits peuvent consulter :\n- le site officiel de la CAF (caf.fr) pour les simulateurs et les bulletins d’information ;\n- le portail service‑public.fr qui recense les textes législatifs et réglementaires relatifs aux prestations sociales ;\n- le site impots.gouv.fr pour les éventuels changements d’imposition liés aux prestations.\nCes ressources permettent de vérifier rapidement si une réforme a été adoptée ou si de nouvelles mesures sont en cours de discussion au sein du gouvernement.\n\nEn résumé, les dépêches du 27 décembre 2026 ne comportent aucune donnée exploitable sur les aides sociales. Les bénéficiaires sont invités à se référer aux canaux officiels pour toute mise à jour de leurs droits.",
+  "mots_cles": [
+    "CAF",
+    "aides familiales",
+    "prestations sociales",
+    "budget",
+    "information officielle"
+  ],
+  "rubrique": "aides-social",
+  "publie_le": "2026-12-27T16:13:33+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Immigr%C3%A9s_alg%C3%A9riens%2C_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "R. Viollet Domaine public",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Immigr%C3%A9s_alg%C3%A9riens,_1969.jpg",
+    "legende": "Algerian immigrants, 1969. Social information: monthly bulletin for the use of social services / National Union of Family Allowance Funds, 1969.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Immigrés algériens, 1969.jpg"
+  },
+  "sources": [
+    {
+      "media": "www.horizons.dz",
+      "titre": "Coupe de la CAF: Le CRB se refait une santé",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFI5VHJiZjV1VmRSQ3gwbEU1UXJYclJxcnptbnZOS016SGJ1MG5fS2NaSHdBNUNfdl9jSjRvbWlDZFJfbWFxZFlaUEEwa2dXQ3Y0dzFHODMxVTBHaXk4bkxrU0kxcDdKaHZsbkp1UFE3Z0JqdkJQbngzV011aXBPag?oc=5"
+    },
+    {
+      "media": "tunisie-foot.com",
+      "titre": "Coupe de la CAF 1998",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZUwtY1hmRTdMSnJXQWJfcUVfaGlLR3JGcXNNR21Bd3RVSE1rdnJXRXlqLXF0RXM1US14aW11TzFNcnBDMnBSWTZEZElPbnRndzRSUzdpU29Lbl9ibHNMVWthS1Awakk3eU5LeDJFN3NaRWItVi1rcmJmb25hUU0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
