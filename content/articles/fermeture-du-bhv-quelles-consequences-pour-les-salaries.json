@@ -1,0 +1,39 @@
+{
+  "slug": "fermeture-du-bhv-quelles-consequences-pour-les-salaries",
+  "titre": "Fermeture du BHV : quelles conséquences pour les salariés",
+  "chapeau": "Le magasin historique du BHV ferme définitivement ses portes après 170 ans d'activité. Cette décision entraîne la perte d'emplois pour de nombreux salariés, qui doivent désormais se tourner vers leurs droits en matière de licenciement et d'indemnités.",
+  "corps": "## Contexte de la fermeture\nLe BHV, situé au cœur de Paris, met fin à son activité après plus d’un siècle et demi d’existence. La décision a été communiquée aux équipes et aux clients, provoquant une vague d’émotion parmi les habitués comme parmi le personnel. Aucun détail supplémentaire n’a été fourni sur les raisons précises de la fermeture.\n\n## Impact sur l'emploi\nLa cessation d’activité implique le licenciement des salariés en poste. Selon le droit du travail français, un employeur qui met fin à l’activité d’une entreprise doit respecter un préavis, verser des indemnités de licenciement et, le cas échéant, proposer un reclassement interne. Les salariés concernés pourront également être éligibles aux allocations chômage, sous réserve de remplir les conditions d’affiliation et de recherche d’emploi.\n\n## Démarches pour les salariés\nLes employés du BHV sont invités à se rapprocher de leur service des ressources humaines afin d’obtenir le détail de leur dossier de rupture de contrat, le calcul du préavis et le montant des indemnités. En parallèle, il est recommandé de créer ou d’actualiser un compte sur le site de Pôle emploi pour déclarer la perte d’emploi et initier la demande d’allocation chômage. Les informations officielles sur les droits des salariés en situation de licenciement économique sont disponibles sur service‑public.fr et sur le site du ministère du Travail.\n\n## Points de vigilance\nIl convient de vérifier la conformité du plan de sauvegarde de l’emploi (PSE) le cas échéant, ainsi que les éventuelles mesures d’accompagnement proposées par l’entreprise (formation, aide à la reconversion, etc.). Les salariés peuvent également se rapprocher de leurs représentants du personnel ou d’un syndicat pour obtenir des précisions sur les négociations en cours. En cas de doute sur le calcul des indemnités ou sur l’éligibilité aux allocations, il est possible de solliciter un conseil gratuit auprès de la DIRECCTE ou d’un point d’accès au droit.\n\nCette fermeture marque la fin d’une ère commerciale à Paris, mais elle ouvre également la voie à des dispositifs d’accompagnement pour les salariés afin de sécuriser leur transition professionnelle.",
+  "mots_cles": [
+    "BHV",
+    "fermeture",
+    "salariés",
+    "licenciement",
+    "indemnités"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-27T10:13:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Punched_pieces_of_euro_banknotes.jpg/1280px-Punched_pieces_of_euro_banknotes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "SchmiAlf",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Punched_pieces_of_euro_banknotes.jpg",
+    "legende": "For cancelling banknotes a puncher has cut a pattern of holes into banknotes. This picture shows a collection of punched pieces with a diameter of 12 mm from euro banknotes (series ES2).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Punched pieces of euro banknotes.jpg"
+  },
+  "sources": [
+    {
+      "media": "TF1 Info",
+      "titre": "Fermeture définitive du BHV après 170 ans d'existence : la tristesse des habitués et des salariés",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSkhtZnJ0WFFTemVmYjhrWlQyOWRnQ2dEYTdpUkh6aU4xMzFQU29hcDRMWkRLSWsxNUo2TXd1NGFiaWhPTXVQNVRmdC1MVHJDdWFJYTNDWlJCc3pkTUw1OEVSNzJMNV9MdlhnaS12cW9zWnVaMFhRNUZwSTR0RGotQk12SmpGaUJ5RF9kcUhBZjVtZUE2MzJTSDB6dENIZ3Z0ZDF1OVltTHlYQVlPV0xjT2pZNFVraWtfU1N3WDRlb01PYzN5M2xsaW1KTXdEdXBzaU1WZkdaVFVacnJTODRGOU1jSVlDeVlPTEUxSnN6NjVDWHdL?oc=5"
+    },
+    {
+      "media": "TF1+",
+      "titre": "\"J'en pleure\" : la tristesse des habitués et des salariés du BHV qui ferme ses portes",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMXcxTFNwY2U1WHk2U1Rfd2VfSVZEaWU3eDlzOENVT1JOZDVMb0RDSEIzNmlWYkE0ZnVjd0UyaS1LS2NWZi1RQWMtejFzeHZHMDhZMXNycm96MUZ4YVJYQ2luWDhRU2JTekRSVTR1UGVGSmVjOVpzdG1LSzE3OHZaMWNGakh6cXpZSFF5Sl9nUldGTUZRZnl5bzFSTF85cE5IZ2ZrNUZ0Q255Yjg2b3hIYkVVRXpNcTlla2hnUHBzdmM1a1RicUc0OXdxdTBNeU14TnNza3E0UWh0TmtoLVI3Qjdn?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
