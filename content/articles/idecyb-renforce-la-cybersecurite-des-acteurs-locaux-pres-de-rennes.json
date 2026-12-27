@@ -1,0 +1,39 @@
+{
+  "slug": "idecyb-renforce-la-cybersecurite-des-acteurs-locaux-pres-de-rennes",
+  "titre": "Idecyb renforce la cybersécurité des acteurs locaux près de Rennes",
+  "chapeau": "Idecyb, société spécialisée, propose aux collectivités, entreprises et associations de la région rennaise un audit pour identifier leurs vulnérabilités informatiques. Cette démarche vise à prévenir les cyber‑attaques et à protéger les budgets publics et privés.",
+  "corps": "## Un dispositif d’audit ciblé\n\nL’entreprise Idecyb intervient à proximité de Rennes pour réaliser des diagnostics de sécurité informatique. L’objectif est de repérer les failles techniques, les mauvaises configurations et les pratiques à risque au sein des systèmes d’information. Le processus s’appuie sur des outils d’analyse automatisée et des entretiens avec les responsables IT afin de produire un rapport détaillé.\n\n## Qui peut bénéficier de l’accompagnement ?\n\nLe service s’adresse aux collectivités locales, aux petites et moyennes entreprises ainsi qu’aux associations de la zone géographique concernée. Aucun critère de taille ou de secteur d’activité n’est mentionné, ce qui ouvre la possibilité à un large éventail d’organisations. Les structures intéressées peuvent contacter Idecyb directement ou via les canaux habituels de la collectivité pour demander un audit.\n\n## Implications budgétaires et prévention\n\nIdentifier une faille avant qu’elle ne soit exploitée évite des coûts de remédiation souvent plus élevés après une intrusion. Les dépenses liées à la mise en conformité, à la formation du personnel ou à la mise à jour des logiciels peuvent être planifiées dès la réception du rapport d’audit. Les acteurs concernés sont invités à vérifier les modalités de prise en charge éventuelle auprès de leurs services financiers ou de leurs partenaires institutionnels, notamment via les sites service-public.fr ou les portails dédiés aux aides à la cybersécurité.",
+  "mots_cles": [
+    "cybersécurité",
+    "audit informatique",
+    "collectivités",
+    "entreprises",
+    "Rennes"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-27T19:13:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Rennes-Place-du-Champ-Jacquet-Statue-Leperdit-Mars-2020.jpg/1280px-Rennes-Place-du-Champ-Jacquet-Statue-Leperdit-Mars-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Erwan Corre",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rennes-Place-du-Champ-Jacquet-Statue-Leperdit-Mars-2020.jpg",
+    "legende": "L'une des places les plus célèbres de la capitale bretonne avec la statue de Leperdit , maire de Rennes de février 1794 à octobre 1795.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rennes-Place-du-Champ-Jacquet-Statue-Leperdit-Mars-2020.jpg"
+  },
+  "sources": [
+    {
+      "media": "maville.com",
+      "titre": "Près de Rennes, Idecyb aide collectivités, entreprises et associations à déceler leurs failles de sécurité informatiques",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQWdPMkxRZVRsNTJUcTZhRTMwZmwyQ3lYcllsZE9NTGF6NlR6STY0YXpESWFaRS1QTkplbnkteEkxVFNVRFVycEVfYVo3eGNxbDNReE9lU0UtOVppV2NhSVEzQVBuZ3pTYllTRkVKcGtTVklqMXFLek4yV20xUzFkM1c2Zk1CbkN3TFRPSEFQUDVVZ3ptTWxFSjBxcVhheExjQ2h0YlVJMmJWajNFdWhGTG14YkFKRGJYbnpzcmIwRnEzNkZuV2pkU0xxaDNGakVETC1yYXZaYXNfWU1oZC13MUVDRnFDaHUyQW83aGE2TTBDSWFtcTc1X2dVOHV3aXpYX0tVZFRucHItUQ?oc=5"
+    },
+    {
+      "media": "Ouest-France",
+      "titre": "Près de Rennes, Idecyb aide collectivités, entreprises et associations à déceler leurs failles de sécurité informatiques",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNbk5yQldQY0lKbzFkeVhkX3RHbWdlRHJDRTRtLVdVV0lZTHloQ1NwSFlQNjVudnFnVmNEajY0TVp0VWF5MVZJc0NuS2RwdkN2clpDU0JGOTUySml5UE5RblVkOWdrajRZNjhTVWpjMUxWczJkbFFYeXc4OU1ZT1N3em12N1UtMlA0Y2tkMjl3a3A0elRkNnpkcV9pZl84bmpHRC1OaVFNVXNHa0tFdEtaOTNOalBIM0xsSnpMdHUyLWFMX1dpNVUzLVYtSU11NmVnYU1YUUhrYldXOVlhSGQ4OEJEMFEyd3ZzdmFVcHFkdHBwSkJNZ3lEUnVWUGNVTWU2TXBYTjc4RWRkN3NiZGNJT3kxZHllT3ZEOXkwY0lBeVlOT3FKU3BxWFF6Mk1pRDhkdmc4?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
