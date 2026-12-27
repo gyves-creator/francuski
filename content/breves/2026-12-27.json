@@ -85,5 +85,15 @@
       "Aix-en-Provence : le marché immobilier résiste à la hausse fiscale",
       "À Bangkok, l’immobilier de luxe résiste au ralentissement du marché"
     ]
+  },
+  {
+    "titre": "Pensions de retraite : hausse de 30 € et réversion à 274 €",
+    "texte": "En 2027, certaines pensions de retraite seront majorées de 30 € par mois. Une pension de réversion oubliée rapporte en moyenne 274 € mensuels.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-27T10:43:38+00:00",
+    "titres_sources": [
+      "Pension de retraite 2027 : qui va toucher 30 euros de plus par mois ?",
+      "Une pension de réversion oubliée rapporte 274 euros par mois en moyenne"
+    ]
   }
 ]
