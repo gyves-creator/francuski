@@ -1,0 +1,39 @@
+{
+  "slug": "resilience-des-marches-immobiliers-a-aix-en-provence-et-bangkok",
+  "titre": "Résilience des marchés immobiliers à Aix-en-Provence et Bangkok",
+  "chapeau": "Le marché immobilier d’Aix-en-Provence montre une stabilité face à une hausse fiscale, tandis que le segment du luxe à Bangkok résiste au ralentissement général du marché. Ces deux cas illustrent une capacité d’adaptation des secteurs immobiliers dans des contextes fiscaux et économiques différents.",
+  "corps": "## Aix-en-Provence : stabilité malgré la hausse fiscale\nLe 27 décembre 2026, il a été constaté que le marché immobilier d’Aix-en-Provence ne subit pas d’érosion de la demande malgré l’introduction d’une hausse fiscale. Aucun chiffre précis n’a été communiqué, mais les acteurs locaux signalent que les transactions continuent à se réaliser et que les prix restent inchangés. Cette situation implique que les acquéreurs et les vendeurs de la région ne voient pas immédiatement leur budget affecté par la nouvelle imposition. Pour vérifier l’impact d’une telle hausse sur leur situation personnelle, les contribuables peuvent consulter le service des impôts ou le site officiel du ministère des Finances.\n\n## Bangkok : le luxe maintient son dynamisme\nLe même jour, des observations ont indiqué que le secteur de l’immobilier de luxe à Bangkok demeure résilient malgré un ralentissement du marché plus large. Les ventes de biens haut de gamme continuent à se conclure, ce qui suggère que la clientèle internationale ou fortunée reste active. Aucun détail sur les volumes ou les prix n’a été fourni, mais la persistance de l’activité dans ce segment indique que les investisseurs ciblant le haut de gamme ne sont pas immédiatement exposés à la contraction du marché global. Les acheteurs potentiels souhaitant évaluer leur capacité d’achat peuvent se référer aux services de l’administration fiscale thaïlandaise ou aux plateformes officielles d’enregistrement des transactions immobilières.\n\n## Implications pour les ménages et les investisseurs\nCes deux constats, bien que géographiquement éloignés, partagent un point commun : la capacité du marché immobilier à absorber des chocs externes sans perte immédiate de dynamisme. Pour les ménages, cela signifie que les projets d’achat ou de vente peuvent se poursuivre sans devoir réviser drastiquement leurs prévisions budgétaires. Pour les investisseurs, la résistance observée dans le segment du luxe à Bangkok indique que les placements haut de gamme peuvent offrir une certaine protection contre les fluctuations macroéconomiques, tandis que la stabilité d’Aix-en-Provence montre que les zones soumises à une pression fiscale ne voient pas forcément leur attractivité diminuer.\n\nIl reste toutefois recommandé de suivre les évolutions législatives et économiques locales, notamment via les sites gouvernementaux ou les services publics compétents, afin d’ajuster au mieux son projet immobilier aux conditions en vigueur.",
+  "mots_cles": [
+    "marché immobilier",
+    "résilience",
+    "Aix-en-Provence",
+    "Bangkok",
+    "luxe"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-27T11:11:12+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG/1280px-Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Rainbow0413",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontaine_de_la_Rotonde_-_Aix-en-Provence.JPG",
+    "legende": "Fountain of the Rotonde in Aix-en-Provence",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Fontaine de la Rotonde - Aix-en-Provence.JPG"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "Aix-en-Provence : le marché immobilier résiste à la hausse fiscale",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3NzS3h4SW9pbnBLTG1CeExZdHhYRktoaFBZZkljTTF5amZrenAxQldwYUVvZG1FQmxuSlBUQVNmLVlBYkFrd3dIaUotbFE0Q29maGlwWDdkS0xlVzRxVXBWM2VUeEMyTW5xTEJPM2NOT3psQjJEM3VJNUx1UTBfX3B3UE1aRmhCWlVRTXliTXJhZFBtejgtVldEVGt5UVU4ektqdXZTbFpWUGVZbDF5cnZieTc0VlRydFFkOHUtSDlwdEU?oc=5"
+    },
+    {
+      "media": "Gavroche Thaïlande",
+      "titre": "À Bangkok, l’immobilier de luxe résiste au ralentissement du marché",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2taNkhvNUFOa0FLMURHUmV3VzE4RGtBS3BIV0ZyYm5ZYkpBX2pJWDlYYUpzVkZPcjNibDJyaG91ZVMyNmxjeEo0czhrODBpVFlXbGVIWHlaZVdRSTBicTV5MTk2MkFMZFJmWFY3LWFoTDRPVHoxcGtzazVUQlF4ZjA3RmxMN3hwaWtRa2lZWHJ0VE0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
