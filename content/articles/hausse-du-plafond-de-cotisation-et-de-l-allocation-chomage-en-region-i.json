@@ -1,0 +1,34 @@
+{
+  "slug": "hausse-du-plafond-de-cotisation-et-de-l-allocation-chomage-en-region-i",
+  "titre": "Hausse du plafond de cotisation et de l’allocation chômage en région I",
+  "chapeau": "Le plafond des cotisations à l’assurance chômage passe à 114 millions de VND par mois dans la région I. Le montant maximal de l’allocation chômage sera porté à 28,5 millions de VND par mois dès le 1er janvier 2027.",
+  "corps": "## Nouvelle base de calcul pour les employeurs et salariés\nDans la région I, le plafond des cotisations à l’assurance chômage est relevé à 114 millions de VND par mois. Cette mesure concerne l’ensemble des employeurs et des salariés assujettis au régime d’assurance chômage. Le plafond détermine la part du salaire prise en compte pour le calcul des cotisations, qui sont ensuite redistribuées sous forme d’indemnités en cas de perte d’emploi.\n\n## Augmentation du montant d’indemnisation\nÀ compter du 1er janvier 2027, le montant maximal que peut percevoir un demandeur d’emploi inscrit comme bénéficiaire de l’allocation chômage sera de 28,5 millions de VND par mois. Cette hausse s’applique aux salariés dont le revenu brut mensuel se situe au-dessus du nouveau plafond de cotisation, ainsi qu’à ceux dont le revenu est inférieur mais qui remplissent les conditions d’éligibilité au dispositif.\n\n## Qui est concerné et comment vérifier sa situation ?\nLes salariés du secteur privé, les travailleurs temporaires et les employés du secteur public relevant du régime d’assurance chômage dans la région I doivent vérifier que leurs fiches de paie reflètent le nouveau plafond de cotisation. Les employeurs, quant à eux, doivent ajuster leurs déclarations sociales en fonction du nouveau seuil. Pour s’assurer de la prise en compte de ces changements, il est recommandé de consulter le site du ministère du Travail, des Invalides et de la Société (ou le portail officiel du gouvernement vietnamien) ou de se rapprocher du bureau local de l’assurance chômage.\n\n## Impact sur le budget des ménages\nL’augmentation du plafond de cotisation peut entraîner une légère hausse des prélèvements sociaux pour les salariés dont le salaire dépasse le nouveau seuil, ce qui se traduit par une réduction marginale du revenu net. En contrepartie, le rehaussement du montant maximal d’allocation chômage offre une meilleure couverture financière aux personnes en recherche d’emploi, limitant ainsi le risque de précarité. Les ménages doivent donc anticiper une possible variation de leurs dépenses sociales tout en bénéficiant d’un filet de sécurité plus protecteur en cas de chômage.\n\nCes évolutions, déjà en vigueur pour le plafond de cotisation et votées pour le nouveau montant d’allocation, s’inscrivent dans la politique de renforcement du système de protection sociale du pays. Les bénéficiaires comme les employeurs sont invités à suivre les mises à jour officielles afin d’ajuster leurs déclarations et leurs prévisions budgétaires.",
+  "mots_cles": [
+    "chômage",
+    "cotisation",
+    "allocation",
+    "région I",
+    "VND"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-28T05:14:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Incense_in_Vietnam.jpg/1280px-Incense_in_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Trantuanviet",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Incense_in_Vietnam.jpg",
+    "legende": "Incense plays an important role in Vietnamese life. It is considered as a sacred bridge to connect the visible life of human beings and the world of heaven, earth, and gods. Photo taken in Quang Phu C",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Incense in Vietnam.jpg"
+  },
+  "sources": [
+    {
+      "media": "Laodong.vn",
+      "titre": "Le plafond des cotisations d'assurance chômage augmente à 114 millions de VND/mois dans la région I",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEhEWHZrdDJaTmwzV0o5bkxjYVdsWTRqbTItbWZJVk1xWWNlYzlfZ3pYNW1xWFB2R1lKU3hnQUdGU3A4U2NaMk8zeEx4YWhJUmdpaWVqVUZ3TEhqcTVGQlVabS00bmdTaV9lQmdWY3RHZk51OENCd3hEUEhvZFRSOS0wYW1fTS1rY0JiZnpDNXVEMVVBbDQ0YjJwQV9IcUhJNFdITlBjZ1BiWmFFR3hSRnRWTzcyQQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

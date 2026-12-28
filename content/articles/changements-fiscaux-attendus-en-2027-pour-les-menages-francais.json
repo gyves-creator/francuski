@@ -1,0 +1,39 @@
+{
+  "slug": "changements-fiscaux-attendus-en-2027-pour-les-menages-francais",
+  "titre": "Changements fiscaux attendus en 2027 pour les ménages français",
+  "chapeau": "Des révisions sont annoncées pour les impôts, les retraites, le chômage et le gaz à l’horizon janvier 2027. Plusieurs médias soulignent également des évolutions concernant l’emploi et la mobilité.",
+  "corps": "## Domaines concernés\nLes titres des dépêches indiquent que les prochains mois verront des ajustements dans plusieurs secteurs du budget des ménages. Les impôts, les régimes de retraite, les allocations chômage et les tarifs du gaz sont mentionnés comme susceptibles d’évoluer dès janvier 2027. Un autre titre ajoute que l’emploi, la mobilité et les impôts seront également au cœur des changements prévus pour l’année.\n\n## Cadre législatif et calendrier\nEn France, les réformes fiscales et sociales sont généralement présentées dans le projet de loi de finances qui doit être examiné par le Parlement avant son adoption. Jusqu’à présent, les informations disponibles se limitent à l’annonce de changements à venir ; aucune mesure n’est confirmée comme déjà en vigueur. Les textes devront donc être adoptés et publiés au Journal officiel avant d’entrer en application, conformément aux procédures habituelles.\n\n## Impact potentiel sur le portefeuille\nSans précisions chiffrées, il est difficile d’estimer l’impact exact sur le budget des ménages. Cependant, les domaines cités – impôts, retraite, chômage, énergie – représentent des postes de dépense majeurs. Toute modification de ces paramètres peut affecter le revenu disponible, le niveau d’épargne ou le coût de la vie quotidienne. Les contribuables devront suivre les publications officielles pour connaître les taux, plafonds ou seuils applicables.\n\n## Comment vérifier sa situation\nLes citoyens peuvent consulter les sites officiels pour obtenir les dernières informations :\n- **impots.gouv.fr** pour les évolutions de la fiscalité directe et indirecte ;\n- **info-retraite.fr** pour les éventuels ajustements des régimes de retraite ;\n- **service-public.fr** pour les changements relatifs aux allocations chômage et aux aides énergie ;\n- **legifrance.gouv.fr** pour le texte intégral des lois adoptées.\nIl est recommandé de vérifier régulièrement ces sources afin de préparer son budget en fonction des mesures définitives.\n\nLes acteurs économiques, syndicaux et politiques restent attentifs aux débats parlementaires, chaque partie présentant ses arguments sur l’équilibre budgétaire, la justice sociale et la compétitivité. Le suivi de ces discussions permettra aux ménages d’anticiper les ajustements à venir et d’ajuster leurs prévisions financières.",
+  "mots_cles": [
+    "impôts",
+    "retraite",
+    "chômage",
+    "gaz",
+    "budget"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-28T05:13:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Centre_finances_publiques_St_Ouen_Seine_St_Denis_4.jpg/1280px-Centre_finances_publiques_St_Ouen_Seine_St_Denis_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_finances_publiques_St_Ouen_Seine_St_Denis_4.jpg",
+    "legende": "Centre des finances publiques de Saint-Ouen, Seine-Saint-Denis.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre finances publiques St Ouen Seine St Denis 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "Économie Matin",
+      "titre": "Impôts, retraites, chômage, gaz : ce qui va changer pour votre portefeuille en janvier 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcU4xUTRkZ05YcWUyWldUSnJURHk4N3dNS3lpYW90NldmV2JLVjl3dUIzOGZpVE05Mjh2QlFzeDlhQ2phcUtrbDd5LU12WldUazRBVkNieWJ2MnJJM0c4ZGJKV2lMNU9vNUFRS0k3SkdVY1FLZ1QwaVRn?oc=5"
+    },
+    {
+      "media": "DHnet",
+      "titre": "Emploi, mobilité, impôts… Voici tout ce qui va changer pour votre portefeuille en 2027 !",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNU9GNlVKNFRJYmhKbi0zeGtZZkdLdTlqN0VEZjBFXy1BRUZ0RW1Ha19QemFUQlM5QlA5TmozZW9Nbm5yZjg4UGY4dWJ4Z0ZpNHRwa2IweGVRWko4N25ITEpBdS14elFuRUptdV9BV2F3OHNFSnFtbW8yQmdQMzVZV0tnTGNvNVRFYy0yTWZHTkhiOG1DTlNQVF9fdmRpU0NITEFfel9iVjlaeWpMMXhWalQzd2todlJSbElLQ1NKbHc0b1NrYmd6VjRJUGZqNUFYeXJTYzdsY2JpZ3k5WThRaVpzUy1DTVE0RTJpWQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
