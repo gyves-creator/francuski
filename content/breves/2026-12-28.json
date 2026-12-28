@@ -102,5 +102,25 @@
       "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux",
       "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux"
     ]
+  },
+  {
+    "titre": "CAC 40 ouvre à 8 376 points, en dessous de l’objectif de 8 400",
+    "texte": "Le CAC 40 a ouvert à 8 376 points, soit une baisse de 0,1 % par rapport à l’objectif de 8 400 points. La performance se fait malgré les tensions géopolitiques.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-28T09:13:36+00:00",
+    "titres_sources": [
+      "Ouverture Paris : le CAC 40 vise les 8.400 points malgré les tensions géopolitiques...",
+      "Le CAC 40 perd 0,1%, à 8.376 points après l'ouverture"
+    ]
+  },
+  {
+    "titre": "CAC 40 pourrait voir sa hausse stoppée après restrictions sur les puces et menace Cuba",
+    "texte": "Le CAC 40 continue de progresser malgré les tensions autour des puces. Il pourrait toutefois voir sa série de hausses interrompue après que les États‑Unis ont officialisé les restrictions sur les puces et annoncé une frappe contre Cuba.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-28T09:13:36+00:00",
+    "titres_sources": [
+      "Le Cac 40 résiste aux tensions autour des puces, Trump annonce une frappe contre Cuba",
+      "Le Cac 40 risque d'interrompre sa série de hausses, Trump laisse les restrictions sur les puces devenir loi et annonce une frappe contre Cuba"
+    ]
   }
 ]
