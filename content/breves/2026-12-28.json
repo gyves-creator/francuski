@@ -243,5 +243,24 @@
       "Taxe sur les logements vacants à Paris : doublement des taux dès 2027",
       "« Lutter contre la spéculation immobilière » : la taxe sur les logements vacants à Paris va doubler au 1er janvier"
     ]
+  },
+  {
+    "titre": "Salaire minimum relevé au 1er janvier 2027, nouvelles aides aux ménages",
+    "texte": "Le salaire minimum augmentera dès le 1 janvier 2027, entraînant une hausse du revenu des salariés les plus modestes. Parallèlement, le gouvernement élargira les dispositifs d’aide aux ménages, ce qui affectera les budgets des entreprises et des travailleurs.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-28T14:43:41+00:00",
+    "titres_sources": [
+      "À compter du 1er janvier 2027 : augmentation du salaire minimum, élargissement des politiques de soutien aux citoyens.",
+      "Augmentation du salaire minimum à compter du 1er janvier 2027 : à quoi les travailleurs et les entreprises doivent-ils être attentifs ?"
+    ]
+  },
+  {
+    "titre": "Propriétaires face à l’incertitude fiscale en 2027",
+    "texte": "Les propriétaires s’interrogent sur la taxe d’habitation, la taxe foncière et les résidences secondaires pour 2027, huit questions principales étant soulevées. Le flou du projet de loi logement et l’incertitude électorale aggravent leurs perspectives de pouvoir d’achat.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-28T14:43:41+00:00",
+    "titres_sources": [
+      "Taxe d’habitation, taxe foncière, résidences secondaires… : ces 8 questions qui inquiètent les propriétaires pour 2027"
+    ]
   }
 ]
