@@ -1,0 +1,38 @@
+{
+  "slug": "smic-conges-et-arrets-maladie-quels-changements-attendus-en-2026",
+  "titre": "SMIC, congés et arrêts maladie : quels changements attendus en 2026",
+  "chapeau": "Deux bulletins publiés le 28 décembre 2026 annoncent des évolutions du salaire minimum, des congés payés et du cadre des arrêts maladie. Aucun détail chiffré n’est fourni dans ces dépêches.",
+  "corps": "## SMIC : procédure de révision\nLe salaire minimum légal, le SMIC, fait l’objet chaque année d’une revalorisation décidée par le gouvernement après consultation du Conseil économique, social et environnemental. La mise à jour intervient généralement au 1er janvier, suivant les indicateurs d’inflation et de pouvoir d’achat. Les deux bulletins mentionnent une évolution du SMIC en 2026, mais ne précisent ni le taux d’augmentation ni le nouveau montant. Pour connaître le montant officiel, les salariés peuvent consulter le site du ministère du Travail ou le service-public.fr, où le décret de fixation du SMIC est publié.\n\n## Congés payés : éventuelle évolution\nLes bulletins indiquent également des changements concernant les congés payés. La législation actuelle prévoit un droit à cinq semaines de congés annuels pour un temps plein, avec des dispositions particulières pour les secteurs soumis à des conventions collectives. Toute modification du nombre de jours ou des modalités d’acquisition doit être portée par un texte de loi ou un décret. Les salariés souhaitant vérifier leurs droits en 2026 sont invités à se référer aux informations diffusées sur le site du ministère du Travail ou à interroger leur service des ressources humaines.\n\n## Arrêts maladie : cadre actuel et perspectives\nConcernant les arrêts maladie, les bulletins signalent une révision du dispositif. Le régime actuel prévoit le versement d’indemnités journalières par la Sécurité sociale dès le deuxième jour d’arrêt, sous condition d’affiliation et de prescription médicale. Des ajustements peuvent porter sur le taux de prise en charge, la durée maximale ou les modalités de contrôle. Aucun chiffre n’est indiqué dans les dépêches. Les assurés peuvent vérifier leur situation et les éventuelles nouveautés sur le site ameli.fr ou en contactant leur caisse primaire d’assurance maladie.\n\n## Comment s’informer concrètement\nEn l’absence de précisions chiffrées, les personnes concernées doivent se tourner vers les sources officielles. Le site service-public.fr recense les textes législatifs et réglementaires relatifs au SMIC, aux congés payés et aux arrêts maladie. Le ministère du Travail publie également des communiqués de presse détaillant les évolutions prévues chaque année. Enfin, les représentants syndicaux et les organisations patronales sont régulièrement consultés lors de l’élaboration de ces mesures, et leurs positions sont généralement relayées dans les comptes rendus officiels.\n\nEn résumé, les deux bulletins annoncent des modifications du cadre salarial et des droits liés aux congés et aux arrêts maladie pour 2026, sans fournir de données précises. Les salariés et employeurs sont invités à consulter les sites gouvernementaux pour obtenir les informations définitives dès leur publication officielle.",
+  "mots_cles": [
+    "SMIC",
+    "congés payés",
+    "arrêts maladie",
+    "législation travail"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-28T16:13:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Santetravail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Toxicotravail",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Santetravail.jpg",
+    "legende": "Organigramme de la prévention en santé au travail en France",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Santetravail.jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo Actualités",
+      "titre": "Smic, congés, arrêts maladie... Tout ce qui a changé en 2026 dans le monde du travail",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPekZ2TEt3U2JsYUJsZng1WGlPcDdSUmo2N01fNnBHTTFDT2F6aE93VEFzcnk1UmcxUU9mSEI1dW1OVnZiQUVpTWduOXdfQjFUcDhwUExBLVA5Rk5ickIwR2JadWhkTlp3Qjc5WUpwMDBuN0xnbDdkTElSSDVNT20zUVRZRmtKcUFQQ29mNFBBSlI0Mi1zaE5MOHFXVQ?oc=5"
+    },
+    {
+      "media": "20 Minutes",
+      "titre": "Smic, congés, arrêts maladie... Tout ce qui a changé en 2026 dans le monde du travail",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2hyR3lTTXJVX18ybGRGZnl6SDY2cC1PWHlrQUpRejJVazYxMFQwZkVGSko0S1RhbjRxQ3BULTdMbTMzUDhWaktKNk5KeTVJd05TSXBYNGRoYm1KeXlPU05vZTVQcjJWc19ZT3J0ZGttYmJNSWN4REgtVFNTbF9jeFk0QWNvQzhIbDZDVExOVkZYT3RCQWNYenU4MlpoSWc1N0JET3hwMGNQUTA?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
