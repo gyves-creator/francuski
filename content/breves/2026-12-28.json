@@ -55,5 +55,24 @@
     "titres_sources": [
       "Bourgoin-Jallieu : la mairie rachète des commerces puis les loue à des loyers modérés pour dynamiser le centre-ville"
     ]
+  },
+  {
+    "titre": "Fonds en euros annonce un rendement de 3,40 % pour 2026",
+    "texte": "Un fonds en euros a indiqué un taux de 3,40 % pour 2026, un niveau que les autres fonds en euros devraient suivre. Cette performance augmente le rendement attendu des contrats d'assurance vie.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-28T07:13:40+00:00",
+    "titres_sources": [
+      "Assurance vie : un premier fonds en euros annonce 3,40% pour 2026, ce que les autres devraient rapporter",
+      "Assurance vie : un premier fonds en euros annonce 3,40% pour 2026, ce que les autres devraient rapporter"
+    ]
+  },
+  {
+    "titre": "Abattement fiscal retraite 2027 plafonné à 1 000 €",
+    "texte": "L'abattement fiscal applicable aux produits d'épargne retraite sera limité à 1 000 € à compter de 2027, réduisant l'avantage fiscal des épargnants. Cette restriction diminue le gain net possible sur les versements.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-28T07:13:40+00:00",
+    "titres_sources": [
+      "Retraite 2027 : avec l’abattement fiscal plafonné à 1000 euros, combien allez-vous réellement perdre ?"
+    ]
   }
 ]
