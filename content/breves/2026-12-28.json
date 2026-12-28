@@ -331,5 +331,25 @@
       "Suppression de postes à France Travail : les salariés en colère",
       "Suppression de postes à France Travail : les salariés en colère"
     ]
+  },
+  {
+    "titre": "Ronaldo pourrait envisager la retraite en 2027",
+    "texte": "Cristiano Ronaldo n’a pas encore tranché sur sa retraite, mais il évoque la possibilité de se retirer en 2027 après la demande de son épouse. Cette perspective pourrait influencer ses engagements contractuels.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-28T19:43:40+00:00",
+    "titres_sources": [
+      "Cristiano Ronaldo n'a pas encore décidé de prendre sa retraite",
+      "Ronaldo : « Ma femme m'a demandé de prendre ma retraite, et je rêve de cela en 2027 »"
+    ]
+  },
+  {
+    "titre": "Taxe GEMAPI pourrait grimper de 50 % en 2027",
+    "texte": "La taxe locale GEMAPI, peu connue, pourrait être revalorisée de 50 % dès 2027, selon les services fiscaux. Cette hausse impacterait le budget des collectivités et des usagers des services d’assainissement.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-28T19:43:40+00:00",
+    "titres_sources": [
+      "La taxe GEMAPI, cet impôt qui va augmenter en 2027",
+      "Impôts: cette taxe méconnue pourra augmenter de 50% en 2027, combien allez-vous payer?"
+    ]
   }
 ]
