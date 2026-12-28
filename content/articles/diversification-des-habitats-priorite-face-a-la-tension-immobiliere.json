@@ -1,0 +1,38 @@
+{
+  "slug": "diversification-des-habitats-priorite-face-a-la-tension-immobiliere",
+  "titre": "Diversification des habitats, priorité face à la tension immobilière",
+  "chapeau": "Le marché immobilier reste sous tension. Les acteurs du secteur placent la diversification des habitats en tête des priorités.",
+  "corps": "## Contexte du marché immobilier\nLe secteur du logement fait face à une tension persistante, caractérisée par une offre insuffisante face à une demande soutenue. Cette situation se traduit par une hausse des prix d’achat et de location, ainsi que par un allongement des délais de recherche pour les ménages. Les indicateurs habituels, tels que le nombre de transactions et le taux de vacance, montrent des déséquilibres qui pèsent sur le budget des locataires et des acquéreurs.\n\n## Pourquoi diversifier les habitats ?\nDiversifier les habitats signifie élargir le panel des typologies de logement disponibles. Cela peut inclure le développement de petites surfaces, la transformation de bureaux ou de locaux industriels en résidences, la promotion de l’habitat intermédiaire (logements sociaux, logements à loyer modéré) ou encore l’encouragement de projets de cohabitation et de coliving. L’objectif affiché est de créer de nouvelles sources d’offre afin d’atténuer la pression sur les prix et de répondre à des besoins variés, notamment ceux des jeunes actifs, des seniors ou des familles monoparentales.\n\n## Impacts attendus sur le budget des ménages\nUne offre plus diversifiée pourrait permettre une meilleure correspondance entre le type de logement et le pouvoir d’achat. En théorie, la multiplication des solutions de logement à taille et à coût adaptés devrait réduire la part du revenu consacrée au loyer ou à la mensualité d’un crédit. Les ménages pourraient ainsi libérer une marge budgétaire pour la consommation courante ou l’épargne. Toutefois, l’effet dépendra du rythme de mise en œuvre des projets et de la capacité des acteurs à respecter les normes de qualité et de performance énergétique.\n\n## Comment suivre l’évolution de la diversification ?\nLes collectivités locales, les offices publics de l’habitat et les organismes de suivi du marché publient régulièrement des rapports sur les nouvelles constructions et les projets de reconversion. Les sites gouvernementaux tels que service-public.fr ou le portail du ministère du Logement offrent des outils pour vérifier les programmes en cours dans chaque département. Les personnes intéressées peuvent également consulter les annonces immobilières pour repérer les nouvelles typologies qui apparaissent sur le marché.\n\nEn résumé, la diversification des habitats est présentée comme une réponse stratégique à la tension du marché immobilier. Son succès dépendra de la coordination entre les pouvoirs publics, les promoteurs et les collectivités, ainsi que de la capacité des ménages à accéder à ces nouvelles offres.",
+  "mots_cles": [
+    "immobilier",
+    "habitat",
+    "diversification",
+    "marché"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-28T06:13:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Apartment_buildings_at_Avenue_Beauregard%2C_Lausanne.jpg/1280px-Apartment_buildings_at_Avenue_Beauregard%2C_Lausanne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Syced",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Apartment_buildings_at_Avenue_Beauregard,_Lausanne.jpg",
+    "legende": "Apartment buildings at Avenue Beauregard, Lausanne",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Apartment buildings at Avenue Beauregard, Lausanne.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Face à un marché immobilier sous tension, diversifier les habitats devient « une priorité »",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObDNHc1NXVy1CZEVmZkxLTTFsLWRTbFc4SXgtVXdFZUFEbVlsQ3hweGVRT1RmQXdISEtTTzRmbmdqM1RDNDBSanItbjduamdwRmxOWlNMS3hIX1BEeDBZVENZRmY1X19icVhUZDdQWGNTRlhYazBsWWZ0R25PUG1KRXI2ZkdRcnAxTXpHUFpmYjVjcVBSQmNZZm41WmM?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Face à un marché immobilier sous tension, diversifier les habitats devient « une priorité »",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTDN0blQtMVJXN1NqVjdSQWFFamdvd2t2TU85c0dlb1B4UzRUaWN4QTdDRnU3Rmdtb3V5dWhhMU1RYW0wcmpWREU1aHNzN09tRVhGOGh1UFlMWWdxYTh1eUw0UlBIQVlFOFdQU0ZzNzZIbl9tOWJTYzVRa3pXalIzWDFPc3QzN0tFZ3BzS09UZ3RUaU1rUjlpQ2hlcm90Q1d1NjdtRWoweHNjNnhIU0hlMVdSZXFCUG1ZazlyY3dHSm4wR3o1Wkd1NWZmWllfemd3LTE4ckNiSC05bkEzdTRHdGhjRXhWWTFQSWc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
