@@ -371,5 +371,15 @@
       "Un couple de retraités échappe à la noyade dans les Hautes-Pyrénées, une femme retrouvée morte dans un lac le même matin",
       "Un couple de retraités échappe à la noyade dans les Hautes-Pyrénées, une femme retrouvée morte dans un lac le même matin"
     ]
+  },
+  {
+    "titre": "Bercy signale une intrusion sur le site du cadastre",
+    "texte": "Le ministère de l'Économie a interrompu l’accès au site cadastre.gouv.fr depuis le 24 decembre après une intrusion. L’ampleur du vol de données et le nombre de contribuables affectés restent à déterminer, des risques de fraude étant évoqués.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-28T21:13:43+00:00",
+    "titres_sources": [
+      "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+      "Bercy annonce un «vol de données» après une «intrusion» sur le site de consultation du cadastre"
+    ]
   }
 ]
