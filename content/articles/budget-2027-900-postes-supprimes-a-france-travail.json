@@ -1,0 +1,44 @@
+{
+  "slug": "budget-2027-900-postes-supprimes-a-france-travail",
+  "titre": "Budget 2027 : 900 postes supprimés à France Travail",
+  "chapeau": "Le budget 2027 prévoit la suppression de 900 postes d’agents au sein de France Travail, l’agence publique chargée de l’emploi. Cette décision suscite la colère des syndicats et des conseillers d’emploi, alors même que la demande d’accompagnement augmente.",
+  "corps": "## Détail du plan de suppression\nLe texte du budget 2027 indique la suppression de 900 postes d’agents au sein de France Travail. Il s’agit d’un nombre global, sans précision sur la répartition géographique ou fonctionnelle des postes concernés. La mesure s’inscrit dans un contexte de réduction des dépenses publiques, même si le nombre de demandeurs d’emploi est en hausse.\n\n## Réactions des acteurs du secteur\nLes organisations syndicales et les conseillers d’emploi ont exprimé leur mécontentement. Elles estiment que la suppression de ces effectifs risque de fragiliser l’accompagnement des demandeurs d’emploi et d’alourdir la charge de travail des équipes restantes. Aucun chiffre officiel n’est fourni sur le nombre de salariés directement concernés, mais le terme « agents » désigne le personnel administratif et opérationnel de l’institution.\n\n## Implications pour le budget et les usagers\nLa suppression de 900 postes représente une économie de dépenses salariales pour l’État, bien que le montant exact ne soit pas communiqué dans les informations disponibles. Pour les usagers, le risque évoqué par les syndicats est une diminution de la capacité d’accueil et de suivi, notamment dans les zones où la demande d’accompagnement est la plus forte. Les personnes concernées peuvent vérifier l’impact éventuel sur leurs démarches en consultant le site officiel de France Travail ou en contactant le service d’information de l’administration via service-public.fr.\n\n## Comment suivre l’évolution de la mesure\nLe texte budgétaire est déjà adopté, mais des ajustements peuvent être envisagés lors de l’exécution du budget. Les organisations professionnelles et les représentants des salariés sont susceptibles de présenter des propositions de modification. Les usagers et les salariés peuvent suivre les éventuelles évolutions en consultant régulièrement les publications du ministère du Travail ou les communiqués de France Travail. En cas de doute sur leur situation individuelle, ils sont invités à se référer aux services d’information publics pour obtenir des précisions sur leurs droits et les modalités d’accompagnement.",
+  "mots_cles": [
+    "France Travail",
+    "suppression postes",
+    "budget 2027",
+    "emploi",
+    "syndicats"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-29T06:13:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/France_Travail_Nantes_Malakoff.jpg/1280px-France_Travail_Nantes_Malakoff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kalepom",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:France_Travail_Nantes_Malakoff.jpg",
+    "legende": "France Travail Nantes Malakoff",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:France Travail Nantes Malakoff.jpg"
+  },
+  "sources": [
+    {
+      "media": "franceinfo",
+      "titre": "Suppression de postes à France Travail : les salariés en colère",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV09BUWdrRnpfaEJkS01CUlpvaGl1cDlBd1hUNkh1WFduYUZxLXhlTmpJLXM2NWhQbFZIOG54YjJOaHJRWW45dTdSSTFGRVYtQ3g1anRVVUtickU0RE93c18tNEd5a2xDbHFqRm5KWE1vMXdnSlVnUzRDMFB4T1BFaTBQcWRDenFScVprcE9EbmFDcnQybFhlc0xpZkRDQ0NpYmNpWEtBRVJZTXV2WHZCZl9tTGJZcFpsdl9mWXcwa2JGWUtZNENz?oc=5"
+    },
+    {
+      "media": "franceinfo- Emploi",
+      "titre": "Suppression de postes à France Travail : les salariés en colère",
+      "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-%5Beconomie%2Femploi%5D"
+    },
+    {
+      "media": "franceinfo- Éco / Conso",
+      "titre": "Suppression de postes à France Travail : les salariés en colère",
+      "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}

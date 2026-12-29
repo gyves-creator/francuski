@@ -19,5 +19,15 @@
       "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris"
     ]
+  },
+  {
+    "titre": "Écart de 32 jours entre deux versements du RSA prévu en été 2027",
+    "texte": "La Caf prévoirait un écart de 32 jours entre deux versements du RSA à l’été 2027. Ce délai allongerait la période sans revenu pour les allocataires, impactant leur budget mensuel.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-29T06:13:48+00:00",
+    "titres_sources": [
+      "La Caf prévoit un écart de 32 jours entre deux virements du RSA à l’été 2027",
+      "Caf 2027 – Pourquoi il faudra compter 32 jours entre deux virements cet été"
+    ]
   }
 ]
