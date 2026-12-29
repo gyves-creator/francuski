@@ -155,5 +155,25 @@
       "Immobilier 2027 : ventes, prix, taux, à quoi s’attendre ?",
       "BTP: les ventes de ciment et le crédit immobilier progressent de 1,8%"
     ]
+  },
+  {
+    "titre": "Retraités menacés d’expulsion d’une résidence seniors après faillite",
+    "texte": "Des résidents âgés ont reçu un avis d’expulsion après que le propriétaire de la résidence a déclaré faillite. La situation pourrait contraindre les seniors à chercher un nouveau logement, augmentant la pression sur le parc de logements adaptés.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-29T11:43:46+00:00",
+    "titres_sources": [
+      "Des retraités expulsés de leur résidence seniors",
+      "Des retraités menacés d'expulsion de leur résidence pour seniors : le propriétaire en faillite"
+    ]
+  },
+  {
+    "titre": "CAF porte son contrat avec le Maroc à 750 M€ pour sept trains",
+    "texte": "Le constructeur ferroviaire français a ajouté sept rames interurbaines destinées aux lignes Fès‑Marrakech et Kénitra‑Fès, faisant grimper le montant du marché à 750 millions d’euros. Cette extension renforce les exportations du secteur et crée des débouchés pour l’industrie locale.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-29T11:43:46+00:00",
+    "titres_sources": [
+      "CAF étend sur sept trains Intercity son contrat avec le Maroc pour environ 150 millions",
+      "Le groupe espagnol CAF porte à 750 millions d’euros son contrat au Maroc après l’ajout de sept trains interurbains destinés aux lignes Fès-Marrakech et Kénitra-Fès"
+    ]
   }
 ]
