@@ -1,0 +1,39 @@
+{
+  "slug": "borne-de-recharge-d-entreprise-defectueuse-quelles-actions-pour-les-locataires",
+  "titre": "Borne de recharge d’entreprise défectueuse : quelles actions pour les locataires",
+  "chapeau": "Lorsque la borne de recharge installée dans les locaux d’une entreprise est hors service ou n’a jamais été raccordée, les locataires peuvent contester le loyer et envisager la résiliation du bail. Le texte détaille les options juridiques et les démarches à suivre pour obtenir une indemnisation.",
+  "corps": "## Quand la borne de recharge ne fonctionne pas\nL’essor des véhicules électriques a conduit de nombreuses entreprises à intégrer des stations de recharge dans leurs locaux. Si la borne prévue dans le bail reste inutilisable ou n’est jamais mise en service, le locataire se retrouve privé d’un équipement contractuel. Cette situation crée un déséquilibre entre le loyer payé et les prestations réellement fournies.\n\n## Recours possibles pour les locataires\nLe droit du bail prévoit que le locataire peut demander une révision du loyer lorsque le bien loué ne correspond pas aux spécifications convenues. Il peut ainsi contester le montant du loyer tant que le défaut persiste. En outre, le contrat de location peut contenir une clause de résiliation en cas de manquement du bailleur à fournir les installations essentielles. Le locataire peut alors envisager de sortir du contrat, sous réserve du respect des délais de préavis et des conditions prévues par la loi.\n\n## Indemnisation et procédure\nSi le bailleur ne répare ou ne raccorde pas la borne dans un délai raisonnable, le locataire peut réclamer une indemnité pour le préjudice subi. Cette indemnité couvre généralement le manque à gagner lié à l’absence de la recharge, ainsi que les frais éventuels engagés pour recourir à des solutions alternatives. Les démarches commencent souvent par une mise en demeure adressée au bailleur, suivie, le cas échéant, d’une saisine du tribunal d’instance compétent.\n\n## Vérifier sa situation\nLes salariés et les dirigeants d’entreprise concernés doivent consulter les textes officiels relatifs aux baux commerciaux et aux obligations du bailleur. Le site service-public.fr propose des fiches pratiques sur la contestation de loyers et la résiliation de bail. Il est également recommandé de prendre contact avec un conseiller juridique ou une association de défense des locataires pour évaluer les chances de succès d’une action et préparer les pièces justificatives nécessaires.",
+  "mots_cles": [
+    "borne de recharge",
+    "bail commercial",
+    "contestation loyer",
+    "indemnisation",
+    "véhicules électriques"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-29T10:14:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Projet_immobilier_des_triangles-2026-c1.jpg/1280px-Projet_immobilier_des_triangles-2026-c1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MHM55",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Projet_immobilier_des_triangles-2026-c1.jpg",
+    "legende": "Démolition de bâtiments au Petit-Lancy, dans le cadre du projet immobilier dit des « triangles ».",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Projet immobilier des triangles-2026-c1.jpg"
+  },
+  "sources": [
+    {
+      "media": "stephanelarue.com",
+      "titre": "Borne de recharge d’entreprise en panne : ne coupez pas les loyers avant d’agir",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXMyYXRxdFpNX0VYa3JwQ0VULXZYNnVqTWlCMmZUMF9IaU1ZZ19IZXRjaTZfT2d3TGJURmduSmhyVmxjX3dkb1MtVFozOWp3SmFWeDlpTUV6NUNIbWJvMzdsSWFOXy1NUnl0M1lNc29YaVBhNVhZazNNSjc5WXgxVWtqUFY2SnVYTUlfc214SDBzUUZTVlg2QWlYSlRGUVk3bllPbU1iaw?oc=5"
+    },
+    {
+      "media": "Reda KOHEN",
+      "titre": "Borne de recharge d'entreprise en panne ou jamais raccordée : contester les loyers, sortir du contrat et être indemnisé",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWklNdzdnVGJ4Mjh3ZnVpTVBVQm1lYkZvLXA4cnlPd3ZXcEJVRmlGWkJreFBERGF4cXBLVnU2dzBEbWxNQkY2YWZla0dDSmk3SnAzN200YWlQVG1xOEFFQnJBTXFFZVJsMFZxdmNUc3FFOWVKb2VQSGpGM3NkLTRVYkJsQVJNQkViRW1kaUJmTG1oV3FwTENJM2g5OHZ2VXVNSGdwTWpYRmZwZFdpMjNSVmhueFRrdXZnaUtTMFU2Rld0b2p6SnBMSkhR?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
