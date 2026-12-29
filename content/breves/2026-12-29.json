@@ -59,5 +59,28 @@
       "Immobilier 2026, que retenir du bilan provisoire du marché locatif ?",
       "Immobilier : bilan du marché français en 2026 et perspectives pour 2027"
     ]
+  },
+  {
+    "titre": "Test d’autopartage électrique à 1 € par jour à Paris et Antony",
+    "texte": "Une expérimentation d’autopartage propose la location d’une voiture électrique à 1 € par jour à Paris et Antony. Le dispositif, destiné à encourager l’usage low‑cost, cible les usagers souhaitant tester ce modèle.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-29T08:13:43+00:00",
+    "titres_sources": [
+      "Voiture électrique : pourquoi FIPA baisse son prix de 1 000 euros par jour",
+      "Rechargez votre voiture électrique et gagnez de l'argent",
+      "Rechargez votre voiture électrique et gagnez de l'argent",
+      "Une voiture électrique à 1 euro par jour : qui peut tester l’autopartage à Paris et Antony ?"
+    ]
+  },
+  {
+    "titre": "Retraités : paiement possible dès le 7 janvier 2027, hausse jusqu’à 360 €",
+    "texte": "L’Agirc‑Arrco indique que 14 millions de retraités pourraient ne recevoir leur pension qu’à partir du 7 janvier 2027. Certains bénéficiaires pourraient voir leur revenu augmenter de jusqu’à 360 € annuels.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-29T08:13:43+00:00",
+    "titres_sources": [
+      "Agirc-Arrco : pourquoi 14 millions de retraités pourraient attendre jusqu'au 7 janvier pour toucher leur pension",
+      "Versement des retraites en 2027 : Cnav, Agirc-Arrco, MSA et fonctionnaires, voici quand votre pension se fera le plus attendre",
+      "Jusqu’à 360 euros de plus par an en 2027 : faites-vous partie des retraités concernés par cette hausse de pension dès janvier?"
+    ]
   }
 ]
