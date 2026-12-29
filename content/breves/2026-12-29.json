@@ -135,5 +135,25 @@
       "Chômage : dès mercredi, France Travail pourra suspendre vos allocations en cas d'«indices sérieux» de fraude",
       "Allocations chômage suspendues pour soupçon de fraude : France Travail devra répondre sous quatorze jours"
     ]
+  },
+  {
+    "titre": "FOPROLOS lance de nouveaux projets immobiliers pour les salariés",
+    "texte": "Le fonds de prévoyance propose des logements neufs accessibles aux salariés via un crédit dédié. Cette offre vise à faciliter l’accès à la propriété pour les actifs du secteur privé.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-29T11:13:48+00:00",
+    "titres_sources": [
+      "Crédit FOPROLOS : découvrez les projets immobiliers proposés aux salariés",
+      "Logements : de nouveaux projets accessibles aux salariés via le FOPROLOS"
+    ]
+  },
+  {
+    "titre": "Ventes de ciment et crédits immobiliers en hausse de 1,8%",
+    "texte": "Le secteur du BTP signale une progression de 1,8% tant pour les ventes de ciment que pour les crédits immobiliers. Cette dynamique pourrait soutenir la reprise du marché de la construction.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-29T11:13:48+00:00",
+    "titres_sources": [
+      "Immobilier 2027 : ventes, prix, taux, à quoi s’attendre ?",
+      "BTP: les ventes de ciment et le crédit immobilier progressent de 1,8%"
+    ]
   }
 ]
