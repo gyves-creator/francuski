@@ -1,0 +1,39 @@
+{
+  "slug": "un-retraite-montpellierain-cree-une-marque-de-vetements-pour-enfants",
+  "titre": "Un retraité montpelliérain crée une marque de vêtements pour enfants",
+  "chapeau": "Un arrière‑grand‑père de Montpellier a lancé une ligne de vêtements destinée aux tout‑petits. Cette initiative illustre la capacité des seniors à se réinventer professionnellement après la cessation d'activité.",
+  "corps": "## Un projet né après la carrière\nAprès avoir quitté le marché du travail, un homme âgé de plusieurs décennies, résidant à Montpellier, a décidé de créer sa propre marque de vêtements pour enfants. Le lancement de la collection marque le passage d’une vie de retraite à une activité entrepreneuriale, sans préciser le nom de la société ni le type de distribution envisagé.\n\n## Le cadre juridique pour les seniors entrepreneurs\nEn France, les retraités peuvent créer ou reprendre une entreprise sans perdre leurs droits à la pension, à condition que les revenus tirés de l’activité ne dépassent pas le plafond fixé par la législation sur le cumul emploi‑retraite. Le dispositif d’aide à la création ou à la reprise d’entreprise (ACRE) permet, sous conditions, une exonération partielle de cotisations sociales pendant les premières années. Ces mesures visent à encourager les seniors à mettre à profit leurs compétences et à contribuer à l’activité économique locale.\n\n## Conséquences sur le budget du retraité\nLe lancement d’une activité commerciale génère des revenus qui s’ajoutent aux allocations de retraite. Si le chiffre d’affaires reste inférieur au plafond de cumul, la pension n’est pas réduite. En revanche, un dépassement entraîne une décote proportionnelle. Les charges sociales et fiscales liées à la nouvelle entreprise sont à calculer en fonction du régime choisi (micro‑entreprise ou société) et des recettes réelles. Les créateurs peuvent se rapprocher des services publics comme service‑public.fr ou impots.gouv.fr pour vérifier leur situation et connaître les éventuelles aides locales.\n\n## Une tendance qui se confirme\nLe cas de ce grand‑père montre que la retraite n’est plus perçue uniquement comme une période de repos, mais aussi comme une opportunité de concrétiser des projets longtemps différés. Les organisations professionnelles et les collectivités locales proposent régulièrement des ateliers d’accompagnement, des formations et des espaces de coworking dédiés aux entrepreneurs seniors. Ces dispositifs facilitent l’accès au financement, à la gestion administrative et à la visibilité commerciale, tout en permettant aux retraités de diversifier leurs sources de revenu et de maintenir une activité sociale.",
+  "mots_cles": [
+    "retraite",
+    "entrepreneuriat",
+    "Montpellier",
+    "création d'entreprise",
+    "seniors"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-29T05:13:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Place_de_la_Com%C3%A9die_%282377437375%29.jpg/1280px-Place_de_la_Com%C3%A9die_%282377437375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wolfgang Staudt from Saarbruecken, Germany",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Place_de_la_Com%C3%A9die_(2377437375).jpg",
+    "legende": "Take here a large view! Montpellier en francés y oficialmente, Montpelhièr en occitano, es una ciudad del sur de Francia, capital de la región de Languedoc-Rosellón y del departamento Hérault. Esta cr",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Place de la Comédie (2377437375).jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "À la retraite, cet arrière-grand-père montpelliérain lance sa propre marque de vêtements pour enfants",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN05XcGZ1QWlrRVp6dmVGbTFrYl9hUDY1WDJGTVVKbk1qZElaZTE0eWN5d1d4MU1TZmJRcWpDeUxSX2RveWVYanZVSk1ucUR6TFpuYksydGEyUUI2RGF4TG83SE5UYTBBUWIyUGIzdUF6ZDRsdFdUTVhyVlY4RUM2cWNWUFZ5U0JUM0M5MHFnMFc4MHVPU2hnaUltVHZXUQ?oc=5"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "À la retraite, cet arrière-grand-père montpelliérain lance sa propre marque de vêtements pour enfants",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdm92VDM4YVJBSXNBbUpiUjZBaDJCa0VweURqbXA2ZGZ3U2F6Rm0zX0pWeEd6cDlJdUNpcTlSemt6Nm05cG9neTdNVkx6RTFuel9MMzhtZzVZUDJwZDhOM3ctM2tNeVJmU3dmcUdTZFo3QUNLM2doUk44QVpiVUhUdk9ITDRnZFkxQ0E4Z1VkbUIySzRZUTN1Z2I4eFB2cHpMNGxRUS1ZSW0xN2JwbzBmRzFQWjFOY1Q4UWt1aTB1SlFWamd3U1FKOXJ0RUxJUDk5Y1pnZk9nUzNDWmQ5a1VXdlNJWVVUQnVwdzdwN25ZVQ?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
