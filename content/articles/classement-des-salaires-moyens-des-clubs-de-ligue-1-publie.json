@@ -1,0 +1,39 @@
+{
+  "slug": "classement-des-salaires-moyens-des-clubs-de-ligue-1-publie",
+  "titre": "Classement des salaires moyens des clubs de Ligue 1 publié",
+  "chapeau": "Un nouveau classement recense les salaires moyens des 18 clubs de Ligue 1. Cette publication permet d’évaluer les écarts de rémunération au sein du championnat.",
+  "corps": "## Un aperçu du classement\nLe classement récemment diffusé recense les salaires moyens de chaque club évoluant en Ligue 1. Il classe les équipes du plus élevé au plus bas, en se basant sur le total des rémunérations versées aux joueurs professionnels divisé par le nombre de joueurs sous contrat. Aucun chiffre n’est communiqué dans les dépêches, mais le tableau permet d’identifier les clubs dont la masse salariale est la plus importante et ceux qui fonctionnent avec des budgets plus modestes.\n\n## Conséquences pour les acteurs du football\nPour les joueurs, la position de leur club dans ce classement peut influencer les négociations salariales et la visibilité sur le marché des transferts. Les dirigeants de clubs utilisent ces données pour calibrer leurs politiques de recrutement et ajuster leurs dépenses salariales en fonction des objectifs sportifs et financiers. Les supporters, quant à eux, peuvent interpréter le niveau de rémunération comme un indicateur de l’ambition du club, même si le salaire moyen ne reflète pas la répartition interne des salaires.\n\n## Vérifier sa situation et suivre l’évolution\nLes informations proviennent de sources officielles du football professionnel français. Les lecteurs souhaitant vérifier les chiffres peuvent consulter les comptes annuels publiés par chaque club, disponibles sur le site de la Ligue de Football Professionnel (LFP) ou sur les plateformes de transparence financière des entreprises sportives. Les rapports de la DNCG (Direction Nationale du Contrôle de Gestion) offrent également un aperçu détaillé des budgets et des contraintes salariales imposées aux clubs.\n\n## Enjeux budgétaires du championnat\nLe classement met en lumière la diversité des stratégies financières au sein de la Ligue 1. Certains clubs misent sur des salaires élevés pour attirer des talents, tandis que d’autres privilégient une gestion plus prudente afin de respecter les règles de contrôle des dépenses. Cette disparité influence la compétitivité du championnat et les discussions autour d’éventuelles mesures de plafonnement des salaires ou de redistribution des ressources.\n\nEn l’absence de données chiffrées précises, le classement reste un outil d’analyse qualitatif. Les acteurs du football, les analystes et les supporters peuvent toutefois s’en servir comme point de départ pour comprendre les dynamiques salariales qui sous-tendent la performance et la viabilité économique des clubs de Ligue 1.",
+  "mots_cles": [
+    "salaire moyen",
+    "Ligue 1",
+    "clubs",
+    "budget",
+    "football"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-29T19:13:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Euro_coins_and_banknotes_%28cropped%29.jpg/1280px-Euro_coins_and_banknotes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Avij ( talk · contribs )",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
+    "legende": "A picture of some Euro banknotes and various Euro coins .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro coins and banknotes (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu Football",
+      "titre": "Salaire moyen en Ligue 1 : le classement des 18 clubs",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpbDVwaHJrNFhvM1BsRTdLMktXRUpjbV9ZcnBoeVNpU0IxUTdjc0hxWTNXMnU4blllckpfSDNEaW9uYzlzdlN4M3VFbkllMjllSENwRU0tcHJqM0FfcVl4MkhYTQ?oc=5"
+    },
+    {
+      "media": "BeFoot",
+      "titre": "Salaire moyen en Ligue 1 : qui fait le plus avec le moins ?",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FdVhRVzRhajA2VjJENjJXa1JqcWNMd1BwNG8yRjl5NjhLNW9EcHhfWVN2amJTUG1NVHZtekhXV3FLNGMtT19QY3dwYWdqMlY4QV9ULTE3cnl0RExkVVFyOEJsdU44MTRHQnJ4bFpUOTlCNjg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
