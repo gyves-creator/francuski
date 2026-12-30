@@ -1,0 +1,38 @@
+{
+  "slug": "taxe-emeutes-entree-en-vigueur-pour-les-assurances-auto-et-habitation",
+  "titre": "Taxe « émeutes » : entrée en vigueur pour les assurances auto et habitation",
+  "chapeau": "Une nouvelle taxe dite « émeutes » sera appliquée aux contrats d'assurance auto et habitation à compter de ce vendredi. La présidente du Rassemblement national, Marine Le Pen, a annoncé son intention de revenir sur ce dispositif.",
+  "corps": "## Mise en place de la taxe\nLe gouvernement a annoncé l'instauration d'une taxe spécifiquement désignée « émeutes » qui concernera les assurances auto et habitation. Le texte prévoit que le prélèvement débute dès le vendredi suivant la publication des informations officielles. Aucun montant, taux ou plafond n'est précisé dans les communiqués disponibles, la mesure se limitant à son champ d'application et à sa date de démarrage.\n\nLes assurés concernés devront donc vérifier l'impact de cette taxe sur leurs prochains contrats ou renouvellements. Les informations détaillées sur le calcul de la contribution et les modalités de paiement seront généralement communiquées par les assureurs ou disponibles sur les sites institutionnels tels que service-public.fr ou le portail officiel du ministère des Finances.\n\n## Réaction politique\nMarine Le Pen, présidente du Rassemblement national, a déclaré qu'elle reviendrait sur la taxe « émeutes » dès son entrée en vigueur. Cette promesse s'inscrit dans le cadre d'une critique du dispositif, présentée comme une charge supplémentaire pour les ménages. Aucun autre parti ou organisation n'est mentionné dans les dépêches consultées, la position du gouvernement restant implicitement celle qui a validé le texte.\n\nLe débat porte ainsi sur la légitimité de la taxe et son impact budgétaire pour les assurés. Les opposants à la mesure soulignent le risque d'augmentation des primes d'assurance, tandis que les partisans pourraient invoquer la nécessité de financer les dépenses liées aux troubles civils. Les deux camps attendent des précisions supplémentaires sur le montant de la contribution avant de pouvoir chiffrer l'impact réel.\n\n## Comment vérifier sa situation\nLes assurés peuvent se renseigner directement auprès de leur compagnie d'assurance pour connaître le montant de la taxe appliquée à leur contrat. Les sites institutionnels, notamment service-public.fr, offrent des fiches pratiques sur les nouvelles contributions fiscales et les démarches à suivre. En cas de doute, il est possible de contacter le service client de son assureur ou de consulter le centre de contact du ministère des Finances.\n\nEn l'absence de précisions chiffrées, il convient de rester attentif aux communications officielles et aux courriers d'information qui seront envoyés aux assurés dans les semaines à venir.",
+  "mots_cles": [
+    "taxe émeutes",
+    "assurance auto",
+    "assurance habitation",
+    "prime d'assurance"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-30T05:13:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Centre_finances_publiques_St_Ouen_Seine_St_Denis_6.jpg/1280px-Centre_finances_publiques_St_Ouen_Seine_St_Denis_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chabe01",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_finances_publiques_St_Ouen_Seine_St_Denis_6.jpg",
+    "legende": "Centre des finances publiques de Saint-Ouen, Seine-Saint-Denis.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centre finances publiques St Ouen Seine St Denis 6.jpg"
+  },
+  "sources": [
+    {
+      "media": "Free Dom",
+      "titre": "Taxe « émeutes » : les assurances auto et habitation pourraient coûter encore plus cher en 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHQ2RjlKOTJoMUlpWDBxZmQtd3lOanVQSEwzWkExdWNrZTQzWFhoN3pXSW9Kd1BQOUplX3d2RmJ5MWo4eXlwRDd1RzFQWVhhcks3QTZLRjRMdVQwM0Rvb3NEa0ZjQjJpTk54OVdIY3VUckxBUVN3SldTZGMwZkxXeHUxeXJwa195VVVJclpBMGszR1NBaTZCM09KN1A2SlRXeHFFSmpHd0dSTXFzYnc?oc=5"
+    },
+    {
+      "media": "Capital.fr",
+      "titre": "Assurance habitation et auto : Marine Le Pen promet de revenir sur la taxe émeutes qui s'appliquera dès vendredi",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSFhmY3paOEd3TlJnNHk1N2hwcDNoYjI3ZEN2N1RTMGtaMXhnNFROVnRLV1lDRk5KODJRMG1VWEtwZ25pVnpfbUV5Sm1vcXlvVkdyNTBDVVlSSjF5VEJ2eDczRzFmeWNUUEZ5azNnc0k4aGU5SmljWENwNjRpaU5XeFpvX2ZqMm82OWtsV2d1V1dLNHRtNC0yaGRSYnpzcE5RWW0xX2VtdlVzXzJUYkJCLUN3bmcwRXB1TjZ1dXFLcHk5T3dOSEJqTWpRMlZzcV9LZVZfR2FtRVJ4aEwyd3pxNFNlUnJkNnktVFVpSzJxM0c?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
