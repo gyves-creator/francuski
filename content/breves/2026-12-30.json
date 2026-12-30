@@ -186,5 +186,25 @@
       "Mercato : Pogba dit non à la retraite et l'annonce, il a reçu des offres",
       "Mercato : Pogba dit non à la retraite et l'annonce, il a reçu des offres"
     ]
+  },
+  {
+    "titre": "Abattement fiscal des retraites limité à 1 000 € dès 2027, pertes pour les pensionnés",
+    "texte": "Le plafond de l’abattement fiscal pour les retraités sera fixé à 1 000 €, entraînant une réduction des revenus de pension à partir de 2027. Cette mesure affecte le pouvoir d’achat des seniors.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-30T12:43:39+00:00",
+    "titres_sources": [
+      "Pertes sur les retraites après l’abattement fiscal plafonné à 1.000 euros",
+      "Abattement fiscal retraités : les changements pour vos pensions en 2027"
+    ]
+  },
+  {
+    "titre": "France perd 94 400 emplois salariés en un an, secteurs touchés",
+    "texte": "Selon les autorités, le pays a enregistré une diminution de 94 400 postes salariés sur douze mois, principalement dans l’industrie et les services. Cette contraction renforce les pressions sur le marché du travail.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-30T12:43:39+00:00",
+    "titres_sources": [
+      "Emploi : La France compte 94 400 emplois salariés de moins en un an, quels secteurs sont touchés",
+      "Emploi : La France compte 94 400 emplois salariés de moins en un an, quels secteurs sont touchés ?"
+    ]
   }
 ]
