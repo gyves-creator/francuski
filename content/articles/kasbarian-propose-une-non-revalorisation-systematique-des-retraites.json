@@ -1,0 +1,39 @@
+{
+  "slug": "kasbarian-propose-une-non-revalorisation-systematique-des-retraites",
+  "titre": "Kasbarian propose une non-revalorisation systématique des retraites",
+  "chapeau": "Le député Guillaume Kasbarian, soutenu par David Lisnard, a évoqué la possibilité d’une non‑revalorisation systématique des pensions. Cette option soulève des questions sur le financement des retraites et sur son impact pour les retraités actuels et futurs.",
+  "corps": "## Une proposition au cœur du débat retraite\nLe député Guillaume Kasbarian a présenté, lors d’une intervention, l’idée d’une \"non‑revalorisation systématique\" des pensions. Cette formulation indique que les pensions ne seraient plus automatiquement indexées chaque année en fonction de l’inflation et de l’évolution des salaires, comme le prévoit le mécanisme actuel de revalorisation. L’option est mentionnée comme une alternative possible dans le cadre des discussions sur la viabilité du système de retraite.\n\n## Ce que cela signifie pour les bénéficiaires\nDans le système français, la revalorisation annuelle des retraites vise à maintenir le pouvoir d’achat des retraités. Une suspension ou une réduction de ce mécanisme aurait pour effet direct de diminuer le montant perçu chaque année, en fonction de l’évolution du coût de la vie. Les retraités actuels, ainsi que les futurs bénéficiaires, pourraient voir leur budget mensuel se contracter, notamment pour les dépenses courantes comme le logement, l’alimentation ou la santé. Pour vérifier l’impact potentiel sur leur situation personnelle, les usagers peuvent consulter les simulateurs disponibles sur service‑public.fr ou info‑retraite.fr, qui permettent d’estimer les évolutions de pension en fonction de différents scénarios d’indexation.\n\n## Le contexte législatif et les positions exprimées\nL’idée de Kasbarian s’inscrit dans un contexte où le gouvernement, les syndicats et les organisations patronales débattent régulièrement de la réforme du système de retraite. Aucun texte de loi n’a été présenté à ce jour concernant une suspension systématique de la revalorisation. La proposition a été formulée par Kasbarian, qui est identifié comme un soutien de David Lisnard, sans qu’il y ait eu de réaction officielle d’autres acteurs politiques ou des partenaires sociaux dans les dépêches consultées. Ainsi, il s’agit d’une option évoquée, mais non encore adoptée, ni soumise à un vote parlementaire.\n\n## Suivi et vérification de la mesure\nSi la mesure venait à être inscrite dans un texte de loi, elle serait publiée au Journal officiel et ferait l’objet d’une analyse détaillée par les services de la retraite. Les contribuables et les retraités pourront alors consulter les informations officielles sur impots.gouv.fr ou le site du ministère des Solidarités et de la Santé. En attendant, les personnes concernées sont invitées à rester informées des évolutions législatives et à utiliser les outils de simulation pour anticiper d’éventuels changements de revenu.",
+  "mots_cles": [
+    "retraite",
+    "revalorisation",
+    "pension",
+    "législation",
+    "budget"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2026-12-30T06:13:34+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Guillaume_Kasbarian_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "總統府",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Guillaume_Kasbarian_May_2025.jpg",
+    "legende": "L'homme politique français Guillaume Kasbarian en mai 2025",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Guillaume Kasbarian May 2025.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue News",
+      "titre": "Guillaume Kasbarian évoque une « non-revalorisation systématique » des pensions",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0JFa2ZJN0VTSC0tMkNIRG43TDlBU3d4TU9CSG9Xa25fRldWY1RYbTJnSGplci10TVpuM1lWR0s4NHZZa0N2cUdpMHBNWFlxM1YxY1NjUW9PX21oZEhVZWRYa3EwaTVMVXJCY09WdHlKcVpIR2xpMXY5WFVlUlRrSm0teTdSZEJBbTZWdnR6UXJXUTJIODBQaDcxRHpzY3Y3Mm5rRA?oc=5"
+    },
+    {
+      "media": "Capital.fr",
+      "titre": "«Non revalorisation systématique» des retraites : l'option qu'évoque Guillaume Kasbarian, soutien de David Lisnard",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeDFzTmpnYWpRY0FlWXVnaVZ6OUxmTGxaMmt1YUJ3NWFIMlZQckVNQWN3RlVhTVpWMGRESmtMUXVuSlpJV09WTi1FNV9RaFVNUzl5UHNYLWlzMDcyUHRScUcyWldkLTFadFZZQXIxbWJSWDc4bzdIbDJBRmNQWjRSYUxFcEZaek5ERkhyaW9pOEFrSEF0UTBGSlVSeEhKenpWZW5saW1YU19HT3pCRTNxTXJQLUJhS3JfZHhqR3VnR1U0NW02d1ZtMS1ibzF3b1BUQ2h4U1RIOFZmdjFFRkJBcFppN3lsYl9zdzlN?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
