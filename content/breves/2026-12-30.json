@@ -298,5 +298,15 @@
       "Clôture Paris : le CAC 40 quasi-stable, Kering perd 2%",
       "Kering en baisse de plus de 2% sur un Cac 40 qui clôture au-dessus des 8.400 points"
     ]
+  },
+  {
+    "titre": "Grève des salariés d’OVHcloud à Gravelines se poursuit",
+    "texte": "Les salariés d’OVHcloud à Gravelines poursuivent la grève, sollicitant une médiation. Le mouvement pourrait perturber les services du datacenter local.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-30T17:43:40+00:00",
+    "titres_sources": [
+      "️ À Gravelines, les salariés d’OVHcloud poursuivent la grève et espèrent une médiation",
+      "Gravelines : les salariés d’OVHcloud continuent la grève et espèrent une médiation"
+    ]
   }
 ]
