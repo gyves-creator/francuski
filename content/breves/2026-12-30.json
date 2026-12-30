@@ -349,5 +349,25 @@
       "Après trente-cinq ans à la boulangerie de l’avenue Jules-Le-Guen, à Larmor-Plage, Isabelle Le Floch prend sa retraite",
       "Après trente-cinq ans à la boulangerie de l’avenue Jules-Le-Guen, à Larmor-Plage, Isabelle Le Floch prend sa retraite"
     ]
+  },
+  {
+    "titre": "Les commerçants indépendants craignent une vague permanente de soldes",
+    "texte": "Les petits commerçants redoutent que les grandes enseignes vendent à perte, ce qui les obligerait à maintenir des promotions toute l'année. Cette pression pourrait fragiliser leur trésorerie et réduire leur capacité d’investissement.",
+    "rubrique": "entreprise",
+    "publie_le": "2026-12-30T19:35:21+00:00",
+    "titres_sources": [
+      "\"Si les grands groupes commencent à vendre à perte, les indépendants n’auront jamais les reins suffisamment solides pour suivre\" : les petits commerçants redoutent des soldes toute l’année",
+      "Le blues des commerçants indépendants avant les soldes"
+    ]
+  },
+  {
+    "titre": "Des IBAN de clients exposés via la plateforme iPaidThat",
+    "texte": "La Caisse d’Épargne a indiqué que des identifiants IBAN pourraient être divulgués sur la solution de paiement iPaidThat. Cette fuite expose les clients à un risque de fraude et pourrait entraîner des contrôles supplémentaires.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-30T19:35:21+00:00",
+    "titres_sources": [
+      "Caisse d'Épargne : IBAN potentiellement exposés (iPaidThat)",
+      "Caisse d’Épargne : des IBAN potentiellement exposés chez iPaidThat"
+    ]
   }
 ]
