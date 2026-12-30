@@ -206,5 +206,25 @@
       "Emploi : La France compte 94 400 emplois salariés de moins en un an, quels secteurs sont touchés",
       "Emploi : La France compte 94 400 emplois salariés de moins en un an, quels secteurs sont touchés ?"
     ]
+  },
+  {
+    "titre": "Lyon : mise en place d’une surtaxe sur les logements vacants",
+    "texte": "Une surtaxe a été appliquée aux logements inoccupés à Lyon, augmentant le coût pour les propriétaires. La mesure suscite des oppositions, les occupants estimant le dispositif contraignant.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-30T13:12:16+00:00",
+    "titres_sources": [
+      "Surtaxe sur les logements vacants à Lyon",
+      "«Des gens qui ont fait des sacrifices» : à Lyon, l'entrée en vigueur de la surtaxe sur les logements vacants fait grincer des dents"
+    ]
+  },
+  {
+    "titre": "Budget 2027 : fiscalité des indemnités de licenciement à l’étude",
+    "texte": "Les membres du Conseil des Sages devraient statuer ce mercredi sur l’imposition des indemnités de licenciement perçues en 2026 et sur la «taxe lapin». Une décision pourrait modifier la charge fiscale des salariés.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-30T13:12:16+00:00",
+    "titres_sources": [
+      "Budget 2027 : fiscalité des indemnités de licenciement et \"taxe lapin\", les Sages doivent trancher ce mercredi",
+      "Budget 2027 : allez-vous payer plus d’impôts sur vos indemnités de licenciement déjà perçues en 2026 ? Les Sages tranchent ce mercredi"
+    ]
   }
 ]
