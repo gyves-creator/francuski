@@ -1,0 +1,38 @@
+{
+  "slug": "thierry-immobilier-victime-d-une-fuite-d-e-mail-via-neoteem",
+  "titre": "Thierry Immobilier victime d’une fuite d’e‑mail via Neoteem",
+  "chapeau": "L’agence Thierry Immobilier a confirmé le vol d’adresses e‑mail de ses contacts, perpétré par le biais du service Neoteem. La fuite soulève des questions de sécurité des données dans le secteur immobilier.",
+  "corps": "## Nature de la fuite\nL’entreprise Thierry Immobilier a signalé que des adresses électroniques ont été copiées à l’aide du logiciel Neoteem. Le même incident est décrit comme un vol de données, sans précision supplémentaire sur le volume ou la nature exacte des informations compromises.\n\n## Conséquences pour les clients et l’entreprise\nLa divulgation d’adresses e‑mail peut exposer les personnes concernées à des campagnes de phishing ou à d’autres formes de sollicitation non autorisée. Pour une agence immobilière, la confiance des clients repose en partie sur la protection de leurs coordonnées. Une telle violation peut entraîner des réclamations auprès de la Commission nationale de l’informatique et des libertés (CNIL) et, en cas de manquement aux exigences du Règlement général sur la protection des données (RGPD), des sanctions administratives.\n\n## Réponses et démarches recommandées\nThierry Immobilier devra notifier la CNIL conformément aux obligations légales de déclaration des violations de données. Les clients affectés sont invités à surveiller leurs boîtes de réception et à rester vigilants face à d’éventuels messages suspects. Pour vérifier la situation, il est possible de consulter le site officiel de la CNIL ou de contacter directement l’agence afin d’obtenir des précisions sur les mesures de sécurisation mises en place. En cas de doute, les usagers peuvent également se référer aux informations disponibles sur service‑public.fr concernant leurs droits en matière de protection des données personnelles.",
+  "mots_cles": [
+    "fuite de données",
+    "immobilier",
+    "sécurité informatique",
+    "RGPD"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-30T15:13:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Sennebogen_655_%2854312699241%29.jpg/1280px-Sennebogen_655_%2854312699241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexandre Prevot from Nancy, France",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sennebogen_655_(54312699241).jpg",
+    "legende": "Construction de l'ensemble immobilier Au Jardin des Arts comprenant 41 logements dans 2 bâtiments. Pays : France 🇫🇷 Région : Grand Est (Lorraine) Département : Moselle (57) Ville : Metz (57000) Quarti",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sennebogen 655 (54312699241).jpg"
+  },
+  "sources": [
+    {
+      "media": "dpo partage",
+      "titre": "Thierry Immobilier : adresses e-mail copiées via Neoteem",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGh0aVZjcll3UGlDZ2JxbkgtamRHc21URnJLQmdJa1Z3RWxDbFpoeHJIalRIbW8zOU1yam84SG1CTUJIZDROcjF2MkNaaDkyeExKS1EwSXFPMllxX3M4cHViR2RNVDZSWDJrSS1sa2FlZkY3TGRaejlGMjMxS1V0cE1tdm84UDZoMGVReGI1MVg4LXhPQnc?oc=5"
+    },
+    {
+      "media": "FrenchBreaches",
+      "titre": "Thierry Immobilier : des données volées via Neoteem",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkljSFhZYU53c1RKSUo2dURzeUwwbWg0UFNHS3ViYXV1VVF3all3Mkk4eko4N0JBLU5LSG91TnltdHhSNHBkRlFTai1qNWVyZDdmaTA4MC1nVjNGeF9VRXFsd1JCWDREbkJvSmE3VjA2RDdIUU4xeGkyVVlrOFd5MzlVSlowMUV1NEdvRnNTaWdLVTNlZE1FbExxSXJZRlE2NkZEcnF6cG5Zdk0?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

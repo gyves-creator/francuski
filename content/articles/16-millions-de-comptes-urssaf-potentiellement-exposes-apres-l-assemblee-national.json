@@ -1,0 +1,39 @@
+{
+  "slug": "16-millions-de-comptes-urssaf-potentiellement-exposes-apres-l-assemblee-national",
+  "titre": "16 millions de comptes Urssaf potentiellement exposés après l’Assemblée nationale",
+  "chapeau": "Des sources indiquent que 16 millions de comptes Urssaf pourraient être rendus accessibles à la suite d’un incident lié à l’Assemblée nationale et au cadastre. L’exposition concerne les données des employeurs et des salariés, ce qui pourrait impacter la gestion des cotisations sociales.",
+  "corps": "## Contexte de l’incident\nLes informations publiées le 30 décembre 2026 font état d’une possible fuite de données concernant les comptes gérés par l’Urssaf, l’organisme chargé de la collecte des cotisations sociales en France. Selon les sources, l’incident serait lié à des procédures impliquant l’Assemblée nationale et le cadastre, bien que les détails techniques ne soient pas précisés.\n\n## Qui est concerné ?\nLe chiffre avancé de 16 millions de comptes englobe les entreprises, les travailleurs indépendants et les salariés dont les informations sont enregistrées par l’Urssaf. Les données concernées peuvent comprendre les identifiants d’entreprise, les montants de cotisations, les coordonnées bancaires et les informations personnelles liées aux déclarations sociales.\n\n## Conséquences potentielles pour les entreprises\nUne exposition de ce type peut entraîner plusieurs risques : \n- **Fraude financière** : des tiers pourraient tenter d’utiliser les coordonnées bancaires ou les identifiants pour détourner des paiements de cotisations.\n- **Atteinte à la confidentialité** : la diffusion d’informations personnelles peut exposer les salariés à du phishing ou à d’autres formes d’usurpation d’identité.\n- **Impact administratif** : les entreprises pourraient devoir vérifier l’exactitude de leurs données auprès de l’Urssaf, ce qui mobiliserait du temps et des ressources.\n\n## Que faire pour vérifier sa situation ?\nLes entreprises et les travailleurs indépendants sont invités à consulter leurs espaces en ligne sur le site officiel de l’Urssaf. En cas de doute, il convient de :\n- Se connecter à son compte Urssaf pour vérifier l’intégrité des informations affichées.\n- Contacter le service d’assistance de l’Urssaf via les coordonnées disponibles sur le portail officiel.\n- Surveiller les relevés bancaires afin de détecter d’éventuelles opérations non autorisées.\n\nPour plus d’informations, les usagers peuvent également se référer aux sites gouvernementaux tels que service‑public.fr ou le site de l’Urssaf (urssaf.fr), où sont publiées les consignes de sécurité et les procédures à suivre en cas de suspicion de fuite de données.\n\n## Suivi de l’affaire\nAucun détail supplémentaire n’a été communiqué quant aux mesures correctives prises par les autorités ou par l’Urssaf. Les sources n’ont pas précisé si l’incident est déjà confirmé ou s’il s’agit d’une hypothèse en cours d’enquête. Les entreprises restent donc vigilantes et attendent des précisions officielles.",
+  "mots_cles": [
+    "Urssaf",
+    "fuite de données",
+    "entreprises",
+    "cotisations sociales",
+    "sécurité"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2026-12-30T15:14:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vouziers-FR-08-boutique_Arc_%26_Type-01.jpg/1280px-Vouziers-FR-08-boutique_Arc_%26_Type-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "François GOGLINS",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vouziers-FR-08-boutique_Arc_%26_Type-01.jpg",
+    "legende": "Commerce à Vouziers (Ardennes, France)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Vouziers-FR-08-boutique Arc & Type-01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Head Topics",
+      "titre": "Après l'Assemblée nationale et le cadastre, 16 millions de comptes Urssaf seraient exposés — Frandroid",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMDQ0bnpSbTAtcDBoXzhDTG5RY20yXzlTck4zbVNCS1ZKLUhkMDN3M2tNcTRnUUdaaGFacEttYkNCSi1IWTFESUFCMktLNnFpd3pHWGZFOUtONEJlSG9VcWZ3UGlicFl5cHR2TTJHTDNZWU11cnVkc3Qtb3FoNDlVRWRtYWJpQm9KeFU4NXBYRXZ3SUh0ZVUyYnZucnVzUQ?oc=5"
+    },
+    {
+      "media": "Frandroid",
+      "titre": "Après l’Assemblée nationale et le cadastre, 16 millions de comptes Urssaf seraient exposés",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdkN5MEtRdkxnWEJMVDVWRHRlS1lWekx6UWFabk10SzM0MUNwYTdEdEM0ZHJhVFh6b3dnUXMtdVVtWldTclN2WTBMSmI5WDlpWHFWSl9pUmxkVG1abm1KT3dlZlEwam5pbXBvOHM5Y05qMlZxX2xubXpwRkk5UjhkRVVDUXB1OUZ3eGllbnNUcXZtSy1EQ3c3S0dwX1NibWpBeUVlY0htbVVuek16Um4wT0JDSjFQMjlrREh2cFpRSVBpVkxNMzBBZjVsTkMzSS11?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
