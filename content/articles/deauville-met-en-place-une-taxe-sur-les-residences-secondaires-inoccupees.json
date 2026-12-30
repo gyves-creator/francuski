@@ -1,0 +1,38 @@
+{
+  "slug": "deauville-met-en-place-une-taxe-sur-les-residences-secondaires-inoccupees",
+  "titre": "Deauville met en place une taxe sur les résidences secondaires inoccupées",
+  "chapeau": "Le conseil municipal de Deauville a adopté une nouvelle imposition ciblant les logements secondaires vides. La mesure concerne près de 200 habitations chaque année dans une ville de 3 500 habitants.",
+  "corps": "## Objectif de la taxe\nLa commune de Deauville, située dans le Calvados, a voté l’instauration d’une taxe visant les résidences secondaires qui restent inoccupées. L’objectif déclaré est de réduire le nombre de logements vacants, un phénomène qui pèse sur l’offre de logement local et sur le dynamisme du marché immobilier.\n\n## Qui est concerné ?\nTous les propriétaires de résidences secondaires qui ne sont pas occupées de façon permanente ou saisonnière dans la commune sont susceptibles d’être soumis à la nouvelle imposition. Le conseil municipal n’a pas précisé de seuil d’occupation ni de modalités d’exonération dans les informations disponibles. Les propriétaires doivent donc vérifier leur situation auprès de la mairie ou du service public en ligne dédié aux taxes locales.\n\n## Impact sur le budget des ménages\nPour les propriétaires, la taxe représente un coût supplémentaire à intégrer dans la gestion de leur patrimoine immobilier. Elle peut inciter à mettre le bien en location, à le vendre ou à le rénover afin d’éviter la vacance. Les ménages qui possèdent déjà un logement principal dans la même commune ne sont pas visés, la mesure ciblant spécifiquement les résidences dites secondaires.\n\n## Procédures de contrôle et de déclaration\nLa mise en œuvre de la taxe s’appuiera probablement sur les déclarations de résidence secondaire déjà existantes au registre foncier et aux services fiscaux. Les propriétaires devront déclarer l’état d’occupation de leur bien chaque année, comme le prévoit habituellement la fiscalité locale. En cas de doute, il est recommandé de consulter le site service-public.fr ou de prendre contact avec le centre des impôts de Deauville pour obtenir les formulaires et les échéances applicables.\n\n## Perspectives pour le marché local\nEn réduisant le nombre de logements inoccupés, la municipalité espère libérer de l’offre pour les résidents permanents et les touristes cherchant à louer à court terme. Si la taxe s’avère efficace, elle pourrait être reproduite dans d’autres communes de la région confrontées à des problématiques similaires de vacance immobilière.",
+  "mots_cles": [
+    "taxe",
+    "résidences secondaires",
+    "Deauville",
+    "logement vacant"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2026-12-30T11:13:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/France-000638_-_Grand_Casino_%2814974258481%29.jpg/1280px-France-000638_-_Grand_Casino_%2814974258481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dennis G. Jarvis",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:France-000638_-_Grand_Casino_(14974258481).jpg",
+    "legende": "This is directly across from the beach, wonder if you can wear your swimsuit inside - but where would you put the wallet..!!!!!! Deauville with its race course, harbour, marinas, conference centre, vi",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:France-000638 - Grand Casino (14974258481).jpg"
+  },
+  "sources": [
+    {
+      "media": "Entrevue.fr",
+      "titre": "Immobilier : Deauville instaure une taxe sur les résidences secondaires inoccupées",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMU1IUGFXNER5Q01JdnhwY2dMOWhwWmRkMTI2MTJpdjF2M0t6SDNtMmdsSWlRSTVtUWFCaU9EZ3VOU0RlQjFER1BCVml5MjBZRzdVUW15U1VuSGRVN2V4Z3Q0RnYyb3h6WjRWVEFaLXFvQjMxZnQ3ZTE0eWZHT2piWGVrNWdOUTViRUhoakZRM3FjM09UOXJKZEpFQUNlalJCcGg0d2Q5SlVuZ1BSY1E?oc=5"
+    },
+    {
+      "media": "franceinfo- Immobilier",
+      "titre": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
+      "url": "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

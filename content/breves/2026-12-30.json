@@ -135,5 +135,25 @@
       "Téléphone au volant : en Moselle, les automobilistes récidivistes risqueront gros dès le 1er janvier 2027",
       "Téléphone au volant : en Moselle, les automobilistes récidivistes risqueront gros dès le 1er janvier 2027"
     ]
+  },
+  {
+    "titre": "Nouveaux taux du LEP, Livret A, LDDS et PEL à partir du 1er février",
+    "texte": "Les taux du LEP, du Livret A et du LDDS seront publiés le 1er février 2027 ; le PEL passera à 2,50 % dès vendredi.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-30T11:13:52+00:00",
+    "titres_sources": [
+      "LEP, Livret A : les taux attendus en février, le PEL monte à 2,50 % dès vendredi",
+      "LEP, Livret A, LDDS, PEL... La liste des nouveaux taux attendus au 1er février 2027"
+    ]
+  },
+  {
+    "titre": "Seuil du malus automobile 2027 à 103 g CO₂",
+    "texte": "Le malus automobile sera appliqué aux véhicules dépassant 103 g de CO₂/km en 2027 ; un modèle à 49 950 € verrait son malus s’élever à 90 000 €.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-30T11:13:52+00:00",
+    "titres_sources": [
+      "Malus Automobile 2027 : Un Nouveau Seuil à 103 g de CO₂",
+      "90 000 € de malus pour une voiture à 49 950 €"
+    ]
   }
 ]
