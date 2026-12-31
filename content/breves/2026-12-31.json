@@ -241,5 +241,23 @@
       "En 2027, rechargez votre voiture électrique en heures creuses avec cette borne connectée 7,2 kW en promotion",
       "Vous rechargez votre voiture électrique à la maison ? Ce câble Type 2 passe à 94,05 €"
     ]
+  },
+  {
+    "titre": "LDC prend le contrôle d'HappyVore, présidence maintenue",
+    "texte": "Le groupe LDC aurait acquis le spécialiste des protéines végétales HappyVore, tout en maintenant Guillaume Dubois à la présidence, selon une annonce du groupe. Aucun montant de l'opération n’a été communiqué.",
+    "rubrique": "entreprise",
+    "publie_le": "2026-12-31T19:44:43+00:00",
+    "titres_sources": [
+      "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC"
+    ]
+  },
+  {
+    "titre": "Matignon sollicite clémence fiscale pour 40 000 salariés",
+    "texte": "Le gouvernement aurait demandé à l'administration fiscale de faire preuve de bienveillance envers les salariés concernés par la taxation rétroactive des indemnités de licenciement, qui s’appliquera en 2027. Environ 40 000 personnes seraient visées parmi plus de 800 000 bénéficiaires.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-31T19:44:43+00:00",
+    "titres_sources": [
+      "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement"
+    ]
   }
 ]
