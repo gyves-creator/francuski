@@ -179,5 +179,25 @@
       "\"On n'est pas censé être présumé innocent en France?\" Sur simple suspicion, les allocations pourront maintenant être suspendues",
       "Nouvelles règles concernant la suspicion de fraude aux allocations"
     ]
+  },
+  {
+    "titre": "Pénurie de carburant dans plusieurs stations TotalEnergies",
+    "texte": "Des stations-service TotalEnergies seraient à court de carburant, dont le GPL, dans plusieurs points de vente. Cette rupture pourrait contraindre les automobilistes à rechercher d’autres points d’approvisionnement, impactant la mobilité locale.",
+    "rubrique": "auto",
+    "publie_le": "2026-12-31T16:14:04+00:00",
+    "titres_sources": [
+      "De nombreuses petites stations-service ont cessé de vendre du carburant.",
+      "GPL. Carburant indisponible dans de nombreuses stations TotalEnergies"
+    ]
+  },
+  {
+    "titre": "Le CDI partagé séduit les jeunes, alternative aux contrats courts",
+    "texte": "Le CDI partagé séduirait de plus en plus de jeunes, qui pourraient travailler pour plusieurs entreprises sous un même contrat, alliant flexibilité et sécurité. Ce dispositif pourrait constituer une alternative aux contrats courts, limitant la précarité et facilitant la gestion des effectifs.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-31T16:14:04+00:00",
+    "titres_sources": [
+      "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?",
+      "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?"
+    ]
   }
 ]
