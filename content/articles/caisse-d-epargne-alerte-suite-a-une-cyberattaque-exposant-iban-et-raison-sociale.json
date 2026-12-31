@@ -1,0 +1,44 @@
+{
+  "slug": "caisse-d-epargne-alerte-suite-a-une-cyberattaque-exposant-iban-et-raison-sociale",
+  "titre": "Caisse d’Épargne : alerte suite à une cyberattaque exposant IBAN et raison sociale",
+  "chapeau": "La Caisse d’Épargne a informé ses clients d’une fuite d’IBAN et de raison sociale à la suite d’une cyberattaque. L’établissement invite les titulaires à surveiller leurs comptes et à vérifier leurs opérations.",
+  "corps": "## Une fuite d’informations bancaires\nLe 31 décembre 2026, la Caisse d’Épargne a publié une alerte après qu’une attaque informatique ait permis la divulgation d’identifiants bancaires (IBAN) ainsi que de la raison sociale des clients concernés. L’annonce, diffusée par la banque, indique que les données exposées peuvent être exploitées par des fraudeurs pour réaliser des prélèvements ou des virements non autorisés.\n\n## Conséquences pour les titulaires de comptes\nL’exposition d’un IBAN, même sans code secret, constitue un risque de fraude : les escrocs peuvent tenter de mettre en place des prélèvements frauduleux ou de se faire passer pour le titulaire lors d’opérations de paiement. La raison sociale, quant à elle, facilite l’identification des entreprises ou des particuliers visés, augmentant la pertinence des tentatives d’hameçonnage.\n\n## Mesures recommandées aux clients\nLa Caisse d’Épargne conseille aux personnes concernées de :\n- Vérifier régulièrement l’historique de leurs comptes sur le site officiel ou l’application mobile ; toute opération inconnue doit être signalée immédiatement.\n- Contacter le service client de la banque dès la moindre suspicion de mouvement suspect, en utilisant les coordonnées disponibles sur le site officiel de la Caisse d’Épargne.\n- Mettre à jour, le cas échéant, leurs moyens d’authentification (codes d’accès, mots de passe) et activer les dispositifs de sécurité proposés (authentification à deux facteurs).\n- S’informer sur les procédures de signalement de fraude auprès de la plateforme officielle du gouvernement (service-public.fr) ou du site de la Banque de France.\n\n## Suivi de l’incident par la banque\nDans son communiqué, la Caisse d’Épargne indique qu’elle a déclenché une enquête interne et collaboré avec les autorités compétentes pour identifier l’origine de l’intrusion. Aucun chiffre relatif au nombre de comptes touchés n’a été communiqué. La banque précise que les mesures de sécurisation des systèmes d’information sont renforcées afin de prévenir de futurs incidents.\n\nLes clients doivent rester vigilants pendant les prochains jours, car les tentatives de fraude peuvent se manifester après la divulgation initiale. En cas de doute, il est recommandé de consulter les informations disponibles sur le site officiel de la Caisse d’Épargne ou de se rendre dans une agence pour obtenir un accompagnement personnalisé.",
+  "mots_cles": [
+    "cyberattaque",
+    "IBAN",
+    "fraude bancaire",
+    "Caisse d’Épargne",
+    "sécurité des comptes"
+  ],
+  "rubrique": "placements",
+  "publie_le": "2026-12-31T15:13:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Paris_-_Palais_Brongniart_-_grille.JPG/1280px-Paris_-_Palais_Brongniart_-_grille.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Remi Mathis",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Palais_Brongniart_-_grille.JPG",
+    "legende": "Paris - Palais Brongniart - grille",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Paris - Palais Brongniart - grille.JPG"
+  },
+  "sources": [
+    {
+      "media": "Tom's Guide",
+      "titre": "Des IBAN exposés après une cyberattaque : la Caisse d’Épargne alerte ses clients",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMkxLTGR0aWM3NTk5a2ZNRjZ3T1ZHX1p2MEI1dDBqSUJrVjl3alJOcTBaS3pGZV94aUVHbV91Ni1XLUROMUpCUTgzSU1IWDYwSVlmaTdfVlZSV2RlUGdLTWFzMU1KRzloNnVQQ3pOcmtmNzV1anpLeFgzUGpsb3dEenFuakUxWTZMTGpTTXpCbklNQVpVZE9nc2lhVWpfRlB6bWVJQm1R?oc=5"
+    },
+    {
+      "media": "Cyberattaque.org",
+      "titre": "La Caisse d’Épargne alerte après une cyberattaque",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmZqME9lc081cERTYjhxM2pXYlJEQXBuMmswXzRnVHhDTjBWajZmOUdYU0d4dmEtZ1c2cS1hcFlVY3VER09rMlBzZjdSeVRjZVBGQUc3QkxnTldsaWE3WjRFX1BXbW1MNmIyeDEwcF84Q2lGakFVOXNqYlotQlM4WjN1RlNiQjdJRVphalFZNDZVZmczYUVDMk4tOXFwbHdyeFNwMjRrbTNpSFN1NWZKVw?oc=5"
+    },
+    {
+      "media": "Frandroid",
+      "titre": "Raison sociale et IBAN exposés : pourquoi la fuite chez la Caisse d'Épargne intéresse les escrocs",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTkZ3dHBMbU9Ld1BSUDJORGFRRmRWeGZuRUNFakZhUlctRTM2YVlkMm9DQWhiY1ByVHBNanRMRXVGZ3FsaHVWZ0sxV1htNF9yR2pLTDJjTEQ3OElNQjhnRUtVZUlRakR0WDFKQ0l4cFBZX2JUTDUtT0FOTjAtbmxVdFNzRmNXNVZ5cW1fZEtOdzV6alVyRVZFRjJFOWs0czQ4NnJ5SU44b1pPYl9NMWN6cWFDcDVvZW5fUk5SYnhFUEZRMXNkSE1QdWRRV3RoM3JzT29zTHZOYkhWZ2ZoVG90MFd2NFZBVV9qWGFkQkZtT3FrbVBqbXc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}
