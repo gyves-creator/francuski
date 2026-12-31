@@ -288,5 +288,25 @@
     "titres_sources": [
       "135 € d'amende même sur une place de parking délimitée : ce qui change pour les automobilistes dès le 1er janvier 2027"
     ]
+  },
+  {
+    "titre": "Eiffage cotée à Euronext, put CAC 40 2400 échéance 27 sept",
+    "texte": "Eiffage SA est cotée sur Euronext Paris. Un put CAC 40 à 2 400 €, échéance 27 septembre, est disponible sur le même marché.",
+    "rubrique": "placements",
+    "publie_le": "2026-12-31T21:13:41+00:00",
+    "titres_sources": [
+      "EIFFAGE Cours Action FGR, Cotation Bourse Euronext Paris",
+      "CAC 40 PUT 2400 09/27 (10) (PXAU272400) - Cours Option | FREX04651441 - Cotation EURONEXT PARIS MONEP"
+    ]
+  },
+  {
+    "titre": "Hausse du SMIC au 1 janvier 2027, nouvelles aides aux citoyens",
+    "texte": "Le salaire minimum devrait être relevé à partir du 1 janvier 2027, avec un élargissement des dispositifs d’aide aux citoyens. Les entreprises devront ajuster leurs budgets de rémunération en conséquence.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-31T21:13:41+00:00",
+    "titres_sources": [
+      "Augmentation du salaire minimum à compter du 1er janvier 2027 : à quoi les travailleurs et les entreprises doivent-ils être attentifs ?",
+      "À compter du 1er janvier 2027 : augmentation du salaire minimum, élargissement des politiques de soutien aux citoyens."
+    ]
   }
 ]
