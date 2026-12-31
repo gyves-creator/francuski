@@ -1,0 +1,44 @@
+{
+  "slug": "suspension-sans-salaire-de-nikita-kucherov-impacts-pour-le-joueur-et-le-club",
+  "titre": "Suspension sans salaire de Nikita Kucherov : impacts pour le joueur et le club",
+  "chapeau": "Le club de la Lightning de Tampa Bay a suspendé le buteur Nikita Kucherov sans salaire en vue d’un éventuel échange. Cette décision soulève des questions sur les revenus du joueur et sur la gestion salariale du club.",
+  "corps": "## Suspension et perte de salaire\nLa suspension de Nikita Kucherov implique une suspension de la rémunération prévue dans son contrat. En l’absence de salaire pendant la période de suspension, le joueur voit son revenu annuel diminuer proportionnellement à la durée de la mesure. Le mécanisme de suspension sans salaire est prévu par la convention collective de la Ligue nationale de hockey (LNH) et s’applique lorsque le club estime qu’une sanction disciplinaire ou une décision stratégique justifie la privation de la rémunération.\n\n## Perspectives d’échange et implications pour le club\nL’annonce indique que la suspension s’inscrit dans une démarche d’échange. Un transfert de joueur entraîne le transfert du contrat, y compris le montant du salaire, vers la nouvelle équipe. Le club cédant peut ainsi libérer une partie du plafond salarial, un facteur clé dans la construction d’une équipe compétitive. Le salaire de Kucherov, même s’il n’est pas perçu pendant la suspension, reste comptabilisé dans le plafond tant que le contrat n’est pas transféré.\n\n## Conséquences budgétaires pour le joueur\nPour le joueur, la suspension sans salaire représente une perte de revenu immédiate. La plupart des joueurs peuvent toutefois bénéficier de garanties contractuelles, comme des clauses de bonus ou des assurances, qui peuvent atténuer l’impact. Il est conseillé à tout salarié concerné de vérifier les modalités de son contrat et les éventuelles dispositions de protection sur le site du ministère du Travail ou via le syndicat des joueurs de la LNH.\n\n## Que faire pour vérifier sa situation ?\nLes joueurs et les salariés du sport professionnel peuvent consulter leurs bulletins de paie, les accords collectifs et les communications officielles de la LNH pour confirmer l’application de la suspension. Les informations détaillées sont disponibles sur le site officiel de la ligue ou auprès des représentants syndicaux. En cas de doute, il est possible de solliciter un accompagnement juridique ou de se rapprocher des services de la direction du club.",
+  "mots_cles": [
+    "Nikita Kucherov",
+    "suspension",
+    "salaire",
+    "échange",
+    "NHL"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2026-12-31T05:14:08+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Nikita_Kucherov_140103.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Resolute",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nikita_Kucherov_140103.png",
+    "legende": "Tampa Bay Lightning forward Nikita Kucherov prior to a National Hockey League game in Calgary on January 3, 2014. The 2013-14 season was his rookie season in the NHL.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nikita Kucherov 140103.png"
+  },
+  "sources": [
+    {
+      "media": "arsenalsports.ca",
+      "titre": "Le Lightning suspend Kucherov sans salaire et cherche a l'ec",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVU5UEtFdUFadmh1QVZ3cEMyTnpZMnM1dnZHM0EzVy16TmR2N0JPYTlEOWZYbnpzemhJSWVseExNOE03OUFrckxyQzFQLUhycDQ1bENKNWE3RjhGZTkzemZPcFkxck5ndDZ4MUFTeXcwOTR0MkpSell4SW5JZWxxb0tYZHAzVEEteHlOaQ?oc=5"
+    },
+    {
+      "media": "SwissHabs",
+      "titre": "Tampa Bay suspend Nikita Kucherov sans salaire en vue d'un échange",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1d2RUc4aWdWR3J3dHp6Q2s3Q0h5ZS15UTN0aUF0cndBejJXX2JWX1JHQWxFNFZiM1lmZzM2d3Uwd253QTZzZ253Sm9UYXlUS04tTU9ENlBabTF1SWFNZEVfS3U1S21YM1pZZ2c4V3FPRVBkeHJDQXZlV1Y2aGhCSlRCSjFoZlJMLVBSZWVweWwwWkIzRDVONEVTSks2Y3p4b01pcQ?oc=5"
+    },
+    {
+      "media": "La Presse",
+      "titre": "Lightning de Tampa Bay | Nikita Kucherov suspendu sans salaire et bientôt échangé",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkYwbExtT0ZKYnZEX1BwM3ZLSDYzbE1SV2N3a2FDQXo4SnJ3cWFZam0yUm1rOGxPSWduS2RSZS1SZWt4ZVJ0MXRfOW9HOWZjVWU5ejhkMG1jZDQ0LVp5VmJHZmdWVmJTdkVHLWV4TS05ZWZaeHBUdGF5NlptT0NhUzZoVDEyOFJrZ0ZEYjdwZy1ZdWpyZHM2ZjI3NGtVUjlmYUhhemUwR193MmZtckRocWtLM1BTdkxtN0FKX3h3aHpvWDlHTFVHeVBiVjU?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}

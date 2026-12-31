@@ -1,0 +1,49 @@
+{
+  "slug": "impots-gouv-fr-hors-ligne-tous-les-services-fiscaux-indisponibles",
+  "titre": "Impôts.gouv.fr hors ligne : tous les services fiscaux indisponibles",
+  "chapeau": "Le site officiel des impôts, impots.gouv.fr, est momentanément inaccessible, interrompant l’accès aux démarches en ligne. Cette coupure, attribuée à un incident de cybersécurité, bloque la déclaration, le paiement et la consultation des informations fiscales.",
+  "corps": "## Une interruption totale des services en ligne\nLe portail impots.gouv.fr ne répond plus, ce qui suspend l’ensemble des services numériques proposés par l’administration fiscale. Aucun contribuable ne peut se connecter pour déclarer ses revenus, régler ses impôts ou consulter son espace personnel. L’indisponibilité concerne également les outils de simulation, de paiement en ligne et les services de correspondance électronique.\n\n## Conséquences pour les usagers\nL’arrêt des services en ligne contraint les contribuables à recourir aux alternatives classiques. Les démarches téléphoniques, les guichets des centres des finances publiques ou les envois postaux restent opérationnels. Les échéances fiscales habituelles continuent de courir, mais les contribuables ne pourront pas régler leurs obligations via le site tant que la panne persiste. Il est recommandé de vérifier régulièrement la disponibilité du site sur le portail officiel du service public ou via les communiqués de la Direction Générale des Finances Publiques.\n\n## Suivi de la situation\nL’incident a été signalé par les services de la Direction Générale des Finances Publiques, qui travaille à la remise en ligne du site. Aucun détail supplémentaire sur la nature de la cyberattaque n’a été communiqué. Les usagers peuvent s’informer de l’évolution du problème en consultant le site du ministère des Finances ou en appelant le numéro national des impôts. En cas de besoin urgent, les formulaires papier restent disponibles dans les points d’accueil des services fiscaux.\n\n## Alternatives temporaires\nEn attendant le rétablissement complet, les contribuables peuvent :\n- Utiliser le service téléphonique dédié aux déclarations et paiements ;\n- Se rendre dans un centre des finances publiques pour déposer une déclaration papier ;\n- Envoyer leurs documents par courrier recommandé. \nCes solutions permettent de respecter les obligations fiscales malgré l’indisponibilité du portail numérique.\n\nL’incident souligne la dépendance croissante aux services en ligne et la nécessité de disposer de solutions de secours. La Direction Générale des Finances Publiques a indiqué qu’elle met tout en œuvre pour restaurer l’accès dans les meilleurs délais.",
+  "mots_cles": [
+    "impots.gouv.fr",
+    "services fiscaux",
+    "cybersécurité",
+    "déclaration en ligne",
+    "administration fiscale"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2026-12-31T05:14:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Avis_d%27imp%C3%B4t_2020_-_Taxe_d%27habitation.jpg/1280px-Avis_d%27imp%C3%B4t_2020_-_Taxe_d%27habitation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Direction générale des finances publiques",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Avis_d%27imp%C3%B4t_2020_-_Taxe_d%27habitation.jpg",
+    "legende": "en-tête de l'avis d'impôt de la taxe d'habitation 2020",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Avis d'impôt 2020 - Taxe d'habitation.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Est Républicain",
+      "titre": "Cybersécurité. Le site des impôts inaccessible, les services en ligne à l'arrêt",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNkJ1RlZ4d1gxUTJ3RGNBdG9fWG9KTENPZlJTQ2d0U0dBWThQdm1ZcWxGd0V6UnhrWDVhOEg1U1hqV0lPSEFHRURyZmMxWkVxa01yeHJDU3lRMGgwU2pCQlRoSU5ydmw2TlFPWDZJTEhSU0tmLUlIMGpVekpwWFJ2SGtrNDBYM1BoY2NsWEt0aHZfNXFERWtvbHRSNEwwMHd5RmctVkFlVGE3MzVuc3dha1NObWZyU1JSYWQyZVBKdmV3OEY3M2c?oc=5"
+    },
+    {
+      "media": "Le Bien Public",
+      "titre": "Cybersécurité. Le site des impôts inaccessible, les services en ligne à l'arrêt",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU3BqeTh1Wmd0TV85cm5CTWRteTFWZjBOV2E1S25FbHRGVXJIX2ZzOFRtXzkzZjV6VC1pN2o4Vjl5aDhWdVFneFB0aHZTVGU4UE9BVU1ZUE5iX25QaVVFVHB1dWpJNGoxZTFCNG1IeGxsejVoaUhacW5ZWm1ZS1RxMGpyRGFWVGlZTlV2VGp1ei1CM01Wam5WcW9XdW9SUE1INFpHQllVMEZqbFg5ZTR6c3ptSHVUdkViUnlMbmwwRGo5UQ?oc=5"
+    },
+    {
+      "media": "Le JSL",
+      "titre": "Cybersécurité. Le site des impôts inaccessible, les services en ligne à l'arrêt",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeWFSUFFWUU9valdHcnhhT256SDJmUGJFU0dRVnBoU3Q2dnEzUlRxamVrbmlqVFBleFB1T0ZOWlRicjBjX0tUa01aUXdvTVY5RGFNRGZmQ2ZocDE5a3BTRHBHNlJMR0pBb09JOW9BRHVfeTFNMXNVb2FLbkN1M3UxemtWVktyNVUxTlRxZEQtY3V4Y25uZDRmeUVYY21NRWlYNmxHQ2ZZOGQwZkxjanR2aUktTEQ2MHB4UGxV?oc=5"
+    },
+    {
+      "media": "Cyberattaque.org",
+      "titre": "Impots.gouv.fr inaccessible : tous les services fiscaux à l'arrêt",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1BfUUJPc2xBVGltdGdoTXRYLVNHdFhVUW5pcEhrZFVEWENoeEc2OFNidk9LNkdPSnEtc0FqS2dJTnBwWHRLSlEwTTFyLUF4R3ZvdmxzWkhYdllkcGNuQnJJeTEzX1hXazVNVjl3cFpRU05rc2U3Qm5vMnItczlTX3czUnhqcHByb1ZDQmFrc1AzSGdVeV9QWHdfVUltOEVJZ2MzSmFtd3oteHM0WTlGUDItb3RzRlViQkZJbXNCVHE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 4
+}
