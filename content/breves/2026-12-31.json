@@ -199,5 +199,27 @@
       "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?",
       "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?"
     ]
+  },
+  {
+    "titre": "Nouvelles mesures du 1 janvier 2027 affectent loyers, énergie et taxes",
+    "texte": "À compter du 1 janvier 2027, le cadre juridique et tarifaire des loyers, du gaz, des timbres fiscaux et des diagnostics de performance énergétique est revu, avec de nouvelles obligations pour les chaudières et des ajustements de la retraite.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-31T16:43:40+00:00",
+    "titres_sources": [
+      "Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
+      "Immobilier & droit de la construction : ce qui a changé au 1er janvier 2027",
+      "DPE, loyers impayés, gaz : ce qui change au 1er janvier 2027",
+      "Loyers impayés, soldes d’hiver, hausse des timbres… Ce qui change au 1er janvier"
+    ]
+  },
+  {
+    "titre": "Réforme du chômage et mesures d'emploi prévues pour 2027",
+    "texte": "Depuis un an, la réforme du chômage modifie le marché du travail ; en 2027, de nouvelles dispositions s’appliquent aux salariés et aux indépendants, impactant les cotisations et les dispositifs d’indemnisation.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2026-12-31T16:43:40+00:00",
+    "titres_sources": [
+      "Des salariés aux indépendants, comme la réforme du chômage change le marché du travail depuis un an",
+      "Ce qui change en 2027 pour le travail et l'emploi"
+    ]
   }
 ]
