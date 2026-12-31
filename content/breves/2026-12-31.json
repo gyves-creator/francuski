@@ -83,5 +83,25 @@
       "INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
       "Cyberattaques : le site des impôts suspendu jusqu'au 4 janvier, le traitement des permis de conduire également touché"
     ]
+  },
+  {
+    "titre": "Pirate du site cadastral : données propriétaires compromises",
+    "texte": "Dans la nuit du 23 au 24 décembre, le service du plan cadastral a été piraté, entraînant le vol de comptes utilisateurs et de documents sur parcelles, locaux et propriétaires. Les propriétaires pourraient voir leurs données exploitées, augmentant le risque de fraudes ou d’usurpation d’identité.",
+    "rubrique": "immobilier",
+    "publie_le": "2026-12-31T10:13:55+00:00",
+    "titres_sources": [
+      "Quels sont les risques encourus par les propriétaires après le piratage du site du cadastre ?",
+      "Quels sont les risques encourus par les propriétaires après le piratage du site du cadastre ?"
+    ]
+  },
+  {
+    "titre": "Taxe attentat assurance +31 % dès le 1er janvier 2027",
+    "texte": "La taxe dite « attentat » appliquée aux contrats d’assurance augmentera de 31 % à compter du 1 janvier 2027. Les assurés devront ainsi payer davantage, ce qui affectera le coût des polices d’assurance habitation et automobile.",
+    "rubrique": "fiscalite",
+    "publie_le": "2026-12-31T10:13:55+00:00",
+    "titres_sources": [
+      "Taxe attentat 2027 : +31 % dès le 1er janvier, combien paierez-vous avec une maison et deux voitures ?",
+      "La « taxe attentat » des contrats d'assurance augmente de 31 % au 1er janvier 2027"
+    ]
   }
 ]
