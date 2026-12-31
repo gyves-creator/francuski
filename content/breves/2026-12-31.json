@@ -259,5 +259,25 @@
     "titres_sources": [
       "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement"
     ]
+  },
+  {
+    "titre": "Début du versement des allocations de décembre fixé au 6 janvier 2027",
+    "texte": "La Direction des Bourses a annoncé que le versement des allocations de décembre commencera le 6 janvier 2027. Cette date marque le lancement du paiement pour les bénéficiaires.",
+    "rubrique": "aides-social",
+    "publie_le": "2026-12-31T20:13:38+00:00",
+    "titres_sources": [
+      "Allocations de décembre : la Direction des Bourses fixe le démarrage au 6 janvier 2027",
+      "Bourses d’études : le paiement des allocations de décembre démarre le 6 janvier 2027"
+    ]
+  },
+  {
+    "titre": "Pas d'augmentation de la pension du 8 janvier, hausse de 1,8 % différée",
+    "texte": "Le versement de la pension prévu le 8 janvier ne comportera pas la hausse de 1,8 %. L'augmentation sera appliquée à une date ultérieure non précisée.",
+    "rubrique": "retraite",
+    "publie_le": "2026-12-31T20:13:38+00:00",
+    "titres_sources": [
+      "Votre pension du 8 janvier n'augmentera pas : la date à laquelle la hausse de 1,8 % arrivera sur votre compte",
+      "Votre pension du 8 janvier n'augmentera pas : la date à laquelle la hausse de 1,8 % arrivera sur votre compte"
+    ]
   }
 ]
