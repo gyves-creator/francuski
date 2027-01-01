@@ -247,5 +247,25 @@
       "Sans la voiture électrique, le marché automobile français aurait plongé en 2026 !",
       "Voiture électrique en 2027 : les questions qui fâchent"
     ]
+  },
+  {
+    "titre": "Fin de l'exonération à vie du malus sur les voitures d'occasion",
+    "texte": "À compter de 2027, les automobilistes devront payer le malus sur les véhicules d'occasion, auparavant exonérés. La mesure pourrait alourdir le coût d’acquisition, malgré d’éventuels bénéfices liés à la carte grise.",
+    "rubrique": "auto",
+    "publie_le": "2027-01-01T15:13:56+00:00",
+    "titres_sources": [
+      "Marché de l’occasion : fin de cette exonération « à vie » du malus pour les voitures de ces automobilistes en France !",
+      "Voitures d'occasion : cette nouvelle règle sur la carte grise pourrait être bénéfique, mais elle risque de coûter plus cher aux automobilistes en 2027",
+      "Ce qui change pour les automobilistes en 2027 : malus, péages, aides à l’achat, ZFE…"
+    ]
+  },
+  {
+    "titre": "Hausse des charges pour retraités, automobilistes et fumeurs dès 1er janvier 2027",
+    "texte": "À partir du 1er janvier 2027, les retraités, les conducteurs et les fumeurs verront leurs factures augmenter, chaque catégorie étant concernée par de nouvelles taxes ou revalorisations. L’impact budgétaire s’ajoutera aux dépenses courantes.",
+    "rubrique": "retraite",
+    "publie_le": "2027-01-01T15:13:56+00:00",
+    "titres_sources": [
+      "Retraités, automobilistes, fumeurs : la facture salée du 1ᵉʳ janvier 2027, catégorie par catégorie"
+    ]
   }
 ]
