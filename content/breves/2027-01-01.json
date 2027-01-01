@@ -189,5 +189,24 @@
     "titres_sources": [
       "Augmentez le plafond insaisissable avec le SMIC en 2027 : 1 500,33 euros avec des primes proratisées"
     ]
+  },
+  {
+    "titre": "PSG envisage un package de 20 M€ pour Kenan Yıldız",
+    "texte": "Le club parisien se prépare à verser 10 M€ de salaire et 10 M€ de prime à la signature au jeune attaquant. Cette offre viserait à renforcer l’effectif avant la prochaine saison.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2027-01-01T13:59:04+00:00",
+    "titres_sources": [
+      "Le PSG prêt à offrir 10 millions d'euros de salaire et 10 millions de bonus à Kenan Yıldız",
+      "La Gazzetta : le PSG prêt à offrir 10 M€ de salaire et une prime à la signature pour attirer Kenan Yıldız"
+    ]
+  },
+  {
+    "titre": "Chef d’une PME charentaise prépare l’acquisition d’une société en Finistère",
+    "texte": "Le dirigeant, déjà à la tête d’une petite entreprise en Charente, projette de reprendre une société proche du Finistère afin de mutualiser leurs moyens de production. L’opération devrait améliorer leur compétitivité.",
+    "rubrique": "entreprise",
+    "publie_le": "2027-01-01T13:59:04+00:00",
+    "titres_sources": [
+      "« Il faut mutualiser les moyens de production » : déjà à la tête d’une PME en Charente, il reprend une entreprise près en Finistère"
+    ]
   }
 ]
