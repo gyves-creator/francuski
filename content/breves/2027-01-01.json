@@ -43,5 +43,24 @@
     "titres_sources": [
       "CAC 40 en 2026 : +2,8 %, Paris à la traîne en Europe"
     ]
+  },
+  {
+    "titre": "Prime de déménagement pour familles nombreuses supprimée en 2027",
+    "texte": "La prime de déménagement versée aux familles nombreuses sera supprimée à compter du 1er janvier 2027, selon la CAF. Cette suppression élimine un soutien financier destiné aux ménages concernés, réduisant leur budget de relocalisation.",
+    "rubrique": "aides-social",
+    "publie_le": "2027-01-01T07:13:36+00:00",
+    "titres_sources": [
+      "CAF : la prime de déménagement des familles nombreuses supprimée par la loi dès le 1er janvier 2027",
+      "CAF : la prime de déménagement des familles nombreuses disparaît en 2027"
+    ]
+  },
+  {
+    "titre": "Plafond du crédit immobilier et apport à la hausse",
+    "texte": "Les autorités ont indiqué que le plafond maximal des prêts immobiliers ainsi que le niveau d’apport exigé augmentent, affectant les conditions d’emprunt. Cette évolution rend l’accès au financement plus contraignant pour les acquéreurs.",
+    "rubrique": "immobilier",
+    "publie_le": "2027-01-01T07:13:36+00:00",
+    "titres_sources": [
+      "Crédit immobilier : le plafond monte, l’apport aussi"
+    ]
   }
 ]
