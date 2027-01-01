@@ -1,0 +1,34 @@
+{
+  "slug": "retraite-quelles-evolutions-attendues-en-2027",
+  "titre": "Retraite : quelles évolutions attendues en 2027 ?",
+  "chapeau": "Un ensemble de réformes majeures est prévu pour 2027, touchant notamment le système de retraite. Les détails restent à préciser, mais les enjeux budgétaires et de protection sociale sont déjà évoqués.",
+  "corps": "## Enjeux prévus pour le système de retraite\nLe dispositif de retraite figure parmi les secteurs identifiés comme concernés par les changements annoncés pour 2027. Les mesures envisagées pourraient porter sur les critères d’éligibilité, le mode de calcul des pensions ou les modalités de départ à la retraite. Toute modification de ces paramètres a un impact direct sur le revenu des futurs retraités et sur la charge financière du régime pour l’État.\n\nCes réformes s’inscrivent dans un contexte de vieillissement de la population et de pression budgétaire croissante. Elles visent généralement à garantir la pérennité du système tout en assurant un niveau de vie compatible avec les besoins des seniors. Les acteurs concernés sont les salariés en activité, les indépendants, les fonctionnaires ainsi que les personnes déjà à la retraite qui pourraient voir leurs droits réévalués.\n\n## Comment suivre l’évolution et vérifier son impact\nLes informations officielles seront diffusées par les ministères compétents, notamment le ministère des Solidarités et de la Santé et la Caisse nationale d’assurance vieillesse. Les sites publics tels que service-public.fr, impots.gouv.fr ou info-retraite.fr offrent des fiches pratiques pour chaque type de régime (général, agricole, fonctionnaire, etc.).\n\nPour connaître sa situation personnelle, il est recommandé de consulter son relevé de carrière en ligne, de vérifier les points acquis et de simuler le montant de la future pension via les simulateurs mis à disposition par les organismes de retraite. En cas de doute, le contact direct avec son centre de gestion ou la caisse d’assurance vieillesse permet d’obtenir des réponses précises.\n\n## Points de vigilance pour les ménages\nMême en l’absence de chiffres concrets, les ménages peuvent anticiper les effets d’une réforme en réévaluant leurs projets d’épargne retraite. Les dispositifs d’épargne salariale, les plans d’épargne retraite (PER) ou les assurances-vie restent des outils de constitution de capital, mais il convient de vérifier régulièrement les conditions d’alimentation et les modalités de sortie.\n\nEn résumé, les réformes de retraite prévues pour 2027 sont annoncées comme majeures, sans que les modalités exactes soient encore publiées. Les personnes concernées doivent rester attentives aux communications officielles et actualiser leurs informations personnelles via les services publics afin de mesurer l’impact potentiel sur leur budget futur.",
+  "mots_cles": [
+    "retraite",
+    "réforme 2027",
+    "pension",
+    "budget",
+    "sécurité sociale"
+  ],
+  "rubrique": "retraite",
+  "publie_le": "2027-01-01T06:13:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Elderly_Farmer_and_Young_Girl_%28%22The_Unequal_Couple%22%29_%28SM_1340%29.png/1280px-Elderly_Farmer_and_Young_Girl_%28%22The_Unequal_Couple%22%29_%28SM_1340%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilhelm Leibl",
+    "licence": "PDM-owner",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Elderly_Farmer_and_Young_Girl_(%22The_Unequal_Couple%22)_(SM_1340).png",
+    "legende": "unequal partners · old man · historical person (LENZ) - historical person (LENZ) in a double-portrait (+ half-length portrait) · adolescent, young woman, maiden · historical person (STEININGER,Therese",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Elderly Farmer and Young Girl (\"The Unequal Couple\") (SM 1340).png"
+  },
+  "sources": [
+    {
+      "media": "Centre Presse Aveyron",
+      "titre": "Votre argent : taux des livrets d'épargne, retraite, assurances, dons d'argent, énergie... Ces changements majeurs qui vous attendent en 2027",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQelV3dUphSVAyQlVPUGlIVG5zU2xwc3k4cEJVYTdvV1JZdkhHNUd0eURUaDBFWFRRTmx0b0I3R19ua0t6Mnk5OFhXTzNKd3REVWphVjFSTmJHUHJHZU5Vb3RtVlNtYkkyZThRMHMxd3hsNnk0N21taHp3bUp0bEpfUFJYZ19xSlhUYXZ0M2RqNkhkMWdGQ0hKZXR0WVd1ZjlLSU4teEttNndkQW1feXdIMEZTY0FwZ00zQkoza2gxamx1X1RuR21fQVpUelhDMHJHUnRFZzNvZGdldjdXOU9ZRWpCWmJiQlhUR3h6OU1MMmZpaTYyUEZ5cVl4a1gwcGtPaEV4NUpXRzM0akVHN19LaHlJSE9zRmVo?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
