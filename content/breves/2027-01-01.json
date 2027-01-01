@@ -62,5 +62,23 @@
     "titres_sources": [
       "Crédit immobilier : le plafond monte, l’apport aussi"
     ]
+  },
+  {
+    "titre": "Taxe sur les logements vacants à Paris doublée dès 2027",
+    "texte": "À compter du 1er janvier 2027, la mairie de Paris envisage de doubler la taxe sur les logements vacants, estimant que cela découragerait les propriétaires de laisser leurs biens inoccupés. La mesure viserait à augmenter les recettes fiscales locales.",
+    "rubrique": "immobilier",
+    "publie_le": "2027-01-01T07:44:48+00:00",
+    "titres_sources": [
+      "«La mairie de Paris pratique une fiscalité cynique» : pourquoi la taxe sur les logements vacants n’est pas efficace"
+    ]
+  },
+  {
+    "titre": "Nouveau DPE : 300 000 logements retirés du statut de passoire",
+    "texte": "À partir du 1er janvier, le nouveau calcul du DPE pourrait retirer environ 300 000 logements du classement de passoires énergétiques, favorisant les habitations chauffées à l'électricité. Cette révision devrait alléger la charge financière des propriétaires concernés.",
+    "rubrique": "immobilier",
+    "publie_le": "2027-01-01T07:44:48+00:00",
+    "titres_sources": [
+      "Grâce à un nouveau calcul du DPE, environ 300 000 logements ne sont plus considérés comme des passoires énergétiques à partir du 1er janvier"
+    ]
   }
 ]
