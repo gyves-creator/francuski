@@ -227,5 +227,25 @@
     "titres_sources": [
       "Fini le cumul des APL et de l'avantage fiscal lié au rattachement d'un étudiant : en 2027, certains parents devront choisir"
     ]
+  },
+  {
+    "titre": "Un menuisier reçoit le titre de Maître artisan",
+    "texte": "Un menuisier a reçu le titre de Maître artisan, récompensant son entreprise et ses salariés. Cette distinction souligne l’excellence du savoir‑faire artisanal.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2027-01-01T14:43:35+00:00",
+    "titres_sources": [
+      "« Un titre qui récompense l’entreprise et mes salariés » : Ce menuisier reçoit le titre de Maître artisan",
+      "« Un titre qui récompense l’entreprise et mes salariés » : Ce menuisier reçoit le titre de Maître artisan"
+    ]
+  },
+  {
+    "titre": "Voiture électrique, pilier du marché auto français 2027",
+    "texte": "Selon les analyses, l’absence de véhicules électriques aurait entraîné une forte chute du marché automobile français en 2026. Le secteur suscite désormais des interrogations quant à son évolution en 2027.",
+    "rubrique": "auto",
+    "publie_le": "2027-01-01T14:43:35+00:00",
+    "titres_sources": [
+      "Sans la voiture électrique, le marché automobile français aurait plongé en 2026 !",
+      "Voiture électrique en 2027 : les questions qui fâchent"
+    ]
   }
 ]
