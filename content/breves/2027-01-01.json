@@ -90,5 +90,14 @@
       "Voiture électrique : quelle enseigne de supermarchés propose les meilleurs prix pour recharger votre véhicule",
       "Voiture électrique : quelle enseigne de supermarchés propose les meilleurs prix pour recharger votre véhicule ?"
     ]
+  },
+  {
+    "titre": "Assurance-maladie: remboursement réduit de certains médicaments en 2027",
+    "texte": "L'Assurance-maladie réduira le remboursement des médicaments jugés à efficacité modérée ou faible dès 2027, touchant notamment Vogalène, Tiorfan et Spasfon. Les mutuelles devront compenser, ce qui pourrait leur coûter plus d'un milliard d'euros.",
+    "rubrique": "aides-social",
+    "publie_le": "2027-01-01T09:14:43+00:00",
+    "titres_sources": [
+      "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027"
+    ]
   }
 ]
