@@ -376,5 +376,23 @@
     "titres_sources": [
       "Trop-perçu de loyer réclamé par votre locataire après un premier jugement : opposer la chose jugée et contester la nouvelle demande"
     ]
+  },
+  {
+    "titre": "Neige abondante paralysant les routes alpines, temps de trajet multiplié",
+    "texte": "Des automobilistes sont bloqués dans les Alpes, où la chute de neige rend la progression d’un kilomètre aussi lente qu’une heure. Les autorités locales appellent à la prudence et à l’annulation des déplacements non essentiels.",
+    "rubrique": "auto",
+    "publie_le": "2027-01-01T21:29:15+00:00",
+    "titres_sources": [
+      "\"Une heure pour faire un kilomètre\" : dans les Alpes, des automobilistes coincés sur les routes à cause des chutes de neige abondantes"
+    ]
+  },
+  {
+    "titre": "Cybermenaces : impôts, CAF et Assemblée ciblés en 2027",
+    "texte": "Une analyse indique que la France pourrait rester une cible facile pour les pirates en 2027, les services fiscaux, la CAF et le Parlement étant jugés vulnérables. Cette exposition risque d’alourdir les dépenses de cybersécurité publique.",
+    "rubrique": "fiscalite",
+    "publie_le": "2027-01-01T21:29:15+00:00",
+    "titres_sources": [
+      "Impôts, CAF, Assemblée nationale : pourquoi la France restera une cible facile pour les pirates en 2027 — Frandroid"
+    ]
   }
 ]
