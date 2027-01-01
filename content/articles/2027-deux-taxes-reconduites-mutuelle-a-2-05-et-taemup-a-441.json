@@ -1,0 +1,44 @@
+{
+  "slug": "2027-deux-taxes-reconduites-mutuelle-a-2-05-et-taemup-a-441",
+  "titre": "2027 : deux taxes reconduites, mutuelle à 2,05 % et TAEMUP à 441 €",
+  "chapeau": "Le gouvernement a confirmé la poursuite de la taxe de 2,05 % sur les mutuelles via l’article 49.3, et a fixé la taxe bateau TAEMUP à 441 € pour un moteur de 200 ch. Ces deux mesures concernent les assurés et les propriétaires de bateaux motorisés et seront visibles sur les prochains avis d’imposition.",
+  "corps": "## Taxe sur les mutuelles\nLe taux de 2,05 % appliqué aux cotisations des mutuelles a été reconduit par le recours à l’article 49.3 de la Constitution. Cette procédure permet à l’exécutif de faire adopter la mesure sans vote parlementaire, à moins qu’une motion de censure ne soit déposée. Le taux s’applique aux primes versées aux assurés, tant aux particuliers qu’aux entreprises qui souscrivent une couverture mutualiste. Les assurés peuvent vérifier l’application de ce prélèvement sur leur prochaine notice d’imposition ou en consultant les simulateurs disponibles sur service‑public.fr ou impots.gouv.fr.\n\n## Taxe bateau (TAEMUP) 2027\nLe dispositif TAEMUP, destiné aux bateaux à moteur, fixe pour 2027 une redevance de 441 € pour un engin de 200 chevaux. Cette somme constitue le montant annuel à acquitter par les propriétaires de bateaux correspondant à cette puissance. Le calcul repose sur la puissance nominale du moteur et s’applique aux embarcations immatriculées en France. Les propriétaires peuvent s’assurer du montant exact en se référant aux barèmes publiés sur le site du ministère chargé du transport maritime ou sur service‑public.fr.\n\n## Conséquences pour les ménages et les finances publiques\nCes deux taxes augmentent les dépenses récurrentes des ménages concernés. La taxe mutuelle, prélevée directement sur les cotisations, représente un coût supplémentaire proportionnel aux primes souscrites. La TAEMUP, quant à elle, s’ajoute aux frais d’entretien et d’assurance du bateau. Du point de vue budgétaire, les recettes générées par la taxe mutuelle et la taxe bateau alimentent le budget de l’État, contribuant aux recettes fiscales globales. Les contribuables souhaitant vérifier leur situation ou contester un montant peuvent se rendre sur les plateformes officielles mentionnées ci‑dessus, où des outils de simulation et des contacts de services sont mis à disposition.\n\nCes mesures, déjà en vigueur pour l’année 2027, s’inscrivent dans la politique fiscale actuelle visant à diversifier les sources de financement public tout en ciblant des secteurs spécifiques.",
+  "mots_cles": [
+    "taxe mutuelle",
+    "TAEMUP",
+    "article 49.3",
+    "impôt bateau",
+    "budget"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2027-01-01T10:13:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Euro_coins_2.jpg/1280px-Euro_coins_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jesse Siirilä",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_2.jpg",
+    "legende": "Euro coins",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro coins 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Les Echos",
+      "titre": "Et une nouvelle taxe, une !",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmZsZUloTXRsUFRsMTRNcjN1S2dSY05GRmUxWFIzMzRxSTBKWm1Sb0V2TlB2eENnR3hRcWZGdUVRamlMMVNmaDZtMDNPMHIxaHJOT203SFZEQTVsUmdMUFBFdjRLNnE1LW5CNnpQeFZZRjZfT2dGcHhrZ1ZaeTBOTllWb0FubVVaY3FCUVJB?oc=5"
+    },
+    {
+      "media": "putsch.media",
+      "titre": "Mutuelles 2027 : la taxe de 2,05 % reconduite par le 49.3",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSFJSWGVYVGdHRnhMZkxpeEFwVWFfYW9ZeUZacEF2N3N6d29waldEYkU0a2RQNnduWXUwS2p3clVhTE1kMVpWLVNHbFpLb0tabkR3WkJ1dGp5QnhTTGtTMk1YNWMxU3dDck9QYmJsV0VrRnNLSHlWaHgxYVZFOTJSNmdQZDRzUERKRHc?oc=5"
+    },
+    {
+      "media": "Powerboat News",
+      "titre": "Taxe bateau 2027 (TAEMUP) : 441 € pour un 200 ch",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UdjljaTFKb05yWTJGYkpjSURuTVZRQnlBYVA0WHc0TzJuSzgzbmtPMmgzcmU0eVpRbHR1d1pqQko0NUJ0OUxhRGJqQktCNnZPMms4S1BabXVpSDJfaTZSS1NhV0tvSHBOMFR5LWFpcGNDYWRyOVE?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 3
+}

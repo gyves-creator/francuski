@@ -109,5 +109,15 @@
       "Impôts, permis, Assemblée nationale... Face à la vague de cyberattaques, Lecornu convoque une cellule de crise",
       "Permis de conduire, impôts, Assemblée nationale... Ce que l'on sait de la vague de cyberattaques qui vise les services publics"
     ]
+  },
+  {
+    "titre": "Retraites 2027 : abattement fiscal chute à 1000 €",
+    "texte": "Le dispositif d'abattement fiscal pour les retraités sera réduit de 4 439 € à 1 000 € dès 2027, limitant la déduction d'impôt. Parallèlement, la réforme prévoit une revalorisation des pensions de 1,8 % la même année.",
+    "rubrique": "retraite",
+    "publie_le": "2027-01-01T10:14:02+00:00",
+    "titres_sources": [
+      "Retraites 2027 : +1,8% promis, mais l'abattement fiscal passe de 4439€ à 1000€ (voici qui va vraiment perdre)",
+      "Combien les retraités vont perdre avec le nouvel abattement fiscal en 2027 ?"
+    ]
   }
 ]
