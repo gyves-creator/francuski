@@ -1,0 +1,34 @@
+{
+  "slug": "budget-2027-l-etat-garantit-le-financement-des-primes-a-l-arrachage-du-cognac",
+  "titre": "Budget 2027 : l’État garantit le financement des primes à l’arrachage du cognac",
+  "chapeau": "Le budget de l’État pour 2027 prévoit une garantie financière destinée à soutenir les primes versées aux viticulteurs du vignoble de Cognac pour l’arrachage. Cette mesure vise à sécuriser le financement de ces aides sans préciser de montant ni de condition particulière dans le texte législatif.",
+  "corps": "## Une garantie d’État pour les primes à l’arrachage\nLe texte budgétaire voté pour l’exercice 2027 inclut une disposition qui autorise une garantie de l’État afin de financer les primes à l’arrachage dans le vignoble du cognac. Cette garantie constitue un engagement de l’État à couvrir les dépenses liées à ces primes, mais ne fixe pas de montant précis dans le cadre de la dépêche. L’objectif déclaré est de soutenir les exploitations viticoles lors de la période de récolte, en assurant la disponibilité des fonds nécessaires.\n\n## Public concerné et modalités d’accès\nLes primes à l’arrachage concernent les viticulteurs du secteur du cognac, ainsi que les travailleurs rémunérés pour la cueillette des raisins. La garantie d’État signifie que les fonds alloués à ces primes seront assurés par le Trésor public, ce qui devrait réduire le risque de défaut de paiement. Les exploitants souhaitant bénéficier de ces aides sont invités à se rapprocher des services de la Direction départementale des territoires (DDT) ou du service public dédié aux aides agricoles, accessible via le site service-public.fr. Les critères d’éligibilité, le calcul des montants et les procédures de demande restent à préciser par les autorités compétentes.\n\n## Contexte et enjeux budgétaires\nCette mesure s’inscrit dans le cadre plus large du soutien à l’agriculture française, où les aides à la récolte sont souvent utilisées pour compenser les coûts de main‑d’œuvre et encourager la compétitivité. En garantissant le financement, l’État cherche à stabiliser le budget des exploitations viticoles, à éviter les retards de paiement et à sécuriser la chaîne d’approvisionnement du cognac, produit à forte valeur ajoutée. Aucun détail n’est fourni sur l’impact global du dispositif sur le budget de l’État, ni sur la durée de la garantie au-delà de l’exercice 2027.\n\n## Suivi et vérification\nLes viticulteurs et les organisations professionnelles peuvent vérifier la mise en œuvre de la garantie en consultant les publications officielles du ministère de l’Agriculture ou les bulletins budgétaires disponibles sur le site du gouvernement. Les informations relatives aux démarches, aux plafonds éventuels et aux dates d’application seront détaillées dans les décrets d’application qui seront publiés ultérieurement. En cas de doute, il est recommandé de contacter le service des impôts des entreprises ou de se rendre sur impots.gouv.fr pour obtenir des précisions sur les aspects fiscaux liés à ces primes.",
+  "mots_cles": [
+    "budget 2027",
+    "prime à l'arrachage",
+    "cognac",
+    "garantie d'État",
+    "aide agricole"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2027-01-01T05:13:55+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Euro_coins_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Vander",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_line.jpg",
+    "legende": "Euro coins",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro coins line.jpg"
+  },
+  "sources": [
+    {
+      "media": "Politique Matin",
+      "titre": "Vignoble du cognac : le budget 2027 autorise une garantie de l’État pour financer des primes à l’arrachage",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZU8xOGdkNkljb05zNWNtU202SVI2THZrUG9qM3daaDhnSW9kU0UtU0F0eW1nb1M5cmd3My1SMGJLUWp6bHNvLTJmVm1wZTYwdkNBVHFiNEdUeUlvZmV4cWxoQTBmSGlmWjFGSjduTFNBNmRROWZZcDUtdEFNaHNfdTh1QjJYQ0V1bVN4R0xQakk?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}

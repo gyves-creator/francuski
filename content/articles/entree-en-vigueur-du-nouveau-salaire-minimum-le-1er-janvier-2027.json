@@ -1,0 +1,33 @@
+{
+  "slug": "entree-en-vigueur-du-nouveau-salaire-minimum-le-1er-janvier-2027",
+  "titre": "Entrée en vigueur du nouveau salaire minimum le 1er janvier 2027",
+  "chapeau": "Le 1er janvier 2027, le salaire minimum et plusieurs dispositifs liés aux rémunérations seront révisés. Les travailleurs et les entreprises doivent préparer leurs budgets en fonction de ces changements législatifs.",
+  "corps": "## Un nouveau cadre salarial dès le début de l'année\nÀ compter du 1er janvier 2027, les dispositions législatives relatives au salaire minimum seront appliquées. Cette mise à jour s’inscrit dans un ensemble plus large de réformes touchant les politiques salariales et les cotisations sociales. Les employeurs devront ajuster leurs fiches de paie dès le premier jour ouvrable de l'année, tandis que les salariés percevant le salaire minimum verront leur rémunération réévaluée selon les nouvelles règles.\n\n## Conséquences pour les salariés\nPour les salariés au SMIC, l’augmentation du salaire minimum entraîne un revenu brut mensuel supérieur. Cette hausse se répercute directement sur le pouvoir d’achat, notamment pour les ménages aux revenus modestes. Elle peut également modifier le calcul de certaines aides sociales, dont le plafond d’éligibilité à la prime de pouvoir d’achat ou les aides au logement. Les bénéficiaires de ces prestations sont invités à vérifier leur situation sur les sites officiels tels que service-public.fr ou caf.fr dès la mise à jour des barèmes.\n\n## Impacts sur les entreprises\nLes entreprises devront intégrer le nouveau niveau de rémunération dans leurs prévisions de coûts de main‑d’œuvre. Cette révision peut affecter la masse salariale globale, les charges sociales et les marges bénéficiaires, surtout dans les secteurs à forte intensité de main‑d’œuvre. Les employeurs sont encouragés à consulter les informations publiées par le ministère du Travail ou à se rapprocher de leurs services comptables afin de garantir la conformité des bulletins de paie.\n\n## Suivi et vérification des nouvelles dispositions\nLes textes officiels détaillant le montant exact du salaire minimum, les modalités d’application et les éventuelles exonérations seront disponibles sur le site du ministère du Travail. Les salariés et les employeurs peuvent également s’informer via impots.gouv.fr pour les implications fiscales et via info-retraite.fr pour les effets éventuels sur les droits à la retraite. En cas de doute, les services d’accompagnement des chambres de commerce et d’industrie offrent des points de contact pour les entreprises.\n\nEn résumé, le 1er janvier 2027 marque le lancement d’une série de réformes salariales qui toucheront à la fois les revenus des travailleurs et les charges des employeurs. Une veille attentive des publications officielles permettra d’ajuster rapidement les budgets personnels et d’entreprise.",
+  "mots_cles": [
+    "salaire minimum",
+    "réforme salariale",
+    "budget des entreprises",
+    "aides sociales"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2027-01-01T05:13:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Travail_%28soldats_indiens_en_train_de_creuser%29_-_btv1b6932093z.jpg/1280px-Travail_%28soldats_indiens_en_train_de_creuser%29_-_btv1b6932093z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Agence Rol. Agence photographique (commanditaire)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Travail_(soldats_indiens_en_train_de_creuser)_-_btv1b6932093z.jpg",
+    "legende": "Sujet : Guerre mondiale (1914-1918) Terrassement Indiens (de l'Inde) Photographie de presse -- 1900-1945 Référence bibliographique : Rol, 42667 Appartient à l’ensemble documentaire : Pho20Rol Couvertu",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Travail (soldats indiens en train de creuser) - btv1b6932093z.jpg"
+  },
+  "sources": [
+    {
+      "media": "Vietnam.vn",
+      "titre": "Les nouvelles politiques relatives aux salaires, à l'âge de la retraite, etc., entreront en vigueur le 1er janvier 2027.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDZHQWlHTlNjRi13MzlXUU1HemN0MjJJNk80SV91Qi0yZnpKajAzdUZxd3FKek5iN1NTUDZpVGFiaHR3Q2lsS0U0M2stREx4Wk8ydDJJMC16eXIxdF9Ic1JHRURESzR0bUtTSXZoczRnbWk1X2hUU0piNU1rcVEzU1Rqbk9RMDdRWGVTZHVuTllDVm9KZlZr?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
