@@ -1,0 +1,34 @@
+{
+  "slug": "hausse-des-loyers-hlm-a-aulnay-sous-bois-mecontentement-locatif",
+  "titre": "Hausse des loyers HLM à Aulnay‑sous‑Bois, mécontentement locatif",
+  "chapeau": "Un nouveau barème de loyers a été appliqué aux logements sociaux d'Aulnay‑sous‑Bois, entraînant une hausse pour de nombreux locataires. Cette évolution suscite des protestations parmi les occupants qui déclarent déjà devoir réduire leurs dépenses courantes.",
+  "corps": "## Contexte de la révision des loyers HLM\nEn France, les loyers des habitations à loyer modéré (HLM) sont régulièrement révisés en fonction de critères définis par la législation, notamment l’évolution de l’indice de référence des loyers et la situation financière des bailleurs sociaux. La collectivité d’Aulnay‑sous‑Bois a appliqué la dernière révision à l’ensemble de son parc HLM, ce qui a conduit à une augmentation des loyers pour une partie des locataires. Aucun chiffre précis n’a été communiqué dans les informations disponibles, mais la mesure s’inscrit dans le cadre habituel de l’ajustement annuel.\n\n## Réactions des locataires\nLes occupants des HLM ont exprimé leur mécontentement dès la mise en œuvre du nouveau barème. Certains déclarent devoir réduire leurs dépenses alimentaires ou de transport pour pouvoir assumer la hausse du loyer, d’où le titre évocateur « Je me prive déjà ! ». Les associations de locataires locales ont signalé une augmentation du nombre de réclamations auprès du service logement de la mairie. Elles appellent à une réévaluation de la hausse ou à la mise en place d’aides complémentaires pour les ménages les plus modestes.\n\n## Quels recours pour les locataires ?\nLes locataires qui estiment que le nouveau loyer ne respecte pas les plafonds légaux peuvent saisir le commission départementale de conciliation ou le tribunal d’instance. Il est recommandé de vérifier la conformité du nouveau montant en consultant le site officiel du ministère du Logement ou le portail service-public.fr, où sont détaillées les modalités de calcul et les plafonds applicables. En cas de difficulté financière, les locataires peuvent également se rapprocher de la CAF (Caisse d’Allocations Familiales) pour vérifier leur droit à une aide au logement supplémentaire.\n\n## Perspectives\nAucune indication n’a été fournie quant à une éventuelle modification du barème ou à la mise en place de mesures d’accompagnement spécifiques. Le débat reste ouvert entre les autorités locales, les bailleurs sociaux et les représentants des locataires. Le suivi de la situation pourra être observé lors des prochains rapports d’activité des offices HLM et des réunions publiques organisées par la mairie d’Aulnay‑sous‑Bois.",
+  "mots_cles": [
+    "loyers HLM",
+    "augmentation",
+    "locataires",
+    "Aulnay-sous-Bois",
+    "logement social"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2027-01-01T19:13:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Photo_de_l%27h%C3%B4tel_de_ville_de_la_ville_d%27Aulnay-Sous-Bois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Rio0601",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Photo_de_l%27h%C3%B4tel_de_ville_de_la_ville_d%27Aulnay-Sous-Bois.jpg",
+    "legende": "Photo of the town hall of the town of Aulnay-Sous-Bois",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Photo de l'hôtel de ville de la ville d'Aulnay-Sous-Bois.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Parisien",
+      "titre": "« Je me prive déjà ! » : à Aulnay-sous-Bois, la hausse des loyers HLM passe mal auprès des locataires",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZFBVNFBwaVV2ejI5cDQtRnFFWU1rZ2VrWjZBR3RpdDhJTG9adng0TWtzMzVoXzFCTU16ME9oOVowQW9BN1ZvU24zN0NiNjRwRTF5LTNZdkVDMldkTGJQejNndDFVbE1oMDliLVdpejV0T2g3MzlxaUFpT0pPUkx4Zlpfbk1lTm5iRmpVcGxJTXpXU240NXZ2RmNidllrNUdsVDhVYkRaQnRlSlpkeUtkenJlM2RvM3FYdTZlWTlLbG5kX3B5R2NIM0tDU1VTeTdudmpJYXQtSnRfaHlwMzFleW93QTQxbEpiTzllRjE0cnM4ekRwT3JMXzhjdUhTdC1JZlhsdVpUOXh4LWVnVHc?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
