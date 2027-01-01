@@ -340,5 +340,23 @@
     "titres_sources": [
       "Abattement retraités à 1 000 € : trois vérifications pour savoir si vous perdez"
     ]
+  },
+  {
+    "titre": "Nouvelles règles : travailler peut réduire la pension depuis le 1er janvier",
+    "texte": "Since 1 January, new pension rules state that continuing to work may lead to a partial reduction of the retirement benefit. This adjustment could affect retirees' disposable income.",
+    "rubrique": "retraite",
+    "publie_le": "2027-01-01T20:43:36+00:00",
+    "titres_sources": [
+      "Retraite : depuis le 1er janvier, travailler peut vous coûter une partie de votre pension avec ces nouvelles règles"
+    ]
+  },
+  {
+    "titre": "PEE : 7 500 € de fonds débloquables immédiatement, exonérés d’impôt",
+    "texte": "Up to €7,500 in the employee savings plan can be withdrawn immediately without tax. This measure increases liquidity for savers and may influence personal budgeting.",
+    "rubrique": "placements",
+    "publie_le": "2027-01-01T20:43:36+00:00",
+    "titres_sources": [
+      "Épargne salariale : jusqu’à 7 500 € de votre PEE débloquables dès maintenant, sans impôt"
+    ]
   }
 ]
