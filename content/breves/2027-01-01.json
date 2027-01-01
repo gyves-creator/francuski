@@ -25,5 +25,23 @@
     "titres_sources": [
       "Livret A, LEP, LDDS : voici les nouveaux taux auxquels les Français peuvent s'attendre en 2027"
     ]
+  },
+  {
+    "titre": "Dividendes du CAC 40 2026 supérieurs à la hausse de l'indice",
+    "texte": "Les dividendes du CAC 40 pourraient apporter plus du double de la hausse attendue de l’indice en 2026. Cet effet renforcerait le rendement total des placements sur le marché français.",
+    "rubrique": "placements",
+    "publie_le": "2027-01-01T06:43:35+00:00",
+    "titres_sources": [
+      "CAC 40 : en 2026, les dividendes font plus que doubler la hausse de l'indice"
+    ]
+  },
+  {
+    "titre": "CAC 40 2026 : progression de +2,8 % et Paris en retard en Europe",
+    "texte": "Le CAC 40 pourrait enregistrer une hausse de 2,8 % en 2026, tandis que les bourses parisiennes resteraient parmi les plus lentes d’Europe. Cette performance modérée limiterait l’attractivité relative du marché français pour les capitaux étrangers.",
+    "rubrique": "placements",
+    "publie_le": "2027-01-01T06:43:35+00:00",
+    "titres_sources": [
+      "CAC 40 en 2026 : +2,8 %, Paris à la traîne en Europe"
+    ]
   }
 ]
