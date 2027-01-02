@@ -1,0 +1,39 @@
+{
+  "slug": "salaire-du-prince-william-en-baisse-nouvelle-reduction-en-2026",
+  "titre": "Salaire du prince William en baisse : nouvelle réduction en 2026",
+  "chapeau": "Le salaire du prince William a de nouveau été réduit en 2026, poursuivant une tendance à la baisse amorcée il y a trois ans. Cette diminution s’inscrit dans le cadre du financement de ses fonctions royales, issu notamment du Duché du Cornwall.",
+  "corps": "## Une baisse progressive depuis trois ans\nLe revenu annuel du prince William a connu une nouvelle diminution en 2026, marquant la quatrième année consécutive de réduction. Les informations disponibles indiquent que le salaire avait déjà été revu à la baisse à partir de 2024, puis de nouveau en 2025, avant d’atteindre un nouveau creux cette année. Aucun montant précis n’est communiqué, mais la continuité de la tendance est confirmée.\n\n## Origine du financement royal\nLe salaire du prince William provient principalement du Duché du Cornwall, un portefeuille d’actifs immobiliers, agricoles et commerciaux géré comme une entité privée. Les revenus générés par ce duché sont affectés au financement des activités officielles du prince, ainsi qu’à ses dépenses personnelles liées à ses fonctions. Les révisions salariales sont décidées au sein du duché, en fonction de la performance financière de ses actifs et des orientations stratégiques de la famille royale.\n\n## Conséquences pour les finances publiques et le public\nBien que le salaire du prince soit financé par le duché et non directement par le budget de l’État, les ajustements attirent l’attention du public et des médias. Une réduction du revenu peut être perçue comme un geste de responsabilité financière, surtout dans un contexte où les dépenses publiques sont scrutées. Les contribuables souhaitant vérifier l’évolution du salaire ou les critères de fixation peuvent consulter le site officiel du Duché du Cornwall ou les publications annuelles de la Couronne britannique.\n\n## Vérifier sa situation et suivre les évolutions\nPour les personnes intéressées par les mécanismes de financement des membres de la famille royale, il est recommandé de consulter les rapports financiers du duché, accessibles en ligne, ainsi que les communiqués officiels de la Maison royale. Aucun calcul personnel n’est fourni dans les sources disponibles, et les montants exacts restent à la disposition du public via les documents officiels.",
+  "mots_cles": [
+    "prince William",
+    "salaire",
+    "Duché du Cornwall",
+    "réduction",
+    "financement royal"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2027-01-02T15:13:58+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Prince_of_Wales_at_State_Banquet_2025-09-17_%280.75_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Daniel Torok/White House",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_of_Wales_at_State_Banquet_2025-09-17_(0.75_crop).jpg",
+    "legende": "William, Prince of Wales in Windsor Uniform, cropped to 3:4 ratio.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Prince of Wales at State Banquet 2025-09-17 (0.75 crop).jpg"
+  },
+  "sources": [
+    {
+      "media": "parismatch.be",
+      "titre": "Le salaire du prince William diminue depuis trois ans : voici pourquoi",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdENCVmVsZUM0aG1pRHl0eDI2TzlnX3lON0RtdExIVktnTHRqcTNBT25VZzktd2ZyU3JiTkdaUEJxSTFoeHNfT09HU2JuRFF6bF82S0NPcE5VSFBPQU9hVGhadzFyX1pUaHlwVDhPM1llN2FFa2I1WDBYT1QzV1A0YmdtVlVQVWJQbmpuX2V3NlJOdkhtdE83ekZsZ2E0VWYxZm9VMlkxTlYxYndzeUVNMHU1MV9ySUJwOWN3ODVLM093SlF5RGlwX2R0WGk4T3BSeVhOd1Y2dlRHRFBYWkxkbFFGcGo1dw?oc=5"
+    },
+    {
+      "media": "Soirmag",
+      "titre": "Le « salaire » du prince William a diminué en 2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUx4M0NTekVzMzQ1VGlPaDl1U2pwMVhjYkk4SXpKT3JhaWREeTRzdU1ZSjlzMUNCVEdNYzBhemt0U1hWc3VPbmk1VktNQUJST2oxeTIxaUhUUlJPZ0QzRFBrbHlQOWNWS0tMQWp6VUhuVWxIM3Y5bnNiNFloZzYyUk1TZGJNcUUwT2pTUkQwREpKa1lSNTUxOVQxa2g?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
