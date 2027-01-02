@@ -162,5 +162,15 @@
     "titres_sources": [
       "Chômage : depuis ce mois-ci, France Travail peut couper vos allocations pendant 3 mois sur de simples « indices sérieux »"
     ]
+  },
+  {
+    "titre": "Tempête Éric : 24 routes fermées et deux secours en Dordogne",
+    "texte": "Samedi, 24 routes départementales restent fermées dans la Dordogne à cause de la tempête Éric. Deux automobilistes piégés sur des routes inondées ont été secourus par les pompiers, les usagers étant invités à la prudence.",
+    "rubrique": "auto",
+    "publie_le": "2027-01-02T12:13:32+00:00",
+    "titres_sources": [
+      "Tempête Éric : 24 routes départementales encore fermées ce samedi en Dordogne, les automobilistes appelés à la prudence",
+      "Tempête Éric en Dordogne : deux automobilistes piégés sur des routes inondées secourus par les pompiers"
+    ]
   }
 ]
