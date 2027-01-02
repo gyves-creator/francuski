@@ -1,0 +1,38 @@
+{
+  "slug": "clint-eastwood-laisse-un-portefeuille-immobilier-incluant-une-ferme-laitiere",
+  "titre": "Clint Eastwood laisse un portefeuille immobilier incluant une ferme laitière",
+  "chapeau": "Le réalisateur décédé a transmis un ensemble de biens immobiliers, parmi lesquels une ancienne ferme laitière sauvée des projets de promotion. Cette succession soulève les questions habituelles de fiscalité successorale et de gestion d’un patrimoine diversifié.",
+  "corps": "## Un patrimoine varié\nLe défunt a laissé un portefeuille immobilier composé de plusieurs biens, dont une ferme laitière située à la campagne. Cette dernière a été préservée d’un projet de construction, témoignant d’une volonté de conserver un patrimoine rural. Le reste du portefeuille comprend d’autres résidences, dont la nature et la localisation n’ont pas été détaillées dans les informations disponibles.\n\n## Conséquences fiscales pour les héritiers\nToute succession immobilière en France déclenche le paiement d’un impôt sur les successions, dont le calcul dépend de la valeur des biens et du lien de parenté avec le défunt. Les héritiers doivent donc déclarer les biens acquis auprès de l’administration fiscale et s’acquitter du montant correspondant. Les modalités de déclaration et les éventuelles exonérations sont consultables sur le site officiel du service public.\n\n## Gestion et valorisation du patrimoine hérité\nLes biens immobiliers reçus peuvent être conservés, loués ou cédés. Chaque option a un impact différent sur le budget des héritiers : la location génère des revenus réguliers, la vente procure un capital immédiat, tandis que la conservation entraîne des charges d’entretien et de taxes foncières. Les héritiers peuvent se renseigner auprès des notaires ou des services fiscaux pour connaître les obligations déclaratives et les possibilités de défiscalisation.\n\n## Points de vigilance\nIl est recommandé de vérifier l’existence de charges grevant les biens (hypothèques, servitudes, ou droits de préemption) et de s’assurer que les titres de propriété sont à jour. En cas de doute, les services de la direction départementale des finances publiques ou le site impots.gouv.fr offrent des informations détaillées sur les démarches à suivre. Enfin, la préservation d’un bien comme la ferme laitière peut impliquer des contraintes liées aux réglementations d’urbanisme ou aux aides à la rénovation rurale, accessibles via les plateformes dédiées aux projets agricoles.",
+  "mots_cles": [
+    "succession immobilière",
+    "impôt sur les successions",
+    "gestion de patrimoine",
+    "ferme laitière"
+  ],
+  "rubrique": "immobilier",
+  "publie_le": "2027-01-02T10:14:03+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lance Cpl. Melissa I. Ugalde",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
+    "legende": "U.S. Marine Corps Col. Richard T. Anderson, commanding officer, Marine Corps Air Station Camp Pendleton and U.S. Marine Corps Col. Jeffrey C. Holt, deputy commander, Marine Corps Installations West, M",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Clint Eastwood visits MCB Camp Pendleton (1) (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "Figaro Immobilier",
+      "titre": "Découvrez le patrimoine immobilier de Clint Eastwood, la légende du cinéma qui s’est éteinte le 22 décembre",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVEhOMXB3aUpsY2lGRGhpV0RvdGZoTTFLcEN4aDQ2Rk5PcFlsZHBGOXJhZ19TTjZFNFBoZC11ZHItUC1VdTRrWGNuM0lQbXhuU0VrQmRfOGluWXB6Sm5hTjlIeUlQdnd2TkFjV2pFenFud1NuVkx5MEoxTU5WeHlUbndEQzJQQ2tOTlVfNVRldWVpb3A4TUFEUGhnVl96bU90bGpLenBnZ3VyTGNJQnFnQlcwTllnVjBMSDJ2bmxHdHFLT3NXU3hFWnJzcFZxanE1RXlUN0NBREowWXJlX0dzTUFKemVMNXFuTXc?oc=5"
+    },
+    {
+      "media": "Le Figaro - Gestion de patrimoine immobilier : Actualité et conseils pour la gestion de patrimoine immobilier : défiscalisation, location meublée",
+      "titre": "Découvrez le patrimoine immobilier de Clint Eastwood, la légende du cinéma qui s’est éteinte le 22 décembre",
+      "url": "https://immobilier.lefigaro.fr/article/decouvrez-le-patrimoine-immobilier-de-clint-eastwood-la-legende-du-cinema-qui-s-est-eteinte-le-22-decembre-20270102"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

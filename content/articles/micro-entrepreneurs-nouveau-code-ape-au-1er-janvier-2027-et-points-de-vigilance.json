@@ -1,0 +1,39 @@
+{
+  "slug": "micro-entrepreneurs-nouveau-code-ape-au-1er-janvier-2027-et-points-de-vigilance",
+  "titre": "Micro‑entrepreneurs : nouveau code APE au 1er janvier 2027 et points de vigilance",
+  "chapeau": "À partir du 1er janvier 2027, un nouveau code APE s’applique aux entreprises, y compris aux micro‑entrepreneurs. Cette évolution impose de vérifier le code APE, la TVA et les plateformes d’activité pour rester en conformité.",
+  "corps": "## Un nouveau code APE dès le 1er janvier 2027\nLe code APE (Activité Principale Exercée), attribué par l’INSEE, sert à identifier la branche d’activité d’une entreprise. Un nouveau code APE entrera en vigueur le 1er janvier 2027, comme l’indiquent les récentes publications. Toutes les structures, y compris les micro‑entreprises, devront s’assurer que le code enregistré correspond à leur activité réelle. Un code inexact peut entraîner des incohérences dans les déclarations fiscales et sociales.\n\n## TVA et plateformes : points de contrôle pour les micro‑entrepreneurs\nLes titres consultés soulignent que les micro‑entrepreneurs doivent porter une attention particulière à la TVA et aux plateformes utilisées pour exercer leur activité. La vérification du régime de TVA applicable (franchise en base ou régime réel) reste indispensable, surtout si le chiffre d’affaires dépasse les seuils habituels. De même, les plateformes de mise en relation ou de vente en ligne doivent être examinées pour s’assurer qu’elles respectent les obligations légales liées au statut de micro‑entrepreneur.\n\n## Comment procéder à la mise à jour ?\n1. **Consulter le site de l’INSEE** – la base officielle recense les codes APE et permet de vérifier la correspondance avec l’activité déclarée.  \n2. **Se rendre sur service‑public.fr** – ce portail indique les démarches à suivre pour modifier le code APE, notamment via la déclaration de modification d’activité.  \n3. **Vérifier la situation TVA** – le site impots.gouv.fr propose un simulateur et les seuils de franchise en base. En cas de doute, il est possible de solliciter un avis auprès du centre des finances publiques.  \n4. **Examiner les conditions d’utilisation des plateformes** – les mentions légales et les conditions générales d’utilisation précisent les obligations du micro‑entrepreneur (facturation, TVA, déclarations). En cas d’inscription à une plateforme, il convient de vérifier que le statut déclaré y est correctement indiqué.\n\n## Implications budgétaires\nLe réalignement du code APE ne génère pas de coût direct, mais il peut entraîner des ajustements administratifs. Une mise à jour tardive ou incorrecte peut conduire à des redressements fiscaux ou à la perte de droits à certaines aides. Les micro‑entrepreneurs sont donc invités à anticiper ces vérifications dès le premier trimestre 2027 afin d’éviter des démarches de régularisation ultérieures.\n\nEn résumé, le 1er janvier 2027 marque l’entrée en vigueur d’un nouveau code APE. Les micro‑entrepreneurs doivent profiter de cette échéance pour contrôler leur code, confirmer leur régime de TVA et s’assurer que les plateformes utilisées sont en conformité avec leur statut. Ces actions, simples mais essentielles, permettent de sécuriser le budget et d’éviter des complications administratives.",
+  "mots_cles": [
+    "micro‑entrepreneur",
+    "code APE",
+    "TVA",
+    "plateformes",
+    "mise à jour"
+  ],
+  "rubrique": "entreprise",
+  "publie_le": "2027-01-02T10:14:18+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/L%27artisan_graveur.jpg/1280px-L%27artisan_graveur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fawzi Demmane",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%27artisan_graveur.jpg",
+    "legende": "The engraver craftsman",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:L'artisan graveur.jpg"
+  },
+  "sources": [
+    {
+      "media": "Pasquale Pillitteri",
+      "titre": "Micro-entrepreneur en 2027, code APE, TVA et plateformes à vérifier",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGI4TG5ldjNIaHVDLUNwU20yWjZGX3YtM2VINUpqdF9EeGVUNk4tdWRqMU16cUN5a2Z5LTZjU0dibGpMc2w0UFhyNG1uaEZsNFdxdDdSQVM0WlVweXRMNXVNMW1MUVQzTk81Qms4YTdtVi1NeExKblROLWRIb0JEa1JvZlBFY1lZSkF0SHQ2QnpmMld5c0tJZWJzN1RSemtnNkE?oc=5"
+    },
+    {
+      "media": "business-times.fr",
+      "titre": "Nouveau code APE au 1er janvier 2027 : ce que doivent vérifier les entreprises",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MdEMyTmZXMVdESW1zV0RvU0xqUjMyRS1QX1BmVElPNlZfdTVya3N5NW9hT3NxUW15d1Zza213SHBXbklIYXNjaDlsandjd0k3dDUzSzBDUURseldZN2Z4OHpxWFNsQTdXczBlTHFZMzhJb1MyaGpGdg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}
