@@ -1,0 +1,39 @@
+{
+  "slug": "tourisme-hausse-des-taxes-de-sejour-a-madere-et-a-malte",
+  "titre": "Tourisme : hausse des taxes de séjour à Madère et à Malte",
+  "chapeau": "Deux destinations européennes annoncent une augmentation de leurs taxes touristiques. Les voyageurs français devront tenir compte de ces changements dans le calcul de leurs dépenses de vacances.",
+  "corps": "## Madère : hausse de la taxe touristique et des tarifs des sentiers\nLe gouvernement régional de Madère a décidé d’augmenter la taxe touristique ainsi que les tarifs appliqués aux sentiers de randonnée. Cette mesure vise à financer l’entretien des infrastructures touristiques et la préservation du patrimoine naturel de l’archipel. Aucun montant précis n’est communiqué dans les informations disponibles, mais la hausse concerne à la fois les hébergements et les activités de plein air.\n\n## Malte : une augmentation de 567 % de la taxe de séjour\nÀ Malte, l’autorité locale a annoncé une majoration de la taxe de séjour de 567 %. Cette hausse importante s’inscrit dans le cadre d’une politique visant à soutenir les services publics liés au tourisme, notamment la gestion des déchets et la sécurité des sites fréquentés par les visiteurs. Le taux appliqué précédemment n’est pas précisé, mais la progression de plus de cinq fois le niveau antérieur indique un impact significatif sur le coût global d’un séjour.\n\n## Conséquences pour les voyageurs français\nCes augmentations se traduisent par un coût supplémentaire à intégrer dans le budget de vacances. La taxe de séjour est généralement prélevée par les hébergeurs et incluse dans le prix affiché, mais elle peut également être facturée séparément à l’arrivée. Les touristes doivent donc vérifier le montant exact avant de réserver, en consultant les sites officiels des offices de tourisme de Madère et de Malte ou les plateformes d’information gouvernementales telles que service-public.fr.\n\nIl est recommandé de comparer les frais totaux, y compris la taxe de séjour, avec d’autres destinations afin d’ajuster le budget de manière réaliste. Les voyageurs peuvent également se renseigner sur d’éventuelles exonérations ou réductions, par exemple pour les séjours de longue durée ou les résidences secondaires, en contactant directement les autorités locales ou les établissements d’hébergement.\n\nEn résumé, la hausse des taxes de séjour à Madère et à Malte constitue un facteur à prendre en compte dans la planification financière des vacances. Une vérification préalable des tarifs et une anticipation du coût additionnel permettront d’éviter les mauvaises surprises au moment du paiement.",
+  "mots_cles": [
+    "taxe de séjour",
+    "tourisme",
+    "Madère",
+    "Malte",
+    "fiscalité"
+  ],
+  "rubrique": "fiscalite",
+  "publie_le": "2027-01-02T05:13:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Euro_coins_%2802%29.jpg/1280px-Euro_coins_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lukasz Kobus - European Commission",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(02).jpg",
+    "legende": "Euro coins",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro coins (02).jpg"
+  },
+  "sources": [
+    {
+      "media": "KarloBag.eu",
+      "titre": "Madère augmente la taxe touristique et les tarifs des sentiers",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYl9wWDZfUFRLWUVMU2hwcC1pVHBkMGU4TnhNVDdBSldpMXZ4MTQ4cmk3aTFTMWh5aGdhWG8ySGdGbDFvcnVrNmx5dHlOeE5ZRkVzcUJmNnRXZWFyRE12VV9QRnZTR2FWVkxJb29YQUFNT0xURjJSQzhPMDZSbHctQ0FjVm1UT2I2eVZ5OUhBSVAzYTRIOU9LU0RuM284RlY1S2NHQkYtNjF4WEdlSGZFMUlPcFZSbkE3OWc?oc=5"
+    },
+    {
+      "media": "20 Minuten",
+      "titre": "Malte: cette île touristique augmente sa taxe de séjour de 567%",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmNBenVYTFhNbEIxY3ZJOTBUTE1tcTZ1aVAwSU9uUzQtRHhCYjRSM3lwX1NCVzBHVkFjQUJkbEVPZGpxdTY5aEdlY2ZvQzYyU0V6RlFIUTg3azFPM1VYMEZ2Ul9VRm5yemxMbUUtYUU4VHFvVklueWtKd2wydjZjc3hhaUtEY0NrTEdPMkVHYjdXLUJyaVVLM1JjWWRINjZvbGx3M09kY3dwNWZzTlVCLVdhUDVaZVEtSzZqeg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 2
+}

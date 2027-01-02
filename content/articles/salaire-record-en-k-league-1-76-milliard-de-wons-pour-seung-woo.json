@@ -1,0 +1,34 @@
+{
+  "slug": "salaire-record-en-k-league-1-76-milliard-de-wons-pour-seung-woo",
+  "titre": "Salaire record en K League : 1,76 milliard de wons pour Seung‑Woo",
+  "chapeau": "Le footballeur sud‑coréen Seung‑Woo perçoit 1,76 milliard de wons, le meilleur salaire de la K League pour la deuxième année consécutive. Ce chiffre illustre l'évolution des rémunérations dans le football asiatique et les enjeux budgétaires des clubs.",
+  "corps": "## Un salaire record au sein de la K League\nLe championnat sud‑coréen de football, la K League, a confirmé que Seung‑Woo touche 1,76 milliard de wons, soit le salaire le plus élevé de la compétition pour la deuxième saison d'affilée. Cette rémunération place le joueur parmi les sportifs les mieux payés d'Asie et montre la capacité financière croissante des clubs locaux.\n\n## Implications pour les clubs et le marché du travail sportif\nUn tel niveau de salaire implique une pression accrue sur les bilans des équipes, qui doivent équilibrer les dépenses salariales avec les recettes liées aux droits télévisés, aux sponsors et à la billetterie. Les clubs qui ne peuvent pas offrir des rémunérations similaires risquent de perdre des talents au profit de leurs concurrents mieux dotés financièrement. Cette dynamique peut également influencer les négociations collectives entre les joueurs et les ligues, notamment en matière de plafonds salariaux ou de partage des revenus.\n\n## Quels enseignements pour les salariés français ?\nMême si le montant est exprimé en wons, il rappelle l'importance de comparer les salaires dans un contexte sectoriel. Les salariés peuvent s'informer sur les grilles de rémunération propres à leur branche via les conventions collectives disponibles sur service‑public.fr ou les sites des organisations professionnelles. En cas de doute sur la conformité d'une offre, il est possible de vérifier les barèmes auprès de la direction régionale des entreprises, de la concurrence et de la consommation (DIRECCTE).\n\n## Suivi et perspectives\nLe maintien de ce salaire record dépendra de la capacité du club à générer des revenus suffisants pour soutenir la rémunération sans compromettre la stabilité financière. Les observateurs du marché du sport suivront l'évolution des contrats afin d'évaluer si cette tendance se généralise à d'autres clubs de la K League ou si elle reste exceptionnelle. Les acteurs du football français, notamment les clubs de Ligue 1 et de Ligue 2, pourront comparer ces niveaux de rémunération pour ajuster leurs propres stratégies salariales.",
+  "mots_cles": [
+    "salaire",
+    "K League",
+    "football",
+    "budget",
+    "rémunération"
+  ],
+  "rubrique": "salaire-travail",
+  "publie_le": "2027-01-02T05:13:46+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/K_League_Classic_Trophy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Fetx2002",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K_League_Classic_Trophy.png",
+    "legende": "K League Trophy",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:K League Classic Trophy.png"
+  },
+  "sources": [
+    {
+      "media": "AllFootball",
+      "titre": "Seung-Woo, meilleur salaire coréen de K League pour la deuxième année consécutive avec 1,76 milliard de wons",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSi1US2ZTczRGZ1E3eWxURUxndm1yRkJXTGk1WVBacGJHMXcwRXZBNFBsRFhJZzhWUEFIQy0xeDlhc2RLbWJDTzljOXVfdjAtQi05VlRWbURPcVJVN2FDOG1IX0h6LXVXN0JMQkl2WW4xYU5yNFJHWVluaXRmM0xSU2hZWGlPUHg2bXZaZmRDZlg?oc=5"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b",
+  "importance": 1
+}
