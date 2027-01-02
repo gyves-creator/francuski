@@ -211,5 +211,15 @@
       "Les gérants de ce café partent à la retraite, c'est la Ville qui le rachète, le Majestic change de main à Mazamet",
       "Les gérants de ce café partent à la retraite, c'est la Ville qui le rachète, le Majestic change de main à Mazamet"
     ]
+  },
+  {
+    "titre": "Un économiste analyse l’impact du SMIC sur l’emploi",
+    "texte": "Un économiste aurait indiqué que la hausse du SMIC était longtemps perçue comme une menace pour l’emploi. Il examine les données afin d’évaluer les effets réels sur le marché du travail.",
+    "rubrique": "salaire-travail",
+    "publie_le": "2027-01-02T14:13:36+00:00",
+    "titres_sources": [
+      "“En France, on a longtemps pensé qu’augmenter le Smic allait détruire des emplois” : Un économiste décrypte le salaire minimum",
+      "“En France, on a longtemps pensé qu’augmenter le Smic allait détruire des emplois” : un économiste décrypte le salaire minimum"
+    ]
   }
 ]
